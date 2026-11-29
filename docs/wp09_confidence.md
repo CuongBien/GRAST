@@ -30,6 +30,9 @@ chưa fit real calibrator.
 [WP09.5 engineering đã hoàn tất](wp09_policies.md): raw/calibrated threshold, CGES-style
 online adaptation, synthetic threshold freeze/evaluation và29-method real diagnostic.
 Không fit real calibrator, không chọn real threshold hoặc mở real evaluation.
+[WP09.6 đã hoàn tất synthesis/audit](wp09_review.md): source hashes/lineage và
+correctness/costs được kiểm tra lại, không inference/fit/selection mới. Engineering
+và diagnostic đã hoàn tất; scientific acceptance của WP09 còn partial.
 
 **Đã khóa benchmark ở chế độ diagnostic_only. Chưa đạt screen để tuyên bố có workload
 phù hợp calibration/efficacy.** Probe cố định48 câu cho kết quả0/48 final đúng,

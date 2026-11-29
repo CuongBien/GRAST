@@ -92,6 +92,9 @@ pilot thật0 positive groups nên chưa fit model calibrator. WP09.5 có thể 
 [WP09.5 đã implement threshold và CGES-style](docs/wp09_policies.md): synthetic selection/freeze
 trước evaluation; real replay29 methods/1.700 decisions, accuracy đều0%. Real calibrated
 policies chưa chạy; không chọn real threshold hoặc mở held-out model evaluation.
+[WP09.6 đã tổng hợp/audit evidence](docs/wp09_review.md):72 source files,6 configs,
+bảng29 methods, reliability và5 ca lỗi. Đóng engineering/diagnostic; real calibration,
+threshold selection và held-out efficacy vẫn chưa nghiệm thu.
 
 1. **Đồ án:** *When Does Confidence-Gated Test-Time Scaling Fail? A Study of
    Reliability and Compute Efficiency in Small Language Models.* Nghiên cứu confidence

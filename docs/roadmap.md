@@ -137,7 +137,10 @@ exact và ranh giới fit/assessment được kiểm thử. Pilot thật0 positi
 nên không fit calibrator thật.
 [WP09.5 đã implement/verify policies](wp09_policies.md): synthetic selection và reload
 trước evaluation, real29 methods/1.700 decisions đều accuracy0%. Bước kế tiếp WP09.6
-tổng hợp evidence và failure analysis; real-calibration/held-out efficacy chưa đạt.
+tổng hợp evidence và failure analysis.
+[WP09.6 đã audit/tổng hợp](wp09_review.md): engineering/diagnostic hoàn tất,
+72 source files/6 configs được xác minh; real-calibration/held-out efficacy chưa đạt.
+Đầu ra sẵn cho Results/Limitations và demo, không tuyên bố WP09 scientific acceptance đầy đủ.
 
 ## Giai đoạn 1 — đồ án, hạn 01/12/2026
 

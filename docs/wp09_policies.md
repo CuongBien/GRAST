@@ -166,7 +166,7 @@ chạy khi cấm checkpoint loading, replay/selection/reports khớp từng byte
 Receipt: `experiments/wp09_5_validation_20261129.json`; portable kit trong `dist/`,
 không có weights. Dùng đúng implementation commit để tái lập source/replay fingerprints.
 
-**WP09.5 engineering đã đạt.** WP09.6 có thể tổng hợp toàn bộ evidence/ca lỗi và báo cáo
-giới hạn; không đánh dấu real-calibration/held-out efficacy đã nghiệm thu. Phần thật
+**WP09.5 engineering đã đạt. [WP09.6 đã tổng hợp/audit evidence](wp09_review.md)** và
+báo cáo giới hạn; không đánh dấu real-calibration/held-out efficacy đã nghiệm thu. Phần thật
 vẫn chưa fit calibrator, chưa chọn threshold trên40 reserved questions và chưa mở100
 evaluation questions, không train hoặc sinh thêm model samples.

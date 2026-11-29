@@ -561,18 +561,15 @@ def export_summary(report, examples, output):
         axes[0].invert_yaxis()
         axes[0].set_xlabel("Mean generated tokens / question (seeds averaged)")
         axes[0].legend(loc="lower right")
-        axes[1].scatter(
-            [m["mean_costs"]["prefix_tokens"] for m in chosen], [m["accuracy"] for m in chosen]
-        )
         for i, (m, label) in enumerate(zip(chosen, labels, strict=True)):
-            axes[1].annotate(
-                label,
-                (m["mean_costs"]["prefix_tokens"], 0),
-                xytext=(0, 12 + 15 * (i % 3)),
-                textcoords="offset points",
-                ha="center",
-                fontsize=8,
+            axes[1].scatter(
+                m["mean_costs"]["prefix_tokens"],
+                m["accuracy"],
+                marker=("o", "s", "^", "D", "x")[i],
+                s=60,
+                label=label,
             )
+        axes[1].legend(loc="center right", fontsize=8)
         axes[1].set(
             xlabel="Consumed-prefix tokens / question",
             ylabel="Pilot exact-match accuracy",
