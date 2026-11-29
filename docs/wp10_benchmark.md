@@ -148,6 +148,10 @@ frozen pilot inputs hoặc thư mục chứa audited policy evidence. Lặp cùn
 nhau trên môi trường xác định. CI dùng authored fixture có positive/negative và
 domain riêng để kiểm chứng metric oracles, không báo fixture thành model results.
 Receipt: `experiments/wp10_1_validation_20261129.json`.
+Local full suite:1.012 tests qua trong224,55 giây;3 registry tests qua lại sau input
+directory guard. Ruff lint/format và wheel/sdist build qua. Wheel ngoài source tree
+và ZIP giải nén sang thư mục mới cho JSON/CSV khớp từng byte khi cấm inference,
+calibration fit, threshold selection và policy replay. Kit portable không cần LLM weights.
 
 **WP10.1 đã có benchmark tự động và output tái tạo được.** Bước tiếp theo là WP10.2:
 khóa analysis/ablation protocol, tính modal saturation/correlated errors từ bank,
