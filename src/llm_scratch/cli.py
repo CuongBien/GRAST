@@ -1,4 +1,4 @@
-"""Command-line entry points for reproducibility checks; no model execution."""
+"""Command-line entry points for data, reproducibility and research evaluation."""
 
 from __future__ import annotations
 
@@ -55,8 +55,23 @@ def main(argv: list[str] | None = None) -> int:
     )
     analysis.add_argument("--config", type=Path, required=True)
     analysis.add_argument("--output-root", type=Path)
+    online = commands.add_parser(
+        "profile-online", help="Measure online system/policy latency and VRAM"
+    )
+    online.add_argument("--config", type=Path, required=True)
+    online.add_argument("--output-root", type=Path)
     args = parser.parse_args(argv)
     try:
+        if args.command == "profile-online":
+            from llm_scratch.evaluation.online_profiling import run
+
+            path = run(args.config, args.output_root)
+            print(
+                json.dumps(
+                    {"status": "completed", "mode": "online_measured", "run_directory": str(path)}
+                )
+            )
+            return 0
         if args.command == "analyze-bank":
             from llm_scratch.evaluation.offline_analysis import run
 
