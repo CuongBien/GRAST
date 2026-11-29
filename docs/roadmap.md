@@ -153,6 +153,10 @@ T0,8; multi-checkpoint/temperature chưa thu, latency/VRAM để null.
 rows và21 paired K contrasts.87,46% slot pairs cùng wrong answer; phi undefined do
 constant errors. Đã khóa CP/temperature collection plan, chưa thu mẫu mới. Tiếp theo
 WP10.3 đo online latency/VRAM riêng; WP10.4 tổng hợp error analysis/nghiệm thu.
+[WP10.3 đã hoàn tất profiling thực đo](wp10_online_profiling.md):40 system và120 policy
+requests,selected900/RTX4060/FP32. Batch overshoot được charge; measured latency savings
+khác prefix proxies. Source-bank token IDs khớp exact; không đọc references/chấm accuracy.
+Tiếp theo WP10.4 tổng hợp kết quả,ít nhất5 failure cases và giới hạn scientific acceptance.
 
 ## Giai đoạn 1 — đồ án, hạn 01/12/2026
 

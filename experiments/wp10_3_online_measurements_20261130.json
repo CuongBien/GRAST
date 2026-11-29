@@ -1,0 +1,4134 @@
+{
+  "accuracy": null,
+  "activities": {
+    "calibration_fit": false,
+    "offline_replay_timed_as_inference": false,
+    "online_model_inference": true,
+    "reference_reads": false,
+    "threshold_selection": false,
+    "training": false
+  },
+  "calibrated_online_policies": "skipped_no_real_calibrator_or_locked_threshold",
+  "checkpoint": {
+    "id": "easy-recovery-selected-900",
+    "kind": "curriculum_selected",
+    "model_config": {
+      "context_length": 1024,
+      "dropout": 0.0,
+      "ffn_hidden_size": 2048,
+      "hidden_size": 512,
+      "num_heads": 8,
+      "num_layers": 10,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": 10000.0,
+      "tie_embeddings": true,
+      "vocab_size": 8192
+    },
+    "parameter_count": 46148096,
+    "sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+    "stage": "curriculum_sft",
+    "step": 900
+  },
+  "context_override": {
+    "policy_context": 1024,
+    "source_context": 1024,
+    "system_context": 2064,
+    "trained_long_context_claim": false,
+    "weights_equal_before_device_transfer": true
+  },
+  "domain": "model_validation",
+  "execution_runtime": {
+    "cuda": "12.8",
+    "cudnn_tf32": false,
+    "deterministic": true,
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "matmul_tf32": false,
+    "num_threads": 1,
+    "torch": "2.9.1+cu128"
+  },
+  "figures": [
+    "system_profile.png",
+    "system_profile.svg",
+    "policy_profile.png",
+    "policy_profile.svg"
+  ],
+  "generation": {
+    "do_sample": true,
+    "eos_token_id": 2,
+    "max_new_tokens": 128,
+    "pad_token_id": 0,
+    "temperature": 0.8,
+    "top_k": 0,
+    "top_p": 0.95
+  },
+  "input_manifest_fingerprint": "6578eb05d89e450666d1a4ca70ae279f262b602d62296c4f2395f2862bfe2e91",
+  "interpretation": "Warm synchronized host-observed wall clock on this runtime only; includes observer overhead. Policy physical batches/unused suffix charged. No gold/accuracy scoring or claim that offline prefix-token savings equal online latency savings. Fixed-budget synthetic and EOS policy workloads have different timing scopes; no direct throughput pooling. Timing noise retained, not bitwise reproducible.",
+  "partition": "calibration_fit",
+  "policy_request_count": 120,
+  "policy_summaries": [
+    {
+      "decision_latency_ms": {
+        "count": 24,
+        "max": 2451.5592,
+        "mean": 2138.837245833333,
+        "min": 1901.7538,
+        "p50": 2142.4725,
+        "p95": 2366.9248599999996
+      },
+      "first_candidate_ready_ms": {
+        "count": 24,
+        "max": 2445.8756,
+        "mean": 2133.0130166666663,
+        "min": 1896.2947,
+        "p50": 2137.544,
+        "p95": 2359.82167
+      },
+      "mean_consumed_prefix_tokens": 24,
+      "mean_launched_candidates": 8,
+      "mean_logical_draws": 1,
+      "mean_padded_generation_slots": 194,
+      "mean_physical_generated_tokens": 192.25,
+      "mean_unused_candidates": 7,
+      "measured_requests": 24,
+      "next_token_latency_ms": {
+        "count": 558,
+        "max": 133.5331,
+        "mean": 86.56461917562723,
+        "min": 72.1829,
+        "p50": 84.8639,
+        "p95": 102.270585
+      },
+      "physical_tokens_per_second": {
+        "count": 24,
+        "max": 99.95627953981378,
+        "mean": 90.03494941651707,
+        "min": 81.43039720787063,
+        "p50": 90.02599716347912,
+        "p95": 97.80778783414128
+      },
+      "policy_id": "fixed-k1",
+      "stored_bank_match_status": "exact_token_ids",
+      "trial_seeds": [
+        42,
+        43
+      ],
+      "ttft_ms": {
+        "count": 24,
+        "max": 166.3912,
+        "mean": 118.80861250000002,
+        "min": 82.134,
+        "p50": 119.24565000000001,
+        "p95": 148.130145
+      },
+      "unique_questions": 4,
+      "vram_bytes": {
+        "baseline_allocated": {
+          "max": 218148352,
+          "min": 218147840
+        },
+        "baseline_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "end_allocated": {
+          "max": 218157568,
+          "min": 218155008
+        },
+        "end_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "peak_allocated": {
+          "max": 332206080,
+          "min": 298153472
+        },
+        "peak_allocated_above_baseline": {
+          "max": 114057728,
+          "min": 80005632
+        },
+        "peak_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        }
+      }
+    },
+    {
+      "decision_latency_ms": {
+        "count": 24,
+        "max": 4796.3865,
+        "mean": 4307.231804166667,
+        "min": 3964.2137,
+        "p50": 4228.3213,
+        "p95": 4767.986615000001
+      },
+      "first_candidate_ready_ms": {
+        "count": 24,
+        "max": 2421.6489,
+        "mean": 2156.7689666666665,
+        "min": 1928.6433,
+        "p50": 2116.2487499999997,
+        "p95": 2374.46037
+      },
+      "mean_consumed_prefix_tokens": 384.5,
+      "mean_launched_candidates": 16,
+      "mean_logical_draws": 16,
+      "mean_padded_generation_slots": 388,
+      "mean_physical_generated_tokens": 384.5,
+      "mean_unused_candidates": 0,
+      "measured_requests": 24,
+      "next_token_latency_ms": {
+        "count": 1116,
+        "max": 162.3043,
+        "mean": 87.26458216845879,
+        "min": 71.0779,
+        "p50": 85.44035,
+        "p95": 104.121425
+      },
+      "physical_tokens_per_second": {
+        "count": 24,
+        "max": 94.3208738652112,
+        "mean": 89.31583815285016,
+        "min": 83.7581952011239,
+        "p50": 89.38540755579274,
+        "p95": 92.19446537061168
+      },
+      "policy_id": "fixed-k16",
+      "stored_bank_match_status": "exact_token_ids",
+      "trial_seeds": [
+        42,
+        43
+      ],
+      "ttft_ms": {
+        "count": 24,
+        "max": 148.4629,
+        "mean": 115.45011666666669,
+        "min": 86.895,
+        "p50": 117.4969,
+        "p95": 137.32319
+      },
+      "unique_questions": 4,
+      "vram_bytes": {
+        "baseline_allocated": {
+          "max": 218148352,
+          "min": 218147840
+        },
+        "baseline_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "end_allocated": {
+          "max": 218157568,
+          "min": 218155008
+        },
+        "end_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "peak_allocated": {
+          "max": 332215296,
+          "min": 298160640
+        },
+        "peak_allocated_above_baseline": {
+          "max": 114066944,
+          "min": 80012800
+        },
+        "peak_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        }
+      }
+    },
+    {
+      "decision_latency_ms": {
+        "count": 24,
+        "max": 2429.4973,
+        "mean": 2138.8620083333335,
+        "min": 1921.8751,
+        "p50": 2129.3801000000003,
+        "p95": 2314.8160599999997
+      },
+      "first_candidate_ready_ms": {
+        "count": 24,
+        "max": 2420.8497,
+        "mean": 2132.9489,
+        "min": 1915.0762,
+        "p50": 2124.2647500000003,
+        "p95": 2308.1515799999997
+      },
+      "mean_consumed_prefix_tokens": 96.25,
+      "mean_launched_candidates": 8,
+      "mean_logical_draws": 4,
+      "mean_padded_generation_slots": 194,
+      "mean_physical_generated_tokens": 192.25,
+      "mean_unused_candidates": 4,
+      "measured_requests": 24,
+      "next_token_latency_ms": {
+        "count": 558,
+        "max": 153.2457,
+        "mean": 86.2367747311828,
+        "min": 72.1677,
+        "p50": 84.4198,
+        "p95": 102.415475
+      },
+      "physical_tokens_per_second": {
+        "count": 24,
+        "max": 96.42812604454144,
+        "mean": 89.95889730447509,
+        "min": 79.02869453693157,
+        "p50": 90.16718243103264,
+        "p95": 95.10252927357828
+      },
+      "policy_id": "fixed-k4",
+      "stored_bank_match_status": "exact_token_ids",
+      "trial_seeds": [
+        42,
+        43
+      ],
+      "ttft_ms": {
+        "count": 24,
+        "max": 223.6821,
+        "mean": 126.62811666666666,
+        "min": 85.6351,
+        "p50": 123.6143,
+        "p95": 169.54137
+      },
+      "unique_questions": 4,
+      "vram_bytes": {
+        "baseline_allocated": {
+          "max": 218148352,
+          "min": 218147840
+        },
+        "baseline_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "end_allocated": {
+          "max": 218157568,
+          "min": 218155008
+        },
+        "end_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "peak_allocated": {
+          "max": 332206080,
+          "min": 298153472
+        },
+        "peak_allocated_above_baseline": {
+          "max": 114057728,
+          "min": 80005632
+        },
+        "peak_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        }
+      }
+    },
+    {
+      "decision_latency_ms": {
+        "count": 24,
+        "max": 2328.5798,
+        "mean": 1941.3158458333335,
+        "min": 1670.6683,
+        "p50": 1897.9782500000001,
+        "p95": 2177.91762
+      },
+      "first_candidate_ready_ms": {
+        "count": 24,
+        "max": 2328.5216,
+        "mean": 1941.2593791666666,
+        "min": 1670.6141,
+        "p50": 1897.9275,
+        "p95": 2177.86555
+      },
+      "mean_consumed_prefix_tokens": 24,
+      "mean_launched_candidates": 1,
+      "mean_logical_draws": 1,
+      "mean_padded_generation_slots": 24,
+      "mean_physical_generated_tokens": 24,
+      "mean_unused_candidates": 0,
+      "measured_requests": 24,
+      "next_token_latency_ms": {
+        "count": 552,
+        "max": 137.1113,
+        "mean": 80.52336268115943,
+        "min": 66.6308,
+        "p50": 79.04515,
+        "p95": 92.20106
+      },
+      "physical_tokens_per_second": {
+        "count": 24,
+        "max": 13.328348530982746,
+        "mean": 12.391835306486692,
+        "min": 11.165604030405142,
+        "p50": 12.328430922392585,
+        "p95": 13.269376969275143
+      },
+      "policy_id": "greedy",
+      "stored_bank_match_status": "not_applicable_dedicated_greedy",
+      "trial_seeds": [
+        42,
+        43
+      ],
+      "ttft_ms": {
+        "count": 24,
+        "max": 100.7103,
+        "mean": 87.73872083333333,
+        "min": 73.578,
+        "p50": 86.3334,
+        "p95": 99.696715
+      },
+      "unique_questions": 4,
+      "vram_bytes": {
+        "baseline_allocated": {
+          "max": 218148352,
+          "min": 218147840
+        },
+        "baseline_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "end_allocated": {
+          "max": 218150912,
+          "min": 218150400
+        },
+        "end_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "peak_allocated": {
+          "max": 231803392,
+          "min": 228151808
+        },
+        "peak_allocated_above_baseline": {
+          "max": 13655040,
+          "min": 10003968
+        },
+        "peak_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        }
+      }
+    },
+    {
+      "decision_latency_ms": {
+        "count": 24,
+        "max": 4994.5406,
+        "mean": 2638.7119249999996,
+        "min": 1791.0998,
+        "p50": 2132.0874999999996,
+        "p95": 4509.7818
+      },
+      "first_candidate_ready_ms": {
+        "count": 24,
+        "max": 2651.2677,
+        "mean": 2119.7518833333334,
+        "min": 1786.2526,
+        "p50": 2103.60925,
+        "p95": 2563.6163349999993
+      },
+      "mean_consumed_prefix_tokens": 132.25,
+      "mean_launched_candidates": 10,
+      "mean_logical_draws": 5.5,
+      "mean_padded_generation_slots": 242,
+      "mean_physical_generated_tokens": 240.25,
+      "mean_unused_candidates": 4.5,
+      "measured_requests": 24,
+      "next_token_latency_ms": {
+        "count": 696,
+        "max": 156.347,
+        "mean": 85.81968419540229,
+        "min": 70.3761,
+        "p50": 83.6691,
+        "p95": 106.13040000000001
+      },
+      "physical_tokens_per_second": {
+        "count": 24,
+        "max": 99.74203257766595,
+        "mean": 91.36191873127488,
+        "min": 78.26959767244279,
+        "p50": 91.26906278700095,
+        "p95": 97.90633781971817
+      },
+      "policy_id": "unanimous-min2",
+      "stored_bank_match_status": "exact_token_ids",
+      "trial_seeds": [
+        42,
+        43
+      ],
+      "ttft_ms": {
+        "count": 24,
+        "max": 132.729,
+        "mean": 110.27847083333334,
+        "min": 79.9027,
+        "p50": 113.01085,
+        "p95": 130.86231
+      },
+      "unique_questions": 4,
+      "vram_bytes": {
+        "baseline_allocated": {
+          "max": 218148352,
+          "min": 218147840
+        },
+        "baseline_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "end_allocated": {
+          "max": 218157568,
+          "min": 218155008
+        },
+        "end_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        },
+        "peak_allocated": {
+          "max": 332215296,
+          "min": 298153472
+        },
+        "peak_allocated_above_baseline": {
+          "max": 114066944,
+          "min": 80005632
+        },
+        "peak_reserved": {
+          "max": 356515840,
+          "min": 325058560
+        }
+      }
+    }
+  ],
+  "protocol": {
+    "definitions": {
+      "deferred": "Calibrated confidence/CGES online skipped because no eligible real calibrator or locked real threshold. No new factor collection/training or held-out scoring.",
+      "equivalence": "Repeated identical online requests must match token IDs/decisions. Sampled common prefixes must match across policies with shared physical batch layout. Compare stored bank after timing; record mismatch explicitly without inventing equivalence.",
+      "memory": "PyTorch CUDA allocator baseline/end/peak allocated/reserved per request, reset after warmup; empty unused allocator cache outside condition timing. Whole-device telemetry separate.",
+      "order": "Cyclic policy order per question-seed condition, no simultaneous GPU tests. Keep every repeat; no best-run selection.",
+      "policy_latency": "Time to final stopping decision; no offline replay time is used as inference latency.",
+      "policy_scheduler": "One question per launched batch of8, generated to EOS or128; batch layout/seeds match source bank. Decision consumes prefix sequentially after each completed batch; charge all launched rows, even unused suffix. Greedy is separate batch1.",
+      "policy_timing": "Warm request wall clock includes generate, logprobs, per-token CUDA sync/count observer, D2H, answer extraction/voting. Excludes checkpoint load, tokenization/H2D, report/log I/O and bank comparison.",
+      "systems": "Exact WP06 synchronized streaming-generate timer; greedy EOS-disabled fixed16; real selected900 weights, all-valid synthetic IDs. Context-only copy2064, no long-context quality claim.",
+      "throughput": "Actual valid generated tokens incl EOS across all launched rows / measured policy request wall time; not consumed prefix tokens.",
+      "ttft": "First generated-token readiness in first launched batch, not first final answer or policy decision.",
+      "uncertainty": "Fixed4-question convenience subset; no accuracy or calibrated-policy efficacy, confidence interval or hardware-generalization claim. Timing is not bitwise reproducible."
+    },
+    "deterministic": true,
+    "device": "cuda",
+    "fingerprint": "f6c7467d08c1be55ef09d4c1c7ea1886f63ecec4d6b017755204739832702898",
+    "id": "wp10-3-synchronized-online-profiling-v1",
+    "mode": "online_measured_no_gold",
+    "num_threads": 1,
+    "policy_workload": {
+      "batch_size": 8,
+      "dedicated_greedy": true,
+      "max_draws": 16,
+      "policies": [
+        {
+          "id": "fixed-k1",
+          "kind": "fixed",
+          "max_draws": 1,
+          "min_draws": 1,
+          "threshold_denominator": 1,
+          "threshold_numerator": 1
+        },
+        {
+          "id": "fixed-k4",
+          "kind": "fixed",
+          "max_draws": 4,
+          "min_draws": 4,
+          "threshold_denominator": 1,
+          "threshold_numerator": 1
+        },
+        {
+          "id": "fixed-k16",
+          "kind": "fixed",
+          "max_draws": 16,
+          "min_draws": 16,
+          "threshold_denominator": 1,
+          "threshold_numerator": 1
+        },
+        {
+          "id": "unanimous-min2",
+          "kind": "agreement",
+          "max_draws": 16,
+          "min_draws": 2,
+          "threshold_denominator": 1,
+          "threshold_numerator": 1
+        }
+      ],
+      "question_ids": [
+        "wp09-f5db41ae49866a70878ac0a9289f20709203879bedb699b7c081f687a0a6794e",
+        "wp09-a8f21fa4e3e8ad074cedd9ff90ed7d47cce40966e7526da544ff478f4d7cd831",
+        "wp09-87ce3a8527b6a1f6a007d15d388e7ea105188ed31ef7a5c31373311d56845e52",
+        "wp09-90af6f09afbf7ddc7f7c10f3e665795f7b6e95ff8f76b9f519af9962914b7a24"
+      ],
+      "questions_fingerprint": "8b8c5541538250d7d3081d093d98bc0a14b9635f6045983d5d4209fb86d8022d",
+      "repeats": 3,
+      "selection_rule": "Two per source difficulty; SHA256 canonical [42,wp10.3-latency-subset-v1,question_id], no outcomes/references.",
+      "trial_seeds": [
+        42,
+        43
+      ],
+      "warmup": 1
+    },
+    "precision": "float32",
+    "schema_version": 1,
+    "seed": 42,
+    "system_matrix": {
+      "batch_size": 1,
+      "context_length": 2064,
+      "new_tokens": 16,
+      "prompt_lengths": [
+        128,
+        512,
+        1024,
+        2048
+      ],
+      "repeats": 5,
+      "warmup": 2
+    }
+  },
+  "schema_version": 1,
+  "status": "online_measured",
+  "system_records": [
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": null,
+      "condition_order": 0,
+      "mode": "uncached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "b7a0a3ae37e4eef752da43d35486b2cb0cc26cf52abc115385a1cf3e3eafbcdc",
+      "prompt_length": 128,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            40.8771,
+            39.7055,
+            43.0869,
+            39.571,
+            41.5971,
+            39.7275,
+            40.7757,
+            38.8075,
+            41.8925,
+            53.9127,
+            45.3166,
+            42.2753,
+            40.1353,
+            39.1378,
+            40.0567
+          ],
+          "request_elapsed_ns": 668872300,
+          "token_ready_offsets_ns": [
+            41845900,
+            82723000,
+            122428500,
+            165515400,
+            205086400,
+            246683500,
+            286411000,
+            327186700,
+            365994200,
+            407886700,
+            461799400,
+            507116000,
+            549391300,
+            589526600,
+            628664400,
+            668721100
+          ],
+          "total_ms": 668.8723,
+          "ttft_ms": 41.8459,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 245366784,
+            "end_allocated": 218150912,
+            "end_reserved": 245366784,
+            "peak_allocated": 232797696,
+            "peak_allocated_above_baseline": 14649344,
+            "peak_reserved": 245366784
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            39.7165,
+            40.4021,
+            47.8668,
+            40.2306,
+            40.6733,
+            42.5886,
+            40.4581,
+            40.2784,
+            39.466,
+            38.7221,
+            41.9368,
+            37.8185,
+            38.4423,
+            40.217,
+            40.3687
+          ],
+          "request_elapsed_ns": 651943800,
+          "token_ready_offsets_ns": [
+            42407400,
+            82123900,
+            122526000,
+            170392800,
+            210623400,
+            251296700,
+            293885300,
+            334343400,
+            374621800,
+            414087800,
+            452809900,
+            494746700,
+            532565200,
+            571007500,
+            611224500,
+            651593200
+          ],
+          "total_ms": 651.9438,
+          "ttft_ms": 42.4074,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 245366784,
+            "end_allocated": 218150912,
+            "end_reserved": 245366784,
+            "peak_allocated": 232797696,
+            "peak_allocated_above_baseline": 14649344,
+            "peak_reserved": 245366784
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            38.3566,
+            38.318,
+            38.7286,
+            39.9458,
+            43.7094,
+            38.1285,
+            38.126,
+            55.185,
+            53.3772,
+            41.514,
+            47.505,
+            39.3456,
+            37.9596,
+            38.7738,
+            39.5731
+          ],
+          "request_elapsed_ns": 670152500,
+          "token_ready_offsets_ns": [
+            41436700,
+            79793300,
+            118111300,
+            156839900,
+            196785700,
+            240495100,
+            278623600,
+            316749600,
+            371934600,
+            425311800,
+            466825800,
+            514330800,
+            553676400,
+            591636000,
+            630409800,
+            669982900
+          ],
+          "total_ms": 670.1525,
+          "ttft_ms": 41.4367,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 245366784,
+            "end_allocated": 218150912,
+            "end_reserved": 245366784,
+            "peak_allocated": 232797696,
+            "peak_allocated_above_baseline": 14649344,
+            "peak_reserved": 245366784
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            70.5662,
+            74.9743,
+            65.5456,
+            77.4991,
+            74.8934,
+            73.4551,
+            64.4514,
+            66.3718,
+            68.2751,
+            70.7195,
+            70.9601,
+            67.5256,
+            70.0196,
+            66.2515,
+            66.06
+          ],
+          "request_elapsed_ns": 1100063500,
+          "token_ready_offsets_ns": [
+            52252400,
+            122818600,
+            197792900,
+            263338500,
+            340837600,
+            415731000,
+            489186100,
+            553637500,
+            620009300,
+            688284400,
+            759003900,
+            829964000,
+            897489600,
+            967509200,
+            1033760700,
+            1099820700
+          ],
+          "total_ms": 1100.0635,
+          "ttft_ms": 52.2524,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 245366784,
+            "end_allocated": 218150912,
+            "end_reserved": 245366784,
+            "peak_allocated": 232797696,
+            "peak_allocated_above_baseline": 14649344,
+            "peak_reserved": 245366784
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            66.2697,
+            65.9066,
+            65.1532,
+            66.5732,
+            66.4577,
+            64.6002,
+            65.4577,
+            66.5994,
+            65.7293,
+            68.7048,
+            83.2579,
+            68.7957,
+            68.673,
+            73.373,
+            66.2829
+          ],
+          "request_elapsed_ns": 1087993500,
+          "token_ready_offsets_ns": [
+            65894900,
+            132164600,
+            198071200,
+            263224400,
+            329797600,
+            396255300,
+            460855500,
+            526313200,
+            592912600,
+            658641900,
+            727346700,
+            810604600,
+            879400300,
+            948073300,
+            1021446300,
+            1087729200
+          ],
+          "total_ms": 1087.9935,
+          "ttft_ms": 65.8949,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 245366784,
+            "end_allocated": 218150912,
+            "end_reserved": 245366784,
+            "peak_allocated": 232797696,
+            "peak_allocated_above_baseline": 14649344,
+            "peak_reserved": 245366784
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 24.623029624131096,
+          "mean": 20.282838146227732,
+          "min": 14.318875437525172,
+          "p50": 23.864594201667273,
+          "p95": 24.484065243267693
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 83.2579,
+          "mean": 52.453464000000004,
+          "min": 37.8185,
+          "p50": 43.0869,
+          "p95": 73.88659
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 24.541992730048204,
+          "mean": 20.317719928317597,
+          "min": 14.544614924502087,
+          "p50": 23.875162742808538,
+          "p95": 24.417765990824403
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1100.0635,
+          "mean": 835.8051200000002,
+          "min": 651.9438,
+          "p50": 670.1525,
+          "p95": 1097.6495
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 65.8949,
+          "mean": 48.76746,
+          "min": 41.4367,
+          "p50": 42.4074,
+          "p95": 63.1664
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218148352,
+            "min": 218148352
+          },
+          "baseline_reserved": {
+            "max": 245366784,
+            "min": 245366784
+          },
+          "end_allocated": {
+            "max": 218150912,
+            "min": 218150912
+          },
+          "end_reserved": {
+            "max": 245366784,
+            "min": 245366784
+          },
+          "peak_allocated": {
+            "max": 232797696,
+            "min": 232797696
+          },
+          "peak_allocated_above_baseline": {
+            "max": 14649344,
+            "min": 14649344
+          },
+          "peak_reserved": {
+            "max": 245366784,
+            "min": 245366784
+          }
+        }
+      },
+      "telemetry_after": "41, 17.89 W, 1890 MHz, 15 %, 1736 MiB",
+      "telemetry_before": "37, 7.17 W, 390 MHz, 5 %, 1676 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": {
+        "capacity": 144,
+        "kv_capacity_bytes": 5898240,
+        "kv_used_bytes": 5857280,
+        "metadata_capacity_bytes": 1296,
+        "used_columns": 143
+      },
+      "condition_order": 1,
+      "mode": "cached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "b7a0a3ae37e4eef752da43d35486b2cb0cc26cf52abc115385a1cf3e3eafbcdc",
+      "prompt_length": 128,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            85.3093,
+            77.2497,
+            83.7846,
+            75.5486,
+            75.8058,
+            78.6183,
+            67.6823,
+            80.296,
+            75.4267,
+            75.018,
+            75.0346,
+            76.4362,
+            73.7941,
+            74.2092,
+            74.3307
+          ],
+          "request_elapsed_ns": 1231871000,
+          "token_ready_offsets_ns": [
+            83017800,
+            168327100,
+            245576800,
+            329361400,
+            404910000,
+            480715800,
+            559334100,
+            627016400,
+            707312400,
+            782739100,
+            857757100,
+            932791700,
+            1009227900,
+            1083022000,
+            1157231200,
+            1231561900
+          ],
+          "total_ms": 1231.871,
+          "ttft_ms": 83.0178,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 251658240,
+            "end_allocated": 218150912,
+            "end_reserved": 251658240,
+            "peak_allocated": 232966144,
+            "peak_allocated_above_baseline": 14817792,
+            "peak_reserved": 251658240
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            92.5596,
+            73.9405,
+            80.9746,
+            95.9704,
+            78.4026,
+            80.012,
+            75.444,
+            73.7569,
+            80.7668,
+            74.8955,
+            139.0932,
+            73.314,
+            74.6251,
+            75.9331,
+            74.6532
+          ],
+          "request_elapsed_ns": 1328094900,
+          "token_ready_offsets_ns": [
+            83432500,
+            175992100,
+            249932600,
+            330907200,
+            426877600,
+            505280200,
+            585292200,
+            660736200,
+            734493100,
+            815259900,
+            890155400,
+            1029248600,
+            1102562600,
+            1177187700,
+            1253120800,
+            1327774000
+          ],
+          "total_ms": 1328.0949,
+          "ttft_ms": 83.4325,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 251658240,
+            "end_allocated": 218150912,
+            "end_reserved": 251658240,
+            "peak_allocated": 232966144,
+            "peak_allocated_above_baseline": 14817792,
+            "peak_reserved": 251658240
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            76.3311,
+            75.034,
+            77.1186,
+            76.5378,
+            79.6618,
+            73.5012,
+            73.8488,
+            73.6382,
+            91.8888,
+            89.9969,
+            79.1656,
+            74.8764,
+            78.8394,
+            84.847,
+            74.7212
+          ],
+          "request_elapsed_ns": 1261108300,
+          "token_ready_offsets_ns": [
+            80775200,
+            157106300,
+            232140300,
+            309258900,
+            385796700,
+            465458500,
+            538959700,
+            612808500,
+            686446700,
+            778335500,
+            868332400,
+            947498000,
+            1022374400,
+            1101213800,
+            1186060800,
+            1260782000
+          ],
+          "total_ms": 1261.1083,
+          "ttft_ms": 80.7752,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 251658240,
+            "end_allocated": 218150912,
+            "end_reserved": 251658240,
+            "peak_allocated": 232966144,
+            "peak_allocated_above_baseline": 14817792,
+            "peak_reserved": 251658240
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            74.903,
+            73.5473,
+            74.8869,
+            74.2931,
+            73.3028,
+            82.4561,
+            84.6175,
+            73.1225,
+            78.0887,
+            82.4256,
+            78.2752,
+            67.5043,
+            70.9287,
+            71.7262,
+            73.9209
+          ],
+          "request_elapsed_ns": 1216336600,
+          "token_ready_offsets_ns": [
+            81977600,
+            156880600,
+            230427900,
+            305314800,
+            379607900,
+            452910700,
+            535366800,
+            619984300,
+            693106800,
+            771195500,
+            853621100,
+            931896300,
+            999400600,
+            1070329300,
+            1142055500,
+            1215976400
+          ],
+          "total_ms": 1216.3366,
+          "ttft_ms": 81.9776,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 251658240,
+            "end_allocated": 218150912,
+            "end_reserved": 251658240,
+            "peak_allocated": 232966144,
+            "peak_allocated_above_baseline": 14817792,
+            "peak_reserved": 251658240
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              40,
+              59,
+              54,
+              5,
+              40,
+              57,
+              57,
+              57,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              40
+            ]
+          ],
+          "next_token_latencies_ms": [
+            75.082,
+            75.9699,
+            75.8837,
+            74.1143,
+            78.1127,
+            74.1922,
+            71.9908,
+            79.5776,
+            73.5836,
+            73.5925,
+            73.4283,
+            74.0,
+            73.2594,
+            73.9779,
+            72.3791
+          ],
+          "request_elapsed_ns": 1206207300,
+          "token_ready_offsets_ns": [
+            86714500,
+            161796500,
+            237766400,
+            313650100,
+            387764400,
+            465877100,
+            540069300,
+            612060100,
+            691637700,
+            765221300,
+            838813800,
+            912242100,
+            986242100,
+            1059501500,
+            1133479400,
+            1205858500
+          ],
+          "total_ms": 1206.2073,
+          "ttft_ms": 86.7145,
+          "vram_bytes": {
+            "baseline_allocated": 218148352,
+            "baseline_reserved": 251658240,
+            "end_allocated": 218150912,
+            "end_reserved": 251658240,
+            "peak_allocated": 232966144,
+            "peak_allocated_above_baseline": 14817792,
+            "peak_reserved": 251658240
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 13.403100941433808,
+          "mean": 12.891400035263143,
+          "min": 12.054568621234607,
+          "p50": 13.0600122363608,
+          "p95": 13.367986198126353
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 139.0932,
+          "mean": 77.68046933333333,
+          "min": 67.5043,
+          "p50": 75.0346,
+          "p95": 90.56447
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 13.264718261943862,
+          "mean": 12.828385912031091,
+          "min": 12.047331858589322,
+          "p50": 12.988372970871138,
+          "p95": 13.242625313217218
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1328.0949,
+          "mean": 1248.72362,
+          "min": 1206.2073,
+          "p50": 1231.871,
+          "p95": 1314.69758
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 86.7145,
+          "mean": 83.18352,
+          "min": 80.7752,
+          "p50": 83.0178,
+          "p95": 86.0581
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218148352,
+            "min": 218148352
+          },
+          "baseline_reserved": {
+            "max": 251658240,
+            "min": 251658240
+          },
+          "end_allocated": {
+            "max": 218150912,
+            "min": 218150912
+          },
+          "end_reserved": {
+            "max": 251658240,
+            "min": 251658240
+          },
+          "peak_allocated": {
+            "max": 232966144,
+            "min": 232966144
+          },
+          "peak_allocated_above_baseline": {
+            "max": 14817792,
+            "min": 14817792
+          },
+          "peak_reserved": {
+            "max": 251658240,
+            "min": 251658240
+          }
+        }
+      },
+      "telemetry_after": "38, 8.59 W, 660 MHz, 34 %, 1748 MiB",
+      "telemetry_before": "41, 17.89 W, 1890 MHz, 15 %, 1712 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": {
+        "capacity": 528,
+        "kv_capacity_bytes": 21626880,
+        "kv_used_bytes": 21585920,
+        "metadata_capacity_bytes": 4752,
+        "used_columns": 527
+      },
+      "condition_order": 2,
+      "mode": "cached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "b94acf3129eae027c01c619bf6453fc66ab51ee3a05d7de9e71646c5a1322d9a",
+      "prompt_length": 512,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            73.8215,
+            72.434,
+            71.5685,
+            75.6586,
+            70.1734,
+            74.8511,
+            86.3105,
+            80.7726,
+            79.5113,
+            73.9018,
+            77.1501,
+            81.1051,
+            76.0826,
+            78.9981,
+            75.2647
+          ],
+          "request_elapsed_ns": 1234180400,
+          "token_ready_offsets_ns": [
+            86266900,
+            160088400,
+            232522400,
+            304090900,
+            379749500,
+            449922900,
+            524774000,
+            611084500,
+            691857100,
+            771368400,
+            845270200,
+            922420300,
+            1003525400,
+            1079608000,
+            1158606100,
+            1233870800
+          ],
+          "total_ms": 1234.1804,
+          "ttft_ms": 86.2669,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 293601280,
+            "end_allocated": 218157568,
+            "end_reserved": 293601280,
+            "peak_allocated": 275872256,
+            "peak_allocated_above_baseline": 57720832,
+            "peak_reserved": 293601280
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            92.9578,
+            87.5491,
+            72.5065,
+            70.6108,
+            71.4076,
+            69.9946,
+            70.4994,
+            71.6468,
+            80.8216,
+            80.3937,
+            69.7472,
+            75.5211,
+            70.6583,
+            72.1631,
+            71.6057
+          ],
+          "request_elapsed_ns": 1236278300,
+          "token_ready_offsets_ns": [
+            107879200,
+            200837000,
+            288386100,
+            360892600,
+            431503400,
+            502911000,
+            572905600,
+            643405000,
+            715051800,
+            795873400,
+            876267100,
+            946014300,
+            1021535400,
+            1092193700,
+            1164356800,
+            1235962500
+          ],
+          "total_ms": 1236.2783,
+          "ttft_ms": 107.8792,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 293601280,
+            "end_allocated": 218157568,
+            "end_reserved": 293601280,
+            "peak_allocated": 275872256,
+            "peak_allocated_above_baseline": 57720832,
+            "peak_reserved": 293601280
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            73.0603,
+            75.8753,
+            68.2798,
+            71.6832,
+            71.1453,
+            69.7981,
+            71.4349,
+            70.4119,
+            77.5229,
+            71.545,
+            72.2,
+            71.5928,
+            71.0645,
+            73.1158,
+            72.7204
+          ],
+          "request_elapsed_ns": 1174604400,
+          "token_ready_offsets_ns": [
+            92843000,
+            165903300,
+            241778600,
+            310058400,
+            381741600,
+            452886900,
+            522685000,
+            594119900,
+            664531800,
+            742054700,
+            813599700,
+            885799700,
+            957392500,
+            1028457000,
+            1101572800,
+            1174293200
+          ],
+          "total_ms": 1174.6044,
+          "ttft_ms": 92.843,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 293601280,
+            "end_allocated": 218157568,
+            "end_reserved": 293601280,
+            "peak_allocated": 275872256,
+            "peak_allocated_above_baseline": 57720832,
+            "peak_reserved": 293601280
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            71.0348,
+            70.1927,
+            72.644,
+            69.2763,
+            70.3782,
+            70.3174,
+            73.1974,
+            71.1502,
+            70.728,
+            69.0328,
+            70.57,
+            79.5531,
+            69.9489,
+            72.3454,
+            72.1653
+          ],
+          "request_elapsed_ns": 1179326100,
+          "token_ready_offsets_ns": [
+            106487000,
+            177521800,
+            247714500,
+            320358500,
+            389634800,
+            460013000,
+            530330400,
+            603527800,
+            674678000,
+            745406000,
+            814438800,
+            885008800,
+            964561900,
+            1034510800,
+            1106856200,
+            1179021500
+          ],
+          "total_ms": 1179.3261,
+          "ttft_ms": 106.487,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 293601280,
+            "end_allocated": 218157568,
+            "end_reserved": 293601280,
+            "peak_allocated": 275872256,
+            "peak_allocated_above_baseline": 57720832,
+            "peak_reserved": 293601280
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            70.9153,
+            74.0101,
+            72.7094,
+            75.9034,
+            70.2967,
+            71.7929,
+            71.0641,
+            74.5408,
+            96.5226,
+            88.5318,
+            90.8209,
+            104.606,
+            83.5743,
+            83.2967,
+            74.5945
+          ],
+          "request_elapsed_ns": 1308813900,
+          "token_ready_offsets_ns": [
+            105149400,
+            176064700,
+            250074800,
+            322784200,
+            398687600,
+            468984300,
+            540777200,
+            611841300,
+            686382100,
+            782904700,
+            871436500,
+            962257400,
+            1066863400,
+            1150437700,
+            1233734400,
+            1308328900
+          ],
+          "total_ms": 1308.8139,
+          "ttft_ms": 105.1494,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 293601280,
+            "end_allocated": 218157568,
+            "end_reserved": 293601280,
+            "peak_allocated": 275872256,
+            "peak_allocated_above_baseline": 57720832,
+            "peak_reserved": 293601280
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 13.985564100735221,
+          "mean": 13.33807967537498,
+          "min": 12.466967730085162,
+          "p50": 13.2968903980761,
+          "p95": 13.962504121856318
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 104.606,
+          "mean": 75.10468533333332,
+          "min": 68.2798,
+          "p50": 72.434,
+          "p95": 89.21853
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 13.621607410971729,
+          "mean": 13.063925106691844,
+          "min": 12.224809042752373,
+          "p50": 12.96406911015602,
+          "p95": 13.610699970915515
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1308.8139,
+          "mean": 1226.6406200000001,
+          "min": 1174.6044,
+          "p50": 1234.1804,
+          "p95": 1294.3067800000001
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 107.8792,
+          "mean": 99.7251,
+          "min": 86.2669,
+          "p50": 105.1494,
+          "p95": 107.60076
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218151424,
+            "min": 218151424
+          },
+          "baseline_reserved": {
+            "max": 293601280,
+            "min": 293601280
+          },
+          "end_allocated": {
+            "max": 218157568,
+            "min": 218157568
+          },
+          "end_reserved": {
+            "max": 293601280,
+            "min": 293601280
+          },
+          "peak_allocated": {
+            "max": 275872256,
+            "min": 275872256
+          },
+          "peak_allocated_above_baseline": {
+            "max": 57720832,
+            "min": 57720832
+          },
+          "peak_reserved": {
+            "max": 293601280,
+            "min": 293601280
+          }
+        }
+      },
+      "telemetry_after": "38, 9.52 W, 555 MHz, 18 %, 1803 MiB",
+      "telemetry_before": "38, 8.59 W, 660 MHz, 34 %, 1718 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": null,
+      "condition_order": 3,
+      "mode": "uncached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "b94acf3129eae027c01c619bf6453fc66ab51ee3a05d7de9e71646c5a1322d9a",
+      "prompt_length": 512,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            74.5384,
+            70.648,
+            68.485,
+            68.1594,
+            75.0209,
+            71.1588,
+            71.4659,
+            70.1208,
+            68.6088,
+            69.4545,
+            69.9915,
+            72.9043,
+            83.4347,
+            72.5068,
+            71.4615
+          ],
+          "request_elapsed_ns": 1148921300,
+          "token_ready_offsets_ns": [
+            70714200,
+            145252600,
+            215900600,
+            284385600,
+            352545000,
+            427565900,
+            498724700,
+            570190600,
+            640311400,
+            708920200,
+            778374700,
+            848366200,
+            921270500,
+            1004705200,
+            1077212000,
+            1148673500
+          ],
+          "total_ms": 1148.9213,
+          "ttft_ms": 70.7142,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 295698432,
+            "end_allocated": 218157568,
+            "end_reserved": 295698432,
+            "peak_allocated": 272129536,
+            "peak_allocated_above_baseline": 53978112,
+            "peak_reserved": 295698432
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            68.186,
+            69.3828,
+            77.5143,
+            70.5015,
+            69.9414,
+            68.7591,
+            68.9342,
+            72.3661,
+            69.3142,
+            74.0388,
+            70.8419,
+            68.7178,
+            70.0879,
+            73.4086,
+            74.2377
+          ],
+          "request_elapsed_ns": 1136057300,
+          "token_ready_offsets_ns": [
+            69583800,
+            137769800,
+            207152600,
+            284666900,
+            355168400,
+            425109800,
+            493868900,
+            562803100,
+            635169200,
+            704483400,
+            778522200,
+            849364100,
+            918081900,
+            988169800,
+            1061578400,
+            1135816100
+          ],
+          "total_ms": 1136.0573,
+          "ttft_ms": 69.5838,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 295698432,
+            "end_allocated": 218157568,
+            "end_reserved": 295698432,
+            "peak_allocated": 272129536,
+            "peak_allocated_above_baseline": 53978112,
+            "peak_reserved": 295698432
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            73.3681,
+            68.3324,
+            72.0571,
+            71.3828,
+            72.1018,
+            75.2742,
+            70.8268,
+            70.2671,
+            69.7474,
+            68.858,
+            71.5045,
+            70.1625,
+            71.1336,
+            71.3002,
+            72.2742
+          ],
+          "request_elapsed_ns": 1149767500,
+          "token_ready_offsets_ns": [
+            80931100,
+            154299200,
+            222631600,
+            294688700,
+            366071500,
+            438173300,
+            513447500,
+            584274300,
+            654541400,
+            724288800,
+            793146800,
+            864651300,
+            934813800,
+            1005947400,
+            1077247600,
+            1149521800
+          ],
+          "total_ms": 1149.7675,
+          "ttft_ms": 80.9311,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 295698432,
+            "end_allocated": 218157568,
+            "end_reserved": 295698432,
+            "peak_allocated": 272129536,
+            "peak_allocated_above_baseline": 53978112,
+            "peak_reserved": 295698432
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            72.1765,
+            73.4687,
+            72.9373,
+            70.8718,
+            72.4128,
+            71.9482,
+            80.225,
+            71.3582,
+            80.0303,
+            69.5734,
+            69.9185,
+            74.8583,
+            71.9983,
+            69.1125,
+            71.9654
+          ],
+          "request_elapsed_ns": 1166629200,
+          "token_ready_offsets_ns": [
+            73529700,
+            145706200,
+            219174900,
+            292112200,
+            362984000,
+            435396800,
+            507345000,
+            587570000,
+            658928200,
+            738958500,
+            808531900,
+            878450400,
+            953308700,
+            1025307000,
+            1094419500,
+            1166384900
+          ],
+          "total_ms": 1166.6292,
+          "ttft_ms": 73.5297,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 295698432,
+            "end_allocated": 218157568,
+            "end_reserved": 295698432,
+            "peak_allocated": 272129536,
+            "peak_allocated_above_baseline": 53978112,
+            "peak_reserved": 295698432
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          ],
+          "next_token_latencies_ms": [
+            70.7533,
+            74.2699,
+            69.5761,
+            82.5192,
+            69.5914,
+            69.8533,
+            72.4032,
+            69.6815,
+            70.624,
+            70.1946,
+            71.4452,
+            69.5486,
+            72.6922,
+            77.7663,
+            76.5333
+          ],
+          "request_elapsed_ns": 1158003900,
+          "token_ready_offsets_ns": [
+            70330800,
+            141084100,
+            215354000,
+            284930100,
+            367449300,
+            437040700,
+            506894000,
+            579297200,
+            648978700,
+            719602700,
+            789797300,
+            861242500,
+            930791100,
+            1003483300,
+            1081249600,
+            1157782900
+          ],
+          "total_ms": 1158.0039,
+          "ttft_ms": 70.3308,
+          "vram_bytes": {
+            "baseline_allocated": 218151424,
+            "baseline_reserved": 295698432,
+            "end_allocated": 218157568,
+            "end_reserved": 295698432,
+            "peak_allocated": 272129536,
+            "peak_allocated_above_baseline": 53978112,
+            "peak_reserved": 295698432
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 14.068228846565614,
+          "mean": 13.907963317630154,
+          "min": 13.725514596993271,
+          "p50": 13.915182140921276,
+          "p95": 14.062019076835867
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 83.4347,
+          "mean": 71.90786133333334,
+          "min": 68.1594,
+          "p50": 71.3002,
+          "p95": 78.4455
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 14.083796653566683,
+          "mean": 13.891473014865639,
+          "min": 13.714726152919882,
+          "p50": 13.915856901504,
+          "p95": 14.052258556022233
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1166.6292,
+          "mean": 1151.87584,
+          "min": 1136.0573,
+          "p50": 1149.7675,
+          "p95": 1164.90414
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 80.9311,
+          "mean": 73.01792,
+          "min": 69.5838,
+          "p50": 70.7142,
+          "p95": 79.45082
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218151424,
+            "min": 218151424
+          },
+          "baseline_reserved": {
+            "max": 295698432,
+            "min": 295698432
+          },
+          "end_allocated": {
+            "max": 218157568,
+            "min": 218157568
+          },
+          "end_reserved": {
+            "max": 295698432,
+            "min": 295698432
+          },
+          "peak_allocated": {
+            "max": 272129536,
+            "min": 272129536
+          },
+          "peak_allocated_above_baseline": {
+            "max": 53978112,
+            "min": 53978112
+          },
+          "peak_reserved": {
+            "max": 295698432,
+            "min": 295698432
+          }
+        }
+      },
+      "telemetry_after": "42, 21.91 W, 1365 MHz, 41 %, 1787 MiB",
+      "telemetry_before": "38, 8.78 W, 555 MHz, 10 %, 1733 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": null,
+      "condition_order": 4,
+      "mode": "uncached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "96a0344a2128b529f8061c2d55db187435266e7022b2f9acb30bf87d1b381537",
+      "prompt_length": 1024,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            89.7186,
+            89.7858,
+            91.9229,
+            91.3456,
+            91.6091,
+            90.5491,
+            99.3391,
+            90.8766,
+            104.8116,
+            94.5007,
+            86.8762,
+            89.6145,
+            90.2912,
+            90.9243,
+            90.6269
+          ],
+          "request_elapsed_ns": 1475360700,
+          "token_ready_offsets_ns": [
+            92319300,
+            182037900,
+            271823700,
+            363746600,
+            455092200,
+            546701300,
+            637250400,
+            736589500,
+            827466100,
+            932277700,
+            1026778400,
+            1113654600,
+            1203269100,
+            1293560300,
+            1384484600,
+            1475111500
+          ],
+          "total_ms": 1475.3607,
+          "ttft_ms": 92.3193,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 522190848,
+            "end_allocated": 218166784,
+            "end_reserved": 522190848,
+            "peak_allocated": 377939456,
+            "peak_allocated_above_baseline": 159783424,
+            "peak_reserved": 522190848
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            88.7395,
+            90.9809,
+            96.6939,
+            92.1064,
+            93.1265,
+            101.9439,
+            89.2514,
+            93.229,
+            91.6125,
+            97.3015,
+            93.0289,
+            89.8203,
+            93.741,
+            91.3924,
+            92.3264
+          ],
+          "request_elapsed_ns": 1485991000,
+          "token_ready_offsets_ns": [
+            90446000,
+            179185500,
+            270166400,
+            366860300,
+            458966700,
+            552093200,
+            654037100,
+            743288500,
+            836517500,
+            928130000,
+            1025431500,
+            1118460400,
+            1208280700,
+            1302021700,
+            1393414100,
+            1485740500
+          ],
+          "total_ms": 1485.991,
+          "ttft_ms": 90.446,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 522190848,
+            "end_allocated": 218166784,
+            "end_reserved": 522190848,
+            "peak_allocated": 377939456,
+            "peak_allocated_above_baseline": 159783424,
+            "peak_reserved": 522190848
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            91.1781,
+            93.4015,
+            91.2699,
+            104.4209,
+            91.4499,
+            90.638,
+            89.7635,
+            89.3285,
+            89.8185,
+            89.9482,
+            98.8928,
+            92.2015,
+            90.4415,
+            90.4929,
+            89.7056
+          ],
+          "request_elapsed_ns": 1472439600,
+          "token_ready_offsets_ns": [
+            89237300,
+            180415400,
+            273816900,
+            365086800,
+            469507700,
+            560957600,
+            651595600,
+            741359100,
+            830687600,
+            920506100,
+            1010454300,
+            1109347100,
+            1201548600,
+            1291990100,
+            1382483000,
+            1472188600
+          ],
+          "total_ms": 1472.4396,
+          "ttft_ms": 89.2373,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 522190848,
+            "end_allocated": 218166784,
+            "end_reserved": 522190848,
+            "peak_allocated": 377939456,
+            "peak_allocated_above_baseline": 159783424,
+            "peak_reserved": 522190848
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            95.1473,
+            90.9809,
+            103.4082,
+            98.3066,
+            94.1439,
+            89.8039,
+            90.1598,
+            88.473,
+            93.6339,
+            90.7052,
+            108.108,
+            93.2157,
+            92.7338,
+            90.7996,
+            95.3013
+          ],
+          "request_elapsed_ns": 1505838300,
+          "token_ready_offsets_ns": [
+            90663800,
+            185811100,
+            276792000,
+            380200200,
+            478506800,
+            572650700,
+            662454600,
+            752614400,
+            841087400,
+            934721300,
+            1025426500,
+            1133534500,
+            1226750200,
+            1319484000,
+            1410283600,
+            1505584900
+          ],
+          "total_ms": 1505.8383,
+          "ttft_ms": 90.6638,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 522190848,
+            "end_allocated": 218166784,
+            "end_reserved": 522190848,
+            "peak_allocated": 377939456,
+            "peak_allocated_above_baseline": 159783424,
+            "peak_reserved": 522190848
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            93.2578,
+            94.6363,
+            94.8242,
+            90.3236,
+            95.4852,
+            90.9281,
+            89.889,
+            89.9904,
+            96.1387,
+            99.6927,
+            95.8023,
+            92.0167,
+            91.7019,
+            90.6072,
+            109.5599
+          ],
+          "request_elapsed_ns": 1508322200,
+          "token_ready_offsets_ns": [
+            93224300,
+            186482100,
+            281118400,
+            375942600,
+            466266200,
+            561751400,
+            652679500,
+            742568500,
+            832558900,
+            928697600,
+            1028390300,
+            1124192600,
+            1216209300,
+            1307911200,
+            1398518400,
+            1508078300
+          ],
+          "total_ms": 1508.3222,
+          "ttft_ms": 93.2243,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 522190848,
+            "end_allocated": 218166784,
+            "end_reserved": 522190848,
+            "peak_allocated": 377939456,
+            "peak_allocated_above_baseline": 159783424,
+            "peak_reserved": 522190848
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 10.847616872585773,
+          "mean": 10.729500576415663,
+          "min": 10.601297839151597,
+          "p50": 10.750418639219175,
+          "p95": 10.847367282329857
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 109.5599,
+          "mean": 93.21084133333332,
+          "min": 86.8762,
+          "p50": 91.6091,
+          "p95": 103.71200999999999
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 10.866320085387544,
+          "mean": 10.742295001708834,
+          "min": 10.607813105184025,
+          "p50": 10.767225373504955,
+          "p95": 10.862017190834175
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1508.3222,
+          "mean": 1489.5903600000001,
+          "min": 1472.4396,
+          "p50": 1485.991,
+          "p95": 1507.8254200000001
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 93.2243,
+          "mean": 91.17814000000001,
+          "min": 89.2373,
+          "p50": 90.6638,
+          "p95": 93.0433
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218156032,
+            "min": 218156032
+          },
+          "baseline_reserved": {
+            "max": 522190848,
+            "min": 522190848
+          },
+          "end_allocated": {
+            "max": 218166784,
+            "min": 218166784
+          },
+          "end_reserved": {
+            "max": 522190848,
+            "min": 522190848
+          },
+          "peak_allocated": {
+            "max": 377939456,
+            "min": 377939456
+          },
+          "peak_allocated_above_baseline": {
+            "max": 159783424,
+            "min": 159783424
+          },
+          "peak_reserved": {
+            "max": 522190848,
+            "min": 522190848
+          }
+        }
+      },
+      "telemetry_after": "57, 57.82 W, 2505 MHz, 57 %, 1994 MiB",
+      "telemetry_before": "42, 21.91 W, 1365 MHz, 41 %, 1715 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": {
+        "capacity": 1040,
+        "kv_capacity_bytes": 42598400,
+        "kv_used_bytes": 42557440,
+        "metadata_capacity_bytes": 9360,
+        "used_columns": 1039
+      },
+      "condition_order": 5,
+      "mode": "cached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "96a0344a2128b529f8061c2d55db187435266e7022b2f9acb30bf87d1b381537",
+      "prompt_length": 1024,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            72.2734,
+            85.3692,
+            71.3499,
+            68.9299,
+            71.2587,
+            71.2091,
+            71.4125,
+            76.1029,
+            70.4549,
+            74.7211,
+            80.0758,
+            76.7742,
+            72.2564,
+            71.322,
+            71.216
+          ],
+          "request_elapsed_ns": 1216433900,
+          "token_ready_offsets_ns": [
+            111347300,
+            183620700,
+            268989900,
+            340339800,
+            409269700,
+            480528400,
+            551737500,
+            623150000,
+            699252900,
+            769707800,
+            844428900,
+            924504700,
+            1001278900,
+            1073535300,
+            1144857300,
+            1216073300
+          ],
+          "total_ms": 1216.4339,
+          "ttft_ms": 111.3473,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 408944640,
+            "end_allocated": 218166784,
+            "end_reserved": 408944640,
+            "peak_allocated": 377193984,
+            "peak_allocated_above_baseline": 159037952,
+            "peak_reserved": 408944640
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            70.8006,
+            76.2518,
+            78.9696,
+            70.5678,
+            69.7496,
+            74.8207,
+            73.6432,
+            96.694,
+            90.1258,
+            85.3523,
+            84.0645,
+            87.1663,
+            90.0124,
+            81.5795,
+            70.9795
+          ],
+          "request_elapsed_ns": 1313743800,
+          "token_ready_offsets_ns": [
+            112649500,
+            183450100,
+            259701900,
+            338671500,
+            409239300,
+            478988900,
+            553809600,
+            627452800,
+            724146800,
+            814272600,
+            899624900,
+            983689400,
+            1070855700,
+            1160868100,
+            1242447600,
+            1313427100
+          ],
+          "total_ms": 1313.7438,
+          "ttft_ms": 112.6495,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 408944640,
+            "end_allocated": 218166784,
+            "end_reserved": 408944640,
+            "peak_allocated": 377193984,
+            "peak_allocated_above_baseline": 159037952,
+            "peak_reserved": 408944640
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            72.592,
+            79.428,
+            68.8286,
+            69.939,
+            70.6775,
+            68.5002,
+            70.4504,
+            70.0504,
+            68.8962,
+            68.7784,
+            72.8877,
+            70.4323,
+            70.9231,
+            78.4024,
+            70.2274
+          ],
+          "request_elapsed_ns": 1193460200,
+          "token_ready_offsets_ns": [
+            122133200,
+            194725200,
+            274153200,
+            342981800,
+            412920800,
+            483598300,
+            552098500,
+            622548900,
+            692599300,
+            761495500,
+            830273900,
+            903161600,
+            973593900,
+            1044517000,
+            1122919400,
+            1193146800
+          ],
+          "total_ms": 1193.4602,
+          "ttft_ms": 122.1332,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 408944640,
+            "end_allocated": 218166784,
+            "end_reserved": 408944640,
+            "peak_allocated": 377193984,
+            "peak_allocated_above_baseline": 159037952,
+            "peak_reserved": 408944640
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            71.1844,
+            78.7183,
+            72.4868,
+            72.1656,
+            71.9036,
+            71.9296,
+            69.0303,
+            76.1811,
+            77.9052,
+            77.4029,
+            76.9872,
+            77.6313,
+            74.0799,
+            71.0432,
+            93.746
+          ],
+          "request_elapsed_ns": 1272647600,
+          "token_ready_offsets_ns": [
+            139903200,
+            211087600,
+            289805900,
+            362292700,
+            434458300,
+            506361900,
+            578291500,
+            647321800,
+            723502900,
+            801408100,
+            878811000,
+            955798200,
+            1033429500,
+            1107509400,
+            1178552600,
+            1272298600
+          ],
+          "total_ms": 1272.6476,
+          "ttft_ms": 139.9032,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 408944640,
+            "end_allocated": 218166784,
+            "end_reserved": 408944640,
+            "peak_allocated": 377193984,
+            "peak_allocated_above_baseline": 159037952,
+            "peak_reserved": 408944640
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            74.1214,
+            69.2426,
+            69.8137,
+            68.1894,
+            71.8645,
+            70.7009,
+            70.7712,
+            70.6579,
+            72.6682,
+            76.0925,
+            93.2055,
+            71.4413,
+            69.3515,
+            74.6602,
+            73.4129
+          ],
+          "request_elapsed_ns": 1230947300,
+          "token_ready_offsets_ns": [
+            134437700,
+            208559100,
+            277801700,
+            347615400,
+            415804800,
+            487669300,
+            558370200,
+            629141400,
+            699799300,
+            772467500,
+            848560000,
+            941765500,
+            1013206800,
+            1082558300,
+            1157218500,
+            1230631400
+          ],
+          "total_ms": 1230.9473,
+          "ttft_ms": 134.4377,
+          "vram_bytes": {
+            "baseline_allocated": 218156032,
+            "baseline_reserved": 408944640,
+            "end_allocated": 218166784,
+            "end_reserved": 408944640,
+            "peak_allocated": 377193984,
+            "peak_allocated_above_baseline": 159037952,
+            "peak_reserved": 408944640
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 14.005424394237384,
+          "mean": 13.401065342297542,
+          "min": 12.49190524540098,
+          "p50": 13.578027492790072,
+          "p95": 13.941082118453581
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 96.694,
+          "mean": 74.73475066666667,
+          "min": 68.1894,
+          "p50": 72.1656,
+          "p95": 90.04642
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 13.406395956899107,
+          "mean": 12.861773407592363,
+          "min": 12.178934735981247,
+          "p50": 12.998119415835268,
+          "p95": 13.355757032943599
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1313.7438,
+          "mean": 1245.4465599999999,
+          "min": 1193.4602,
+          "p50": 1230.9473,
+          "p95": 1305.52456
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 139.9032,
+          "mean": 124.09418000000001,
+          "min": 111.3473,
+          "p50": 122.1332,
+          "p95": 138.8101
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218156032,
+            "min": 218156032
+          },
+          "baseline_reserved": {
+            "max": 408944640,
+            "min": 408944640
+          },
+          "end_allocated": {
+            "max": 218166784,
+            "min": 218166784
+          },
+          "end_reserved": {
+            "max": 408944640,
+            "min": 408944640
+          },
+          "peak_allocated": {
+            "max": 377193984,
+            "min": 377193984
+          },
+          "peak_allocated_above_baseline": {
+            "max": 159037952,
+            "min": 159037952
+          },
+          "peak_reserved": {
+            "max": 408944640,
+            "min": 408944640
+          }
+        }
+      },
+      "telemetry_after": "41, 12.48 W, 1200 MHz, 14 %, 1959 MiB",
+      "telemetry_before": "57, 57.82 W, 2505 MHz, 57 %, 1706 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": {
+        "capacity": 2064,
+        "kv_capacity_bytes": 84541440,
+        "kv_used_bytes": 84500480,
+        "metadata_capacity_bytes": 18576,
+        "used_columns": 2063
+      },
+      "condition_order": 6,
+      "mode": "cached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "9187f3bc0165e59a9f7461f24a25a5d01e4484eddf5cf5a487cbfb5fe03e6950",
+      "prompt_length": 2048,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            71.8427,
+            76.7584,
+            69.6537,
+            74.0059,
+            74.4034,
+            77.9907,
+            104.8943,
+            85.3107,
+            73.062,
+            81.8329,
+            71.5477,
+            71.0617,
+            70.5758,
+            69.4473,
+            77.0802
+          ],
+          "request_elapsed_ns": 1352015200,
+          "token_ready_offsets_ns": [
+            202217900,
+            274060600,
+            350819000,
+            420472700,
+            494478600,
+            568882000,
+            646872700,
+            751767000,
+            837077700,
+            910139700,
+            991972600,
+            1063520300,
+            1134582000,
+            1205157800,
+            1274605100,
+            1351685300
+          ],
+          "total_ms": 1352.0152,
+          "ttft_ms": 202.2179,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 903872512,
+            "end_allocated": 218185216,
+            "end_reserved": 903872512,
+            "peak_allocated": 743201280,
+            "peak_allocated_above_baseline": 525036032,
+            "peak_reserved": 903872512
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            72.6553,
+            92.3432,
+            90.8653,
+            75.7668,
+            71.6213,
+            70.8484,
+            71.5059,
+            71.3041,
+            71.305,
+            70.1442,
+            70.3455,
+            79.7781,
+            71.8476,
+            70.5415,
+            84.2075
+          ],
+          "request_elapsed_ns": 1341727000,
+          "token_ready_offsets_ns": [
+            206301900,
+            278957200,
+            371300400,
+            462165700,
+            537932500,
+            609553800,
+            680402200,
+            751908100,
+            823212200,
+            894517200,
+            964661400,
+            1035006900,
+            1114785000,
+            1186632600,
+            1257174100,
+            1341381600
+          ],
+          "total_ms": 1341.727,
+          "ttft_ms": 206.3019,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 903872512,
+            "end_allocated": 218185216,
+            "end_reserved": 903872512,
+            "peak_allocated": 743201280,
+            "peak_allocated_above_baseline": 525036032,
+            "peak_reserved": 903872512
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            74.286,
+            74.169,
+            81.7362,
+            75.8628,
+            70.0018,
+            77.6393,
+            72.3433,
+            70.8795,
+            71.0801,
+            76.1315,
+            74.5819,
+            69.7066,
+            72.6144,
+            71.2891,
+            106.3865
+          ],
+          "request_elapsed_ns": 1353594700,
+          "token_ready_offsets_ns": [
+            214565200,
+            288851200,
+            363020200,
+            444756400,
+            520619200,
+            590621000,
+            668260300,
+            740603600,
+            811483100,
+            882563200,
+            958694700,
+            1033276600,
+            1102983200,
+            1175597600,
+            1246886700,
+            1353273200
+          ],
+          "total_ms": 1353.5947,
+          "ttft_ms": 214.5652,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 903872512,
+            "end_allocated": 218185216,
+            "end_reserved": 903872512,
+            "peak_allocated": 743201280,
+            "peak_allocated_above_baseline": 525036032,
+            "peak_reserved": 903872512
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            87.3763,
+            81.4302,
+            90.3201,
+            90.1197,
+            77.2549,
+            84.164,
+            76.6517,
+            72.0461,
+            72.1293,
+            74.0181,
+            77.3643,
+            71.8449,
+            72.2962,
+            73.9016,
+            79.6221
+          ],
+          "request_elapsed_ns": 1389280100,
+          "token_ready_offsets_ns": [
+            208420100,
+            295796400,
+            377226600,
+            467546700,
+            557666400,
+            634921300,
+            719085300,
+            795737000,
+            867783100,
+            939912400,
+            1013930500,
+            1091294800,
+            1163139700,
+            1235435900,
+            1309337500,
+            1388959600
+          ],
+          "total_ms": 1389.2801,
+          "ttft_ms": 208.4201,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 903872512,
+            "end_allocated": 218185216,
+            "end_reserved": 903872512,
+            "peak_allocated": 743201280,
+            "peak_allocated_above_baseline": 525036032,
+            "peak_reserved": 903872512
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            77.0991,
+            74.4582,
+            68.8423,
+            66.6082,
+            69.7696,
+            66.7593,
+            66.9844,
+            66.4752,
+            70.1011,
+            70.6366,
+            86.6849,
+            78.6174,
+            72.9747,
+            72.0039,
+            84.4944
+          ],
+          "request_elapsed_ns": 1295907800,
+          "token_ready_offsets_ns": [
+            203061000,
+            280160100,
+            354618300,
+            423460600,
+            490068800,
+            559838400,
+            626597700,
+            693582100,
+            760057300,
+            830158400,
+            900795000,
+            987479900,
+            1066097300,
+            1139072000,
+            1211075900,
+            1295570300
+          ],
+          "total_ms": 1295.9078,
+          "ttft_ms": 203.061,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 903872512,
+            "end_allocated": 218185216,
+            "end_reserved": 903872512,
+            "peak_allocated": 743201280,
+            "peak_allocated_above_baseline": 525036032,
+            "peak_reserved": 903872512
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 13.729860240091321,
+          "mean": 13.174638459837585,
+          "min": 12.706055155291287,
+          "p50": 13.172823937304383,
+          "p95": 13.626874407049856
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 106.3865,
+          "mean": 75.95071866666666,
+          "min": 66.4752,
+          "p50": 73.062,
+          "p95": 90.48366
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 12.346557370825302,
+          "mean": 11.888561348292958,
+          "min": 11.51675605228924,
+          "p50": 11.83418647956029,
+          "p95": 12.262231814063707
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 1389.2801,
+          "mean": 1346.50496,
+          "min": 1295.9078,
+          "p50": 1352.0152,
+          "p95": 1382.14302
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 214.5652,
+          "mean": 206.91322,
+          "min": 202.2179,
+          "p50": 206.3019,
+          "p95": 213.33618
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218165248,
+            "min": 218165248
+          },
+          "baseline_reserved": {
+            "max": 903872512,
+            "min": 903872512
+          },
+          "end_allocated": {
+            "max": 218185216,
+            "min": 218185216
+          },
+          "end_reserved": {
+            "max": 903872512,
+            "min": 903872512
+          },
+          "peak_allocated": {
+            "max": 743201280,
+            "min": 743201280
+          },
+          "peak_allocated_above_baseline": {
+            "max": 525036032,
+            "min": 525036032
+          },
+          "peak_reserved": {
+            "max": 903872512,
+            "min": 903872512
+          }
+        }
+      },
+      "telemetry_after": "45, 29.26 W, 2520 MHz, 8 %, 2356 MiB",
+      "telemetry_before": "41, 12.48 W, 1200 MHz, 14 %, 1779 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    },
+    {
+      "batch_size": 1,
+      "cache_payload_formula_bytes": null,
+      "condition_order": 7,
+      "mode": "uncached",
+      "new_tokens": 16,
+      "prompt_ids_sha256": "9187f3bc0165e59a9f7461f24a25a5d01e4484eddf5cf5a487cbfb5fe03e6950",
+      "prompt_length": 2048,
+      "repeats": 5,
+      "samples": [
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            199.5464,
+            196.9771,
+            197.4157,
+            200.8475,
+            198.2339,
+            197.8262,
+            201.5325,
+            201.5106,
+            199.2058,
+            199.9618,
+            199.5587,
+            198.7075,
+            202.1582,
+            203.5152,
+            205.0938
+          ],
+          "request_elapsed_ns": 3203478500,
+          "token_ready_offsets_ns": [
+            201139000,
+            400685400,
+            597662500,
+            795078200,
+            995925700,
+            1194159600,
+            1391985800,
+            1593518300,
+            1795028900,
+            1994234700,
+            2194196500,
+            2393755200,
+            2592462700,
+            2794620900,
+            2998136100,
+            3203229900
+          ],
+          "total_ms": 3203.4785,
+          "ttft_ms": 201.139,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 1094713344,
+            "end_allocated": 218185216,
+            "end_reserved": 1094713344,
+            "peak_allocated": 741322752,
+            "peak_allocated_above_baseline": 523157504,
+            "peak_reserved": 1094713344
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            200.5324,
+            200.5026,
+            195.3388,
+            195.836,
+            201.657,
+            199.5356,
+            200.3705,
+            200.4414,
+            201.3837,
+            197.5167,
+            197.7388,
+            209.767,
+            212.083,
+            206.5128,
+            196.6703
+          ],
+          "request_elapsed_ns": 3213817900,
+          "token_ready_offsets_ns": [
+            197672300,
+            398204700,
+            598707300,
+            794046100,
+            989882100,
+            1191539100,
+            1391074700,
+            1591445200,
+            1791886600,
+            1993270300,
+            2190787000,
+            2388525800,
+            2598292800,
+            2810375800,
+            3016888600,
+            3213558900
+          ],
+          "total_ms": 3213.8179,
+          "ttft_ms": 197.6723,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 1094713344,
+            "end_allocated": 218185216,
+            "end_reserved": 1094713344,
+            "peak_allocated": 741322752,
+            "peak_allocated_above_baseline": 523157504,
+            "peak_reserved": 1094713344
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            198.2855,
+            200.0149,
+            207.2384,
+            198.3876,
+            199.4696,
+            199.4315,
+            196.6318,
+            203.2991,
+            201.0509,
+            198.088,
+            201.5416,
+            196.9553,
+            198.2162,
+            200.8794,
+            198.3314
+          ],
+          "request_elapsed_ns": 3193222500,
+          "token_ready_offsets_ns": [
+            195150100,
+            393435600,
+            593450500,
+            800688900,
+            999076500,
+            1198546100,
+            1397977600,
+            1594609400,
+            1797908500,
+            1998959400,
+            2197047400,
+            2398589000,
+            2595544300,
+            2793760500,
+            2994639900,
+            3192971300
+          ],
+          "total_ms": 3193.2225,
+          "ttft_ms": 195.1501,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 1094713344,
+            "end_allocated": 218185216,
+            "end_reserved": 1094713344,
+            "peak_allocated": 741322752,
+            "peak_allocated_above_baseline": 523157504,
+            "peak_reserved": 1094713344
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            199.8179,
+            200.2144,
+            197.5905,
+            198.578,
+            199.9795,
+            205.8865,
+            202.9536,
+            202.138,
+            199.7507,
+            198.3719,
+            201.7156,
+            199.3106,
+            235.5117,
+            239.3397,
+            229.497
+          ],
+          "request_elapsed_ns": 3306796400,
+          "token_ready_offsets_ns": [
+            195842300,
+            395660200,
+            595874600,
+            793465100,
+            992043100,
+            1192022600,
+            1397909100,
+            1600862700,
+            1803000700,
+            2002751400,
+            2201123300,
+            2402838900,
+            2602149500,
+            2837661200,
+            3077000900,
+            3306497900
+          ],
+          "total_ms": 3306.7964,
+          "ttft_ms": 195.8423,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 1094713344,
+            "end_allocated": 218185216,
+            "end_reserved": 1094713344,
+            "peak_allocated": 741322752,
+            "peak_allocated_above_baseline": 523157504,
+            "peak_reserved": 1094713344
+          }
+        },
+        {
+          "generated_ids": [
+            [
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55,
+              55
+            ]
+          ],
+          "next_token_latencies_ms": [
+            235.9885,
+            236.2373,
+            220.5949,
+            219.2542,
+            206.9436,
+            225.1699,
+            226.676,
+            209.6173,
+            218.0884,
+            216.4248,
+            212.5078,
+            214.9998,
+            215.6372,
+            221.8667,
+            220.1475
+          ],
+          "request_elapsed_ns": 3516314400,
+          "token_ready_offsets_ns": [
+            215918300,
+            451906800,
+            688144100,
+            908739000,
+            1127993200,
+            1334936800,
+            1560106700,
+            1786782700,
+            1996400000,
+            2214488400,
+            2430913200,
+            2643421000,
+            2858420800,
+            3074058000,
+            3295924700,
+            3516072200
+          ],
+          "total_ms": 3516.3144,
+          "ttft_ms": 215.9183,
+          "vram_bytes": {
+            "baseline_allocated": 218165248,
+            "baseline_reserved": 1094713344,
+            "end_allocated": 218185216,
+            "end_reserved": 1094713344,
+            "peak_allocated": 741322752,
+            "peak_allocated_above_baseline": 523157504,
+            "peak_reserved": 1094713344
+          }
+        }
+      ],
+      "summary": {
+        "decode_tokens_per_second": {
+          "count": 5,
+          "max": 5.003633972566477,
+          "mean": 4.868238109430312,
+          "min": 4.5452425718691485,
+          "p50": 4.973661808106446,
+          "p95": 5.0022106968107245
+        },
+        "next_token_latency_ms": {
+          "count": 75,
+          "max": 239.3397,
+          "mean": 205.68810933333333,
+          "min": 195.3388,
+          "p50": 200.8475,
+          "p95": 231.30140999999998
+        },
+        "overall_tokens_per_second": {
+          "count": 5,
+          "max": 5.010612320312788,
+          "mean": 4.874484820172393,
+          "min": 4.550218831399149,
+          "p50": 4.978502360074602,
+          "p95": 5.007404005354087
+        },
+        "total_ms": {
+          "count": 5,
+          "max": 3516.3144,
+          "mean": 3286.7259399999994,
+          "min": 3193.2225,
+          "p50": 3213.8179,
+          "p95": 3474.4108
+        },
+        "ttft_ms": {
+          "count": 5,
+          "max": 215.9183,
+          "mean": 201.1444,
+          "min": 195.1501,
+          "p50": 197.6723,
+          "p95": 212.96244
+        },
+        "vram_bytes": {
+          "baseline_allocated": {
+            "max": 218165248,
+            "min": 218165248
+          },
+          "baseline_reserved": {
+            "max": 1094713344,
+            "min": 1094713344
+          },
+          "end_allocated": {
+            "max": 218185216,
+            "min": 218185216
+          },
+          "end_reserved": {
+            "max": 1094713344,
+            "min": 1094713344
+          },
+          "peak_allocated": {
+            "max": 741322752,
+            "min": 741322752
+          },
+          "peak_allocated_above_baseline": {
+            "max": 523157504,
+            "min": 523157504
+          },
+          "peak_reserved": {
+            "max": 1094713344,
+            "min": 1094713344
+          }
+        }
+      },
+      "telemetry_after": "62, 68.16 W, 2505 MHz, 77 %, 2643 MiB",
+      "telemetry_before": "45, 29.26 W, 2520 MHz, 8 %, 1704 MiB",
+      "token_ids_match_reference_so_far": true,
+      "warmup": 2
+    }
+  ],
+  "telemetry": [
+    {
+      "after": "39, 8.77 W, 675 MHz, 37 %, 1804 MiB",
+      "before": "52, 22.14 W, 2505 MHz, 18 %, 1809 MiB",
+      "question_id": "wp09-f5db41ae49866a70878ac0a9289f20709203879bedb699b7c081f687a0a6794e",
+      "trial_seed": 42
+    },
+    {
+      "after": "38, 8.73 W, 720 MHz, 34 %, 1836 MiB",
+      "before": "39, 8.77 W, 675 MHz, 37 %, 1704 MiB",
+      "question_id": "wp09-f5db41ae49866a70878ac0a9289f20709203879bedb699b7c081f687a0a6794e",
+      "trial_seed": 43
+    },
+    {
+      "after": "38, 8.82 W, 810 MHz, 34 %, 1818 MiB",
+      "before": "38, 8.73 W, 720 MHz, 34 %, 1736 MiB",
+      "question_id": "wp09-a8f21fa4e3e8ad074cedd9ff90ed7d47cce40966e7526da544ff478f4d7cd831",
+      "trial_seed": 42
+    },
+    {
+      "after": "38, 8.82 W, 735 MHz, 36 %, 1803 MiB",
+      "before": "38, 8.82 W, 810 MHz, 34 %, 1718 MiB",
+      "question_id": "wp09-a8f21fa4e3e8ad074cedd9ff90ed7d47cce40966e7526da544ff478f4d7cd831",
+      "trial_seed": 43
+    },
+    {
+      "after": "38, 8.39 W, 525 MHz, 35 %, 1838 MiB",
+      "before": "38, 8.82 W, 735 MHz, 36 %, 1727 MiB",
+      "question_id": "wp09-87ce3a8527b6a1f6a007d15d388e7ea105188ed31ef7a5c31373311d56845e52",
+      "trial_seed": 42
+    },
+    {
+      "after": "39, 9.24 W, 510 MHz, 40 %, 1865 MiB",
+      "before": "38, 8.39 W, 525 MHz, 35 %, 1708 MiB",
+      "question_id": "wp09-87ce3a8527b6a1f6a007d15d388e7ea105188ed31ef7a5c31373311d56845e52",
+      "trial_seed": 43
+    },
+    {
+      "after": "38, 8.77 W, 645 MHz, 38 %, 1852 MiB",
+      "before": "39, 9.24 W, 510 MHz, 40 %, 1735 MiB",
+      "question_id": "wp09-90af6f09afbf7ddc7f7c10f3e665795f7b6e95ff8f76b9f519af9962914b7a24",
+      "trial_seed": 42
+    },
+    {
+      "after": "39, 10.31 W, 645 MHz, 20 %, 1884 MiB",
+      "before": "38, 8.77 W, 645 MHz, 38 %, 1722 MiB",
+      "question_id": "wp09-90af6f09afbf7ddc7f7c10f3e665795f7b6e95ff8f76b9f519af9962914b7a24",
+      "trial_seed": 43
+    }
+  ],
+  "work_package": "WP10.3"
+}

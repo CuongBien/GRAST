@@ -102,6 +102,10 @@ WP09 được nhập có provenance riêng; multi-checkpoint/temperature và onl
 modal stability, error-pair diagnostics và paired K ablation. Pilot lặp cùng đáp án sai
 87,46% slot pairs; binary-error phi undefined vì mọi mẫu sai. CP/temperature collection
 plan đã khóa budget nhưng chưa thực hiện; bước tiếp theo WP10.3 online profiling.
+[WP10.3 đã đo GPU thật](docs/wp10_online_profiling.md): selected900 trên RTX4060,
+40 system +120 policy requests; exact bank-token equivalence. L2048 cached decode2,65×;
+consensus mean latency saving38,74% so fixed-K16 trên subset4 câu,khác prefix proxy65,60%.
+Không chấm accuracy/fit threshold; bước tiếp theo WP10.4 tổng hợp và error analysis.
 
 1. **Đồ án:** *When Does Confidence-Gated Test-Time Scaling Fail? A Study of
    Reliability and Compute Efficiency in Small Language Models.* Nghiên cứu confidence
