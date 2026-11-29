@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "name": "wp09-6-evidence-review"
+  },
+  "reproducibility": {
+    "seed": 42
+  },
+  "artifacts": {
+    "root": "../../artifacts/wp09-6/runs"
+  },
+  "project_root": "../..",
+  "bank": "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/bank",
+  "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+  "pilot_inputs": "artifacts/wp09-2/pilot-inputs-v1",
+  "references": "artifacts/wp09-2/analysis-v1/references.jsonl",
+  "references_sha256": "ce5a36df4881dfaba72a24ad9757a8a8f296a52f812f6ae1366093d1f1f42a4b",
+  "generation_commit": "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/generation_commit.json",
+  "greedy_source": "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/greedy.predictions.jsonl",
+  "receipts": [
+    {
+      "phase": "WP09.1",
+      "path": "experiments/wp09_1_validation_20261128.json",
+      "fingerprint": "f28f80674948a729d677d343dbe9b75128a34ccbf7d4149229aae530c7674d6e"
+    },
+    {
+      "phase": "WP09.2",
+      "path": "experiments/wp09_2_validation_20261128.json",
+      "fingerprint": "e8d0990c6f379692a8ca25699f13fa21ec4cbdc6985d58a5616948e834f71d5f"
+    },
+    {
+      "phase": "WP09.3",
+      "path": "experiments/wp09_3_validation_20261128.json",
+      "fingerprint": "4f8d043ac4baccce58de87eb37f805cd15836d59a32bc89e64262cc797160c09"
+    },
+    {
+      "phase": "WP09.4A",
+      "path": "experiments/wp09_4a_validation_20261129.json",
+      "fingerprint": "16f5f144c3b3695fd23938e8148aea61588e5354bc84e1d3f9c64a10d631266b"
+    },
+    {
+      "phase": "WP09.4B",
+      "path": "experiments/wp09_4b_validation_20261129.json",
+      "fingerprint": "2ccff9b9db84b17ea0bdc0dad85738148bf530cc95d88e28a482edafe4e12e20"
+    },
+    {
+      "phase": "WP09.5",
+      "path": "experiments/wp09_5_validation_20261129.json",
+      "fingerprint": "8c5d7f1df9610ddd58bd228f818474f36cede5a9e7ba844318ea64aa341267b1"
+    }
+  ],
+  "extra_files": {
+    "artifacts/wp09-5/runs/20261128T193357318646Z-wp09-5-confidence-policies-seed42-a17f0e5b/artifacts/real/baseline-replay/commit.json": "da107a454986a8ae2da2d3529c5e274ea29b8b84299eaed7a9e34f529c29d372",
+    "artifacts/wp09-5/runs/20261128T193357318646Z-wp09-5-confidence-policies-seed42-a17f0e5b/artifacts/real/baseline-replay/sampled/manifest.json": "d54a198d9d39f7e9e4c374c5c7b36c9a441d661f2b598bea9d4bcbab9bd746ca",
+    "artifacts/wp09-5/runs/20261128T193357318646Z-wp09-5-confidence-policies-seed42-a17f0e5b/artifacts/real/baseline-replay/sampled/decisions.jsonl": "8a447eb2422996389eba4de2a2fed7920dedef8a51150b6818ec9c0f2f6e3fa5",
+    "artifacts/wp09-5/runs/20261128T193357318646Z-wp09-5-confidence-policies-seed42-a17f0e5b/artifacts/real/baseline-replay/greedy.decisions.jsonl": "437ea2fadaabb578bfe9456733bc86a739ffb801d1bff8491ca03aee7f69fb27",
+    "artifacts/wp09-5/runs/20261128T193357318646Z-wp09-5-confidence-policies-seed42-a17f0e5b/artifacts/synthetic/evaluation-analysis/scored.jsonl": "a667ad7b448d7723088ed09bb98dc77e17f41882eb59fd0ba33e985effd5fa91",
+    "artifacts/wp09-5/runs/20261128T193357318646Z-wp09-5-confidence-policies-seed42-a17f0e5b/artifacts/synthetic/threshold-replay/decisions.jsonl": "89ecd2224159c5be4ee55a73073d4ffa81fb2f2958eac1befcd19bd1778432b2",
+    "artifacts/wp09-2/analysis-v1/references.jsonl": "ce5a36df4881dfaba72a24ad9757a8a8f296a52f812f6ae1366093d1f1f42a4b",
+    "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/generation_commit.json": "c897732a2def27d172151c5d563fadcb7c14d23d5c8f4b356f56066a62ca181f",
+    "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/greedy.predictions.jsonl": "311753976ba59c7e0efbc5134117f17d495399a8a2c705bd0638ab37aca0ddbb"
+  },
+  "source_configs": {
+    "configs/evaluation/wp09_baselines.json": "41eb25c0953ff8873cdbd5c51cd585e27a3e33969b949acc1bf099a08a1c29c4",
+    "configs/evaluation/wp09_calibration.json": "0d24bd0301887116aa8b2761ab568a9a332119505f2828e55b78445b29a9bdc2",
+    "configs/evaluation/wp09_confidence_diagnostics.json": "00c2b9b96fe1bc4af7e9da5556aec9f0a6b5dcd3ec246de3ab1dcf66457e8d43",
+    "configs/evaluation/wp09_design.json": "1d087ca2efcc24d5649be540476167e6b158270381629529c47e4a16f6e48979",
+    "configs/evaluation/wp09_pilot.json": "a7827eb839ca12f4a82a66e52e239eecf9d55a74b10a53d9cdaea44c21b53222",
+    "configs/evaluation/wp09_policies.json": "491ed2bbbd60248b32eb9d4efc2716b3bb381f3ad14ed9a494803b8793e4ebdb"
+  }
+}
