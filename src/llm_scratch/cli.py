@@ -50,8 +50,27 @@ def main(argv: list[str] | None = None) -> int:
     )
     benchmark.add_argument("--config", type=Path, required=True)
     benchmark.add_argument("--output-root", type=Path)
+    analysis = commands.add_parser(
+        "analyze-bank", help="Analyze finite-bank modal stability, errors and paired ablations"
+    )
+    analysis.add_argument("--config", type=Path, required=True)
+    analysis.add_argument("--output-root", type=Path)
     args = parser.parse_args(argv)
     try:
+        if args.command == "analyze-bank":
+            from llm_scratch.evaluation.offline_analysis import run
+
+            path = run(args.config, args.output_root)
+            print(
+                json.dumps(
+                    {
+                        "status": "completed",
+                        "mode": "offline_diagnostic",
+                        "run_directory": str(path),
+                    }
+                )
+            )
+            return 0
         if args.command == "benchmark":
             from llm_scratch.evaluation.benchmarks import run
 

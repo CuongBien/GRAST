@@ -352,7 +352,8 @@ def load_config(path):
     return LoadedConfig(d, {}, path)
 
 
-def run(config, output_root=None):
+def prepare(config, output_root=None):
+    """Validate the frozen registry and protect sources before creating outputs."""
     loaded = load_config(config)
     d = loaded.data
     root = Path(d["project_root"])
@@ -402,6 +403,13 @@ def run(config, output_root=None):
             protected.append(within(root, s["policy_evidence"]["path"]).parent)
     if any(target.is_relative_to(p) for p in protected):
         raise ValueError("Benchmark outputs must stay outside frozen bank/evidence roots")
+    return loaded, root, protocol
+
+
+def run(config, output_root=None):
+    loaded, root, protocol = prepare(config, output_root)
+    d = loaded.data
+    protocol_path = within(root, d["protocol"])
     with Run(loaded) as active:
         emit("benchmark_started", run_directory=str(active.path), mode="offline_bank")
         cells, bins, trials, policies, snapshots = [], [], [], [], []
