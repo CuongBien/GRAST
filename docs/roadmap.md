@@ -142,6 +142,16 @@ tổng hợp evidence và failure analysis.
 72 source files/6 configs được xác minh; real-calibration/held-out efficacy chưa đạt.
 Đầu ra sẵn cho Results/Limitations và demo, không tuyên bố WP09 scientific acceptance đầy đủ.
 
+## WP10 — Evaluation, Profiling & Error Analysis
+
+Chia4 phase: benchmark harness → offline analysis/ablation → online profiling →
+error analysis và nghiệm thu. [WP10.1 đã triển khai](wp10_benchmark.md): một lệnh
+benchmark frozen bank, accuracy/coverage@K/plurality và raw calibration metrics,
+registry cohort/factors, JSON/CSV/figures có seed/config. Current bank một checkpoint,
+T0,8; multi-checkpoint/temperature chưa thu, latency/VRAM để null.
+Tiếp theo WP10.2 modal saturation/correlated errors và khóa ablation protocol;
+online latency/VRAM đo riêng ở WP10.3.
+
 ## Giai đoạn 1 — đồ án, hạn 01/12/2026
 
 *When Does Confidence-Gated Test-Time Scaling Fail? A Study of Reliability and

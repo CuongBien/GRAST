@@ -122,3 +122,5 @@ def test_registry_rejects_duplicate_banks_and_tampered_policy_evidence(source):
         benchmarks.import_policy_evidence(root / "bad-policy.json", config_digest(report), bank, [])
     with pytest.raises(ValueError, match="outside frozen"):
         benchmarks.run(root / "benchmark.json", bank.root / "bad-output")
+    with pytest.raises(ValueError, match="outside frozen"):
+        benchmarks.run(root / "benchmark.json", root / "inputs")

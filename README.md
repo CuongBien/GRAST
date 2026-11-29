@@ -95,6 +95,9 @@ policies chưa chạy; không chọn real threshold hoặc mở held-out model e
 [WP09.6 đã tổng hợp/audit evidence](docs/wp09_review.md):72 source files,6 configs,
 bảng29 methods, reliability và5 ca lỗi. Đóng engineering/diagnostic; real calibration,
 threshold selection và held-out efficacy vẫn chưa nghiệm thu.
+[WP10.1 đã có benchmark harness](docs/wp10_benchmark.md): `grast benchmark`,60 metric
+cells theo K/difficulty/seed, JSON/CSV và registry cohort/fingerprints.29 policy rows
+WP09 được nhập có provenance riêng; multi-checkpoint/temperature và online profiling chưa đo.
 
 1. **Đồ án:** *When Does Confidence-Gated Test-Time Scaling Fail? A Study of
    Reliability and Compute Efficiency in Small Language Models.* Nghiên cứu confidence

@@ -386,9 +386,18 @@ def run(config, output_root=None):
     if output_root is not None:
         d["artifacts"]["root"] = str(Path(output_root).resolve())
     target = Path(d["artifacts"]["root"])
-    protected = []
+    protected = [protocol_path.parent] if protocol_path.parent != root else []
     for s in d["collections"]:
         protected.append(within(root, s["bank"]))
+        cohort_path = within(root, s["cohort_manifest"])
+        cohort = verify_document(cohort_path, s["cohort_fingerprint"])
+        for folder in (cohort_path.parent, within(root, s["references"]).parent):
+            if folder != root:
+                protected.append(folder)
+        if type(cohort.get("pilot_plan")) is dict:
+            folder = within(root, cohort["pilot_plan"]["path"]).parent
+            if folder != root:
+                protected.append(folder)
         if s["policy_evidence"] is not None:
             protected.append(within(root, s["policy_evidence"]["path"]).parent)
     if any(target.is_relative_to(p) for p in protected):
