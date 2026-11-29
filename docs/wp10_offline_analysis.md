@@ -117,6 +117,12 @@ Trong `<run>/artifacts/analysis/`:
 - `k_ablations.csv`:21 paired contrasts; `factor_pair_audit.csv`, `factor_ablations.csv`.
 - `figures/<collection>/<checkpoint>/modal_errors.png/svg`.
 
+Receipt: `experiments/wp10_2_validation_20261129.json`. Full local suite **1.021 tests
+qua trong224,54 giây**;9 new analysis tests và3 benchmark-registry regression tests qua.
+Ruff lint/format và wheel/sdist build qua. Wheel và portable ZIP sau giải nén cho8 file
+JSON/CSV/JSONL khớp từng byte với source khi chặn inference/load, calibration fit,
+threshold selection và policy replay. Biểu đồ PNG đã được kiểm tra trực quan.
+
 WP10.2 đạt phần offline analysis và thiết kế ablation. Multi-checkpoint/temperature
 collection chưa thực hiện; không gọi toàn bộ WP10 đã hoàn tất. Bước tiếp theo là
 **WP10.3 online profiling**: đo riêng latency/VRAM thực tế, giữ offline token proxies
