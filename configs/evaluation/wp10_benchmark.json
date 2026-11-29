@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "name": "wp10-1-offline-benchmark"
+  },
+  "reproducibility": {
+    "seed": 42
+  },
+  "artifacts": {
+    "root": "../../artifacts/wp10-1/runs"
+  },
+  "project_root": "../..",
+  "protocol": "experiments/wp10_protocol_v1.json",
+  "protocol_fingerprint": "34b151aa5b88f3082c17b020f6e65a6da8ca6123a25d7696ef6a5e593a0fb590",
+  "collections": [
+    {
+      "id": "selected900-t080-pilot20",
+      "bank": "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/bank",
+      "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+      "cohort_manifest": "experiments/wp10_pilot_cohort_v1.json",
+      "cohort_fingerprint": "3253ef7aa6151023fdba7386e27247411d9b9048bcc3997fe0e1dbf7da409850",
+      "references": "artifacts/wp09-2/analysis-v1/references.jsonl",
+      "references_sha256": "ce5a36df4881dfaba72a24ad9757a8a8f296a52f812f6ae1366093d1f1f42a4b",
+      "policy_evidence": {
+        "path": "artifacts/wp09-6/runs/20261129T141746616165Z-wp09-6-evidence-review-seed42-d448acc0/artifacts/review/report.json",
+        "fingerprint": "9fe4723f1924efb074c8781bd2d8fbe8328b6d217826da1d7adc77e682c36de6"
+      }
+    }
+  ]
+}

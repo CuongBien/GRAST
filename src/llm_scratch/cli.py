@@ -45,8 +45,24 @@ def main(argv: list[str] | None = None) -> int:
     tokenizer.add_argument("--config", type=Path, required=True)
     tokenizer.add_argument("--dataset-root", type=Path)
     tokenizer.add_argument("--output-root", type=Path)
+    benchmark = commands.add_parser(
+        "benchmark", help="Score frozen offline banks with the WP10 protocol"
+    )
+    benchmark.add_argument("--config", type=Path, required=True)
+    benchmark.add_argument("--output-root", type=Path)
     args = parser.parse_args(argv)
     try:
+        if args.command == "benchmark":
+            from llm_scratch.evaluation.benchmarks import run
+
+            path = run(args.config, args.output_root)
+            print(
+                json.dumps(
+                    {"status": "completed", "mode": "offline_bank", "run_directory": str(path)},
+                    ensure_ascii=False,
+                )
+            )
+            return 0
         if args.command == "train-tokenizer":
             from llm_scratch.data.train_tokenizer import (
                 load_tokenizer_training_config,
