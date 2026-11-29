@@ -98,6 +98,10 @@ threshold selection và held-out efficacy vẫn chưa nghiệm thu.
 [WP10.1 đã có benchmark harness](docs/wp10_benchmark.md): `grast benchmark`,60 metric
 cells theo K/difficulty/seed, JSON/CSV và registry cohort/fingerprints.29 policy rows
 WP09 được nhập có provenance riêng; multi-checkpoint/temperature và online profiling chưa đo.
+[WP10.2 đã có offline analysis](docs/wp10_offline_analysis.md): `grast analyze-bank`,
+modal stability, error-pair diagnostics và paired K ablation. Pilot lặp cùng đáp án sai
+87,46% slot pairs; binary-error phi undefined vì mọi mẫu sai. CP/temperature collection
+plan đã khóa budget nhưng chưa thực hiện; bước tiếp theo WP10.3 online profiling.
 
 1. **Đồ án:** *When Does Confidence-Gated Test-Time Scaling Fail? A Study of
    Reliability and Compute Efficiency in Small Language Models.* Nghiên cứu confidence

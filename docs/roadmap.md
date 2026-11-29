@@ -149,8 +149,10 @@ error analysis và nghiệm thu. [WP10.1 đã triển khai](wp10_benchmark.md): 
 benchmark frozen bank, accuracy/coverage@K/plurality và raw calibration metrics,
 registry cohort/factors, JSON/CSV/figures có seed/config. Current bank một checkpoint,
 T0,8; multi-checkpoint/temperature chưa thu, latency/VRAM để null.
-Tiếp theo WP10.2 modal saturation/correlated errors và khóa ablation protocol;
-online latency/VRAM đo riêng ở WP10.3.
+[WP10.2 đã phân tích offline](wp10_offline_analysis.md):15 modal cells,405 error-pair
+rows và21 paired K contrasts.87,46% slot pairs cùng wrong answer; phi undefined do
+constant errors. Đã khóa CP/temperature collection plan, chưa thu mẫu mới. Tiếp theo
+WP10.3 đo online latency/VRAM riêng; WP10.4 tổng hợp error analysis/nghiệm thu.
 
 ## Giai đoạn 1 — đồ án, hạn 01/12/2026
 
