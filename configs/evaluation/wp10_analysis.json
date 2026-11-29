@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "name": "wp10-2-offline-analysis"
+  },
+  "reproducibility": {
+    "seed": 42
+  },
+  "artifacts": {
+    "root": "../../artifacts/wp10-2/runs"
+  },
+  "project_root": "../..",
+  "benchmark_config": "configs/evaluation/wp10_benchmark.json",
+  "benchmark_config_sha256": "7c70079544f60c14db420c300492f820a698d07a531ac8d10059b42d8d668c5c",
+  "analysis_protocol": "experiments/wp10_analysis_protocol_v1.json",
+  "analysis_protocol_fingerprint": "61bbc4f1f9a4e2683f250dd357e541640d0fd2d839345ca2f2d08fd3ecf16a87",
+  "ablation_plan": "experiments/wp10_ablation_plan_v1.json",
+  "ablation_plan_fingerprint": "ee236c04b0be04639ab20f2444e363252f93df0f3ef52437efbf4e46f08d55b3"
+}

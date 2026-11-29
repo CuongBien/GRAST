@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "wp10-2-modal-errors-paired-ablation-v1",
+  "ks": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "allowed_partitions": [
+    "calibration_fit"
+  ],
+  "mode": "offline_diagnostic",
+  "definitions": {
+    "unit": "Equal questions; seeds averaged within question. No independent-seed/prefix population claim.",
+    "modal": "Valid canonical plurality, earliest-class tie; invalid remains in denominator. Entropy includes one invalid category.",
+    "saturation": "Retrospective winner stability at EVERY integer prefix k..observed max; not a stopping rule or infinite-sampling limit.",
+    "novelty": "Unique valid answer classes and new classes per added draw vs previous registered K; invalid is not a new answer.",
+    "error_pairs": "Candidate slot i<j at max K pooled over seeds within question; cross-seed plurality errors paired by question at each K.",
+    "phi": "(P11-P1*P2)/sqrt(P1*(1-P1)*P2*(1-P2)); null if either error indicator is constant. Descriptive across questions, not causal dependence.",
+    "same_wrong": "Both predictions canonical, wrong and identical; denominator includes all matched pairs, including invalid.",
+    "k_ablation": "Paired ordered prefixes: K1 vs each K plus adjacent K; differences are right minus left; no samples regenerated.",
+    "factor_ablation": "Checkpoint SHA or temperature alone changes. Match frozen cohort/labels, tokenizer, architecture, generation except factor, source runtime, precision, batch/RNG/logprob protocols and seed layout.",
+    "uncertainty": "No p-values, IID standard errors, effective sample sizes or extrapolated asymptotes from this small convenience pilot.",
+    "gold_boundary": "Labels only in offline scorer. Full-bank retrospective diagnostics never become policy inputs.",
+    "collection": "Prospective collection plan is documentation only; no generation/training/fit/threshold selection or held-out scoring."
+  },
+  "fingerprint": "61bbc4f1f9a4e2683f250dd357e541640d0fd2d839345ca2f2d08fd3ecf16a87"
+}
