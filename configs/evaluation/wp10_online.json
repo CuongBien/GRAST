@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "name": "wp10-3-online-profiling"
+  },
+  "reproducibility": {
+    "seed": 42
+  },
+  "artifacts": {
+    "root": "../../artifacts/wp10-3/runs"
+  },
+  "project_root": "../..",
+  "protocol": "experiments/wp10_online_protocol_v1.json",
+  "protocol_fingerprint": "f6c7467d08c1be55ef09d4c1c7ea1886f63ecec4d6b017755204739832702898",
+  "bank": "artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/bank",
+  "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+  "cohort_manifest": "experiments/wp10_pilot_cohort_v1.json",
+  "cohort_fingerprint": "3253ef7aa6151023fdba7386e27247411d9b9048bcc3997fe0e1dbf7da409850",
+  "checkpoint": {
+    "id": "easy-recovery-selected-900",
+    "kind": "curriculum_selected",
+    "path": "artifacts/checkpoints/easy-recovery-1000-selected-900/selected_model.pt",
+    "sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97"
+  }
+}
