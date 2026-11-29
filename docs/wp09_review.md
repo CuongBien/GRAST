@@ -1,20 +1,20 @@
 # WP09.6 — tổng kết evidence và trạng thái nghiệm thu WP09
 
-Ngày29/11/2026, WP09 đã hoàn tất **implementation, kiểm thử và báo cáo diagnostic**.
+Ngày 29/11/2026, WP09 đã hoàn tất **implementation, kiểm thử và báo cáo diagnostic**.
 Phần scientific acceptance trên model thật còn thiếu: chưa fit real calibrator,
 chưa chọn threshold bằng reserved validation, chưa chấm held-out evaluation.
 Không gộp các phần này vào trạng thái Done của hiệu quả nghiên cứu.
 
-WP09.6 chỉ audit dữ liệu đã lưu:6 receipts,72 file nguồn và6 canonical source configs.
-Tính lại1.700 decisions/29 methods,960 prefix signals, reliability và các ca lỗi;
+WP09.6 chỉ audit dữ liệu đã lưu: 6 receipts, 72 file nguồn và 6 canonical source configs.
+Tính lại 1.700 decisions/29 methods, 960 prefix signals, reliability và các ca lỗi;
 không gọi model, fit calibrator, chạy lại stopping policy hoặc chọn threshold mới.
 Auditor: `research/confidence_review.py`; input catalog:
 `configs/evaluation/wp09_review.json`.
 
 ## Kết luận được bằng chứng hỗ trợ
 
-Với **selected900,46.148.096 parameters**, bank calibration_fit cố định20 câu,
-3 seeds,16 candidates/câu–seed cho kết quả:
+Với **selected900, 46.148.096 parameters**, bank calibration_fit cố định 20 câu,
+3 seeds, 16 candidates/câu–seed cho kết quả:
 
 - Correct candidates0/960; observed oracle coverage@16 bằng0/60 trials.
 - Greedy0/20; mỗi sampled method0/60; cả29 methods đều0% exact-match accuracy.
