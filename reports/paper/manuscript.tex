@@ -537,8 +537,14 @@ scaling.
 The repository is \url{https://github.com/CuongBien/GRAST}. The paper build reads
 versioned JSON receipts, verifies an evidence manifest, generates tables/plots,
 and compiles this IEEEtran source without loading model weights. The WP10.4
-model-free review bundle reproduces audited tables and figures. A checkpoint-backed
-clean-install demo and submission freeze remain subsequent WP11 phases.
+model-free review bundle reproduces audited tables and figures. A separate
+checkpoint-backed CLI demo has been verified from an installed wheel in a fresh
+Windows CPU environment. One command re-audits ten result files and five PNG
+figures, then checks exact token IDs across two same-seed demo runs. These
+illustrative generations are not added to the benchmark. The local handoff
+includes the paper, defense materials, source and a checksum-pinned demo kit;
+weights and raw samples remain local. See the repository's demo guide for
+installation and artifact requirements.
 The accompanying source map binds each result table/figure to its receipts,
 protocols, and seeds; the main bank fingerprint begins
 \texttt{8752dbb5c275}, the selected checkpoint \texttt{6b24c29a7be8}, and the

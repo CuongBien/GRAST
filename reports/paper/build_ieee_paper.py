@@ -410,7 +410,7 @@ def generate(stage):
     write(stage / "generated_values.json", json.dumps(macros, indent=2) + "\n")
 
 
-def build(stage, output, only_cached):
+def build(stage, output, only_cached, archive=None):
     audit = validate_sources()
     stage.mkdir(parents=True, exist_ok=True)
     generate(stage)
@@ -421,7 +421,8 @@ def build(stage, output, only_cached):
         command.append("--only-cached")
     command.append("grast_paper.tex")
     environment = os.environ.copy()
-    environment["SOURCE_DATE_EPOCH"] = "1795996800"
+    document_date = datetime.fromisoformat(load("reports/paper/paper_metadata.json")["date"])
+    environment["SOURCE_DATE_EPOCH"] = str(int(document_date.replace(tzinfo=UTC).timestamp()))
     result = subprocess.run(command, cwd=stage, env=environment, capture_output=True, text=True)
     write(stage / "compiler_stdout.log", result.stdout + result.stderr)
     if result.returncode:
@@ -438,17 +439,18 @@ def build(stage, output, only_cached):
         )
     output.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(pdf, output)
-    archive = ROOT / "dist/grast-wp11-2-paper-source.zip"
-    archive.parent.mkdir(exist_ok=True)
+    archive = ROOT / "dist/grast-wp11-2-paper-source.zip" if archive is None else archive
+    archive.parent.mkdir(parents=True, exist_ok=True)
+    zip_date = (document_date.year, document_date.month, document_date.day, 0, 0, 0)
     source_files = sorted(stage.glob("*.tex")) + [stage / "references.bib"]
     source_files += sorted((stage / "assets").glob("*.pdf"))
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED) as bundle:
         for path in source_files:
-            info = zipfile.ZipInfo(path.relative_to(stage).as_posix(), (2026, 11, 30, 0, 0, 0))
+            info = zipfile.ZipInfo(path.relative_to(stage).as_posix(), zip_date)
             info.compress_type = zipfile.ZIP_DEFLATED
             bundle.writestr(info, path.read_bytes())
         bundle.writestr(
-            zipfile.ZipInfo("README.txt", (2026, 11, 30, 0, 0, 0)),
+            zipfile.ZipInfo("README.txt", zip_date),
             (
                 "GRAST IEEE paper source. Author: Bien Cao Cuong.\n"
                 "Compile grast_paper.tex with Tectonic or XeLaTeX + BibTeX.\n"
@@ -476,10 +478,16 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage", type=Path, default=ROOT / "artifacts/wp11-2/build")
     parser.add_argument("--output", type=Path, default=ROOT / "output/pdf/grast_paper.pdf")
+    parser.add_argument("--archive", type=Path, help="Optional source ZIP destination")
     parser.add_argument(
         "--allow-download",
         action="store_true",
         help="Allow Tectonic to fetch missing public TeX resources on first build",
     )
     args = parser.parse_args()
-    build(args.stage.resolve(), args.output.resolve(), not args.allow_download)
+    build(
+        args.stage.resolve(),
+        args.output.resolve(),
+        not args.allow_download,
+        args.archive.resolve() if args.archive else None,
+    )

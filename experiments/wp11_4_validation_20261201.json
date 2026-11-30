@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "work_package": "WP11.4",
+  "date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "status": "defense_materials_and_technical_dry_run_verified_local_handoff_ready_not_submitted",
+  "branch": "feat/wp11-4-defense-and-freeze",
+  "baseline_commit": "930e142",
+  "implementation_package_fingerprint": "3b8cf574766d18125938cab9904f1273643c1cc48c7aed8c173f026223cdb47d",
+  "checks": {
+    "status": "local_materials_verified_not_submitted",
+    "claim_assertions": 55,
+    "main_slides": 12,
+    "backup_slides": 4,
+    "planned_seconds": 600,
+    "native_charts_and_workbooks": 4,
+    "defense_questions": 30,
+    "rubric_weight": 100,
+    "paper_pages": 7,
+    "proposal_pages": 2,
+    "paper_source_files": 30,
+    "technical_dry_run": "artifacts/wp11-4/dry-run/20261130T172740913511Z-wp11-3-reproduction-seed42-83295258/artifacts/reproduction.json",
+    "runtime_package_fingerprint": "3b8cf574766d18125938cab9904f1273643c1cc48c7aed8c173f026223cdb47d",
+    "human_rehearsal_observed": false,
+    "scientific_acceptance": "partial_not_heldout_efficacy"
+  },
+  "deck": {
+    "path": "output/presentations/grast_defense.pptx",
+    "sha256": "6e5186b121d470597330c875a826ed84d8256adf131927cd9da6623b2f6a5f13",
+    "main_slides": 12,
+    "backup_slides": 4,
+    "planned_seconds": 600,
+    "duration_confirmed_by_user": true,
+    "native_charts": 4,
+    "editable_chart_workbooks": 4,
+    "native_table_owner_slides": [
+      5,
+      8,
+      13,
+      14,
+      15
+    ],
+    "native_notes": 16,
+    "sources_lf_hashed": 8,
+    "all_16_slides_visually_reviewed": true,
+    "all_final_import_renders_rgb_identical_to_reviewed_renders": true,
+    "package_findings": 0,
+    "layout_findings": 0,
+    "first_party_import_passed": true,
+    "desktop_powerpoint_opened": false,
+    "live_authoring_service": {
+      "available": false,
+      "failed_session_attempts": 2,
+      "reported_error": "This Node REPL service requires MXC in its execution environment",
+      "fallback": "local editable PPTX",
+      "raw_bank_or_weights_sent": false
+    },
+    "chart_workbook_values_decimal_places": 6,
+    "full_precision_preserved_in_receipts": true
+  },
+  "paper": {
+    "paper_sha256": "d28fd76c61c58e70f1e90ed8ef2851abb50f42a70c3ce7385e7b7905d96b4988",
+    "independent_source_compile_byte_exact": true,
+    "pages": 7,
+    "all_observed_fonts_embedded": true,
+    "fonts": {
+      "/IHAIZV+NimbusRomNo9L-Regu": true,
+      "/BZIVMZ+NimbusRomNo9L-MediItal": true,
+      "/IXFAWU+NimbusRomNo9L-Medi": true,
+      "/TQTHRL+NimbusRomNo9L-ReguItal": true,
+      "/YEUUOC+NimbusMonL-Regu": true,
+      "/AKHCZK+CMMI10": true,
+      "/VDVGTR+CMR10": true,
+      "/CAFSZL+CMSY10": true,
+      "/DDIEWW+CMEX10": true,
+      "/FKPJSN+CMSY7": true,
+      "/PVTTLK+CMR7": true,
+      "/JAGKKY+CMMI7": true,
+      "/NOMARO+CMMI5": true,
+      "/KPXLOM+MSBM10": true,
+      "/UTACNV+CMR8": true,
+      "/FZDNHS+CMSY8": true,
+      "/DZGKAF+CMSY6": true,
+      "/GJMHKB+CMR6": true,
+      "/NITCSQ+CMMI8": true
+    },
+    "visually_reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "source_files": 30,
+    "source_claim_assertions": 55,
+    "proposal_pages": 2,
+    "no_overfull_boxes_or_unresolved_citations": true,
+    "source_archive": "dist/grast-paper-source-20261201.zip",
+    "source_archive_contains_weights_or_raw_bank": false
+  },
+  "defense": {
+    "language": "English",
+    "author": "Bien Cao Cuong",
+    "institution": "Da Nang University of Science and Technology",
+    "department": "Faculty of Information Technology",
+    "qa_items": 30,
+    "official_rubric_criteria": 9,
+    "official_rubric_percent": 100,
+    "awarded_grade": null,
+    "human_timed_rehearsal_observed": false,
+    "actual_defense_performed": false,
+    "submitted": false,
+    "instructor_specific_template_confirmed": false
+  },
+  "phase4_technical_dry_run": {
+    "result": "artifacts/wp11-4/dry-run/20261130T172740913511Z-wp11-3-reproduction-seed42-83295258/artifacts/reproduction.json",
+    "sha256": "02f1b21d82372449425428a9870467569ff8851909039c5469c0c1e768b001e8",
+    "status": "passed",
+    "clean_installed_wheel_reused_from": "WP11.3",
+    "python_isolated_mode": true,
+    "data_files_matched": 10,
+    "png_files_byte_identical": 5,
+    "demo": {
+      "checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+      "correctness": null,
+      "generated_ids_sha256": "eb5eec9de2e72c2b9b81d9239de33c2f536316242323c45acefe3fb535c5805c",
+      "new_benchmark_result": false,
+      "runs": [
+        "D:\\GRAST\\artifacts\\wp11-4\\dry-run\\20261130T172740913511Z-wp11-3-reproduction-seed42-83295258\\artifacts\\demo-runs\\20261130T172749488838Z-wp11-3-demo-seed42-0eca4709",
+        "D:\\GRAST\\artifacts\\wp11-4\\dry-run\\20261130T172740913511Z-wp11-3-reproduction-seed42-83295258\\artifacts\\demo-runs\\20261130T172752824346Z-wp11-3-demo-seed42-6e728a77"
+      ],
+      "same_seed_token_ids_exact": true,
+      "token_count": 22
+    },
+    "report_fingerprint": "d8a79bbf8d75fc49aabd468954aa7cee70085c44b728a0170b25b6bc0cdde624",
+    "new_training": false,
+    "new_gpu_profile": false,
+    "heldout_scoring": false,
+    "calibration_or_threshold_selection": false,
+    "sample_answer_is_illustrative_not_benchmark": true
+  },
+  "regression_scope": {
+    "runtime_source_unchanged_since_wp11_3": true,
+    "full_ml_suite_rerun_this_phase": false,
+    "previous_wp11_3_tests_passed": 1048,
+    "previous_wp11_3_seconds": 347.0,
+    "changed_python_ruff_check_passed": true,
+    "changed_python_ruff_format_passed": true,
+    "new_claims_of_gpu_or_host_checks": false
+  },
+  "outputs": {
+    "output/pdf/grast_proposal.pdf": {
+      "sha256": "1d966eab878876d64f251589605f180f4c65bd60264317424a110f132e144e7e",
+      "bytes": 8925
+    },
+    "output/pdf/grast_paper.pdf": {
+      "sha256": "d28fd76c61c58e70f1e90ed8ef2851abb50f42a70c3ce7385e7b7905d96b4988",
+      "bytes": 139968
+    },
+    "output/presentations/grast_defense.pptx": {
+      "sha256": "6e5186b121d470597330c875a826ed84d8256adf131927cd9da6623b2f6a5f13",
+      "bytes": 85429
+    },
+    "dist/grast-paper-source-20261201.zip": {
+      "sha256": "d6c1b26c00f116493dc5d8c9b95fcd3cd6ca0f61563587bad8490af6e2e726b6",
+      "bytes": 61347
+    }
+  },
+  "scientific_acceptance": "partial_not_heldout_efficacy",
+  "local_freeze": {
+    "tag": "wp11-local-freeze-20261201",
+    "archive": "dist/grast-wp11-local-handoff-20261201.zip",
+    "receipt_followup": "experiments/wp11_4_freeze_20261201.json",
+    "contains_weights_and_raw_fit_bank": true,
+    "publication": "local_only",
+    "remote_push": false,
+    "merged_to_main": false,
+    "actual_submission": false
+  }
+}

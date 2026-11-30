@@ -5,8 +5,9 @@ WP11.2 adds the **7-page English IEEE two-column report**, including references.
 
 - Full report: [`../../output/pdf/grast_paper.pdf`](../../output/pdf/grast_paper.pdf).
 - Editable report: [`manuscript.tex`](manuscript.tex), [`paper_metadata.json`](paper_metadata.json).
-- [`paper_review.md`](paper_review.md): current review and all nine rubric criteria.
-- [`paper_sources.json`](paper_sources.json): 29 pinned sources and the table/figure map.
+- [`paper_review.md`](paper_review.md): historical WP11.2 review and all nine rubric criteria.
+- [`paper_sources.json`](paper_sources.json): 30 pinned sources and the table/figure map.
+- [Final WP11.4 rubric review](../defense/final_rubric.md) and [local handoff](../../docs/wp11_handoff.md).
 
 - Final proposal: [`../../output/pdf/grast_proposal.pdf`](../../output/pdf/grast_proposal.pdf).
 - Editable prose: [`proposal.json`](proposal.json); layout: [`build_proposal.py`](build_proposal.py).
@@ -69,6 +70,11 @@ compile the frozen exports independently of the repository or its model runtime.
 The ZIP includes no weights/raw bank/dataset. Regenerating numeric exports from
 receipts uses the repository builder. Compiler/font/library versions can change
 pagination or PDF bytes; reproduce the recorded toolchain for byte comparisons.
+
+WP11.4 updates the reproduction statement after the installed-wheel CPU check.
+Its separate source bundle is `dist/grast-paper-source-20261201.zip`; rebuild with
+`python reports/paper/build_ieee_paper.py --stage artifacts/wp11-4/paper --archive dist/grast-paper-source-20261201.zip`.
+This preserves the historical WP11.2 source archive.
 
 The builder checks 6-8 pages including references, resolved citations and no
 overfull boxes. Render the report for inspection after any layout/prose change:

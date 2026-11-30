@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
-  "baseline_commit": "a19bebb",
+  "date": "2026-12-01",
+  "baseline_commit": "930e142",
   "hash_protocol": "JSON sorted keys, compact separators, UTF-8; other text LF-normalized",
   "normalized_source_sha256": {
     "experiments/wp03_dataset_manifest.json": "5e5c72e9156aba2d515c5e05a256358aaebac9b6b179e9397321a3d9c50a0b43",
@@ -32,7 +32,8 @@
     "src/llm_scratch/reasoning/confidence.py": "9116c6603bbf8c26e43d3da62a3d3a997e04f260de61dd92b79f919b2d749ff7",
     "src/llm_scratch/reasoning/calibrators.py": "6d9066908fe9d4b2ca1b9911e3266965fb3de61d5a4ccf96a04c61504e555de0",
     "src/llm_scratch/reasoning/confidence_stopping.py": "48eef6459441c1fb2b4cac31a1fcdf1aef4c838286543246d92f0c0399550e7c",
-    "reports/paper/raw_reliability_bins.json": "040ca42618da4a6034d137724d3ee3303560772dffd423cb0f0a31bad6361eba"
+    "reports/paper/raw_reliability_bins.json": "040ca42618da4a6034d137724d3ee3303560772dffd423cb0f0a31bad6361eba",
+    "experiments/wp11_3_validation_20261130.json": "02091f2f22c8374c823131ba7fe6a9b624289bdf23566339c839d71eacf4fa78"
   },
   "result_map": {
     "Table I": "WP10.4 checkpoint and versioned WP07 recipes",
@@ -43,7 +44,8 @@
     "Table VI": "WP10.4 five curated failure cases; seed42,K16",
     "Figure 1": "WP10.4 audited K16 reliability-bin export + WP10.1 prefix costs",
     "Figure 2": "WP10.3 system_summaries decode medians",
-    "Figure 3": "WP10.3 consensus_vs_fixed_k16_same_subset; 4 questions, seeds42/43,3 repeats"
+    "Figure 3": "WP10.3 consensus_vs_fixed_k16_same_subset; 4 questions, seeds42/43,3 repeats",
+    "Reproducibility statement": "WP11.3 clean installed wheel, ten data files/five PNG matches and exact same-seed token IDs; illustrative generations only"
   },
   "notes": [
     "No raw bank, weights, test-set collection or model inference required for paper build",

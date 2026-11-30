@@ -34,6 +34,7 @@ Thumbs.db
 !/artifacts/README.md
 # Prune deeply nested local reproduction runs before Git traverses them on Windows.
 /artifacts/wp11-3/
+/artifacts/wp11-4/
 /artifacts/reproduction/
 /artifacts/demo/
 /reports/figures/**
@@ -43,3 +44,6 @@ Thumbs.db
 *.ckpt
 *.safetensors
 *.u32
+
+# Temporary editable chart export snapshots
+/.chart-data-*/

@@ -126,6 +126,8 @@ starts training.
 - [Sample banks](docs/wp08_sample_bank.md), [confidence policies](docs/wp09_policies.md)
 - [Frozen evidence review](docs/wp10_review.md), [online profiling](docs/wp10_online_profiling.md)
 - [Proposal, IEEE source and paper rebuild](reports/paper/README.md)
+- [10-minute defense slides, notes and Q&A](reports/defense/README.md)
+- [WP11.4 verification](docs/wp11_4_defense.md), [local handoff guide](docs/wp11_handoff.md)
 - [Official rubric](reports/paper/rubric.md), [claim ledger](reports/paper/claims.md)
 - [Roadmap](docs/roadmap.md), [reproducibility](docs/reproducibility.md),
   [data contracts](docs/data_contracts.md), [contributing](CONTRIBUTING.md)

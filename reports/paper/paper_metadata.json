@@ -9,7 +9,7 @@
   "class_options": ["conference"],
   "page_limit_including_references": [6, 8],
   "page_count_convention": "Working convention pending instructor-specific template rules",
-  "evidence_baseline_commit": "a19bebb",
-  "date": "2026-11-30",
+  "evidence_baseline_commit": "930e142",
+  "date": "2026-12-01",
   "submitted": false
 }
