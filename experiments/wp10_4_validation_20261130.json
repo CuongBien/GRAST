@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "work_package": "WP10.4",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "status": "diagnostic_evidence_review_complete",
+  "engineering_acceptance": "passed_bounded_scope",
+  "scientific_acceptance": "partial_not_heldout_efficacy",
+  "implementation_commit": "6c03aedb4af7c0cf5d09377ebfa02bc4a216e2d4",
+  "source_run_git_clean": true,
+  "source_run": "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72",
+  "protocol_frozen_commit": "9d463c1",
+  "protocol_fingerprint": "7e42c0b99beb3b17811af3835a9fdcda99d7c9e699b7091aa12dd1eab5ad25f0",
+  "report_fingerprint": "d8a79bbf8d75fc49aabd468954aa7cee70085c44b728a0170b25b6bc0cdde624",
+  "input_manifest_fingerprint": "e4282d73150669e0ce6669ecd32f2fc0f220cb9700c47742ea4c50a37bfceb75",
+  "source_file_count": 24,
+  "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+  "checkpoint": {
+    "id": "easy-recovery-selected-900",
+    "kind": "curriculum_selected",
+    "model_config": {
+      "context_length": 1024,
+      "dropout": 0.0,
+      "ffn_hidden_size": 2048,
+      "hidden_size": 512,
+      "num_heads": 8,
+      "num_layers": 10,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": 10000.0,
+      "tie_embeddings": true,
+      "vocab_size": 8192
+    },
+    "parameter_count": 46148096,
+    "sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+    "stage": "curriculum_sft",
+    "step": 900
+  },
+  "counts": {
+    "bank_metric_cells": 60,
+    "reliability_bins": 600,
+    "modal_cells": 15,
+    "error_pair_rows": 405,
+    "paired_K_ablation_rows": 21,
+    "historical_policy_rows": 29,
+    "audited_online_requests": 120,
+    "sampled_bank_matches": 96,
+    "distinct_error_cases": 5,
+    "figures_png": 5
+  },
+  "scopes": {
+    "accuracy_latency_cohorts_pooled": false,
+    "offline_questions": 20,
+    "offline_seeds": [
+      42,
+      43,
+      44
+    ],
+    "online_questions": 4,
+    "online_repeats": 3,
+    "online_trial_seeds": [
+      42,
+      43
+    ]
+  },
+  "failure_cases": [
+    {
+      "checkpoint_id": "easy-recovery-selected-900",
+      "correct_candidates_in_prefix": 0,
+      "difficulty": "boundary-100",
+      "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+      "k": 16,
+      "prediction": "-18",
+      "question": "R1 is the difference of 112 and 30. What is R1? Give only the numeric answer.",
+      "question_id": "wp09-ebb8c1abbada110874175019a73ca6db94f7b24fa7e573528791dd9d30745e69",
+      "reference": "82",
+      "representative_candidate_index": 0,
+      "representative_format_valid": true,
+      "representative_text": "R1 = 12 - 30 = -18.</think><final>-18</final><eos>",
+      "representative_token_ids_sha256": "8afaf8aa06af5e21a32a02c90a21a8dd1179f1e5c988bc6125052f18b1199b5c",
+      "top_votes": 16,
+      "trace_audit": {
+        "all_parsed_steps_correct": true,
+        "parsed_steps": [
+          {
+            "computed_exact": "-18",
+            "correct": true,
+            "literal": "R1 = 12 - 30 = -18",
+            "operator": "-",
+            "stated_exact": "-18",
+            "step": "R1"
+          }
+        ],
+        "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+        "status": "parsed_steps_consistent_final_answer_still_requires_gold"
+      },
+      "trial_seed": 42,
+      "vote_share": 1.0
+    },
+    {
+      "checkpoint_id": "easy-recovery-selected-900",
+      "correct_candidates_in_prefix": 0,
+      "difficulty": "cross-medium",
+      "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+      "k": 16,
+      "prediction": "122",
+      "question": "A student writes quantities on a worksheet. Follow the definitions in order. R1 is the sum of 27 and 65. What is R1? Give only the numeric answer.",
+      "question_id": "wp09-87ce3a8527b6a1f6a007d15d388e7ea105188ed31ef7a5c31373311d56845e52",
+      "reference": "92",
+      "representative_candidate_index": 0,
+      "representative_format_valid": true,
+      "representative_text": "R1 = 27 + 65 = 122.</think><final>122</final><eos>",
+      "representative_token_ids_sha256": "2577d0b098ba57ee35f6f2d3f9c8586e777f710b58e6e68a73135d038e427ac8",
+      "top_votes": 14,
+      "trace_audit": {
+        "all_parsed_steps_correct": false,
+        "parsed_steps": [
+          {
+            "computed_exact": "92",
+            "correct": false,
+            "literal": "R1 = 27 + 65 = 122",
+            "operator": "+",
+            "stated_exact": "122",
+            "step": "R1"
+          }
+        ],
+        "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+        "status": "local_arithmetic_inconsistency"
+      },
+      "trial_seed": 42,
+      "vote_share": 0.875
+    },
+    {
+      "checkpoint_id": "easy-recovery-selected-900",
+      "correct_candidates_in_prefix": 0,
+      "difficulty": "boundary-100",
+      "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+      "k": 16,
+      "prediction": "26",
+      "question": "R1 is the difference of 109 and 53. What is R1? Give only the numeric answer.",
+      "question_id": "wp09-a8f21fa4e3e8ad074cedd9ff90ed7d47cce40966e7526da544ff478f4d7cd831",
+      "reference": "56",
+      "representative_candidate_index": 0,
+      "representative_format_valid": true,
+      "representative_text": "R1 = 109 - 53 = 26.</think><final>26</final><eos>",
+      "representative_token_ids_sha256": "bdb417e815cbc03565801d088c7ae60b3ae06478a36ec1499607d269accd066f",
+      "top_votes": 16,
+      "trace_audit": {
+        "all_parsed_steps_correct": false,
+        "parsed_steps": [
+          {
+            "computed_exact": "56",
+            "correct": false,
+            "literal": "R1 = 109 - 53 = 26",
+            "operator": "-",
+            "stated_exact": "26",
+            "step": "R1"
+          }
+        ],
+        "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+        "status": "local_arithmetic_inconsistency"
+      },
+      "trial_seed": 42,
+      "vote_share": 1.0
+    },
+    {
+      "checkpoint_id": "easy-recovery-selected-900",
+      "correct_candidates_in_prefix": 0,
+      "difficulty": "cross-medium",
+      "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+      "k": 16,
+      "prediction": "11",
+      "question": "A student writes quantities on a worksheet. Follow the definitions in order. R1 is the difference of 16 and 55. What is R1? Give only the numeric answer.",
+      "question_id": "wp09-c2ecb0ec4a4a021d93ade3460eab35e4cf1d27cd01ca81647f6940f5117ddb5d",
+      "reference": "-39",
+      "representative_candidate_index": 0,
+      "representative_format_valid": true,
+      "representative_text": "R1 = 16 - 55 = 11.</think><final>11</final><eos>",
+      "representative_token_ids_sha256": "103e6c5fe09d5a9fb9ec20779a25c8e3f31381c33b70c71f90d1ae353b4a49e8",
+      "top_votes": 15,
+      "trace_audit": {
+        "all_parsed_steps_correct": false,
+        "parsed_steps": [
+          {
+            "computed_exact": "-39",
+            "correct": false,
+            "literal": "R1 = 16 - 55 = 11",
+            "operator": "-",
+            "stated_exact": "11",
+            "step": "R1"
+          }
+        ],
+        "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+        "status": "local_arithmetic_inconsistency"
+      },
+      "trial_seed": 42,
+      "vote_share": 0.9375
+    },
+    {
+      "checkpoint_id": "easy-recovery-selected-900",
+      "correct_candidates_in_prefix": 0,
+      "difficulty": "boundary-100",
+      "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+      "k": 16,
+      "prediction": "12",
+      "question": "R1 is the difference of 105 and 13. What is R1? Give only the numeric answer.",
+      "question_id": "wp09-f5db41ae49866a70878ac0a9289f20709203879bedb699b7c081f687a0a6794e",
+      "reference": "92",
+      "representative_candidate_index": 0,
+      "representative_format_valid": true,
+      "representative_text": "R1 = 105 - 13 = 12.</think><final>12</final><eos>",
+      "representative_token_ids_sha256": "bc03659fc42a213ddb6dbf79cc57c80525c5b940627737bd9dbb5d76096cb46b",
+      "top_votes": 13,
+      "trace_audit": {
+        "all_parsed_steps_correct": false,
+        "parsed_steps": [
+          {
+            "computed_exact": "92",
+            "correct": false,
+            "literal": "R1 = 105 - 13 = 12",
+            "operator": "-",
+            "stated_exact": "12",
+            "step": "R1"
+          }
+        ],
+        "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+        "status": "local_arithmetic_inconsistency"
+      },
+      "trial_seed": 42,
+      "vote_share": 0.8125
+    }
+  ],
+  "acceptance": [
+    {
+      "evidence": "Frozen bank metrics and online measurements audited; model-free export.",
+      "requirement": "automated_benchmark_and_reproducible_tables_figures",
+      "status": "passed"
+    },
+    {
+      "evidence": "20 calibration_fit questions; raw scores only.",
+      "requirement": "accuracy_coverage_majority_raw_calibration",
+      "status": "passed_descriptive_only"
+    },
+    {
+      "evidence": "Question-weighted strata/prefix metrics; repeated seeds reuse questions.",
+      "requirement": "difficulty_K_seed_analysis",
+      "status": "passed_within_pilot"
+    },
+    {
+      "evidence": "{'checkpoint': 'no_controlled_contrast_collected', 'temperature': 'no_controlled_contrast_collected'}",
+      "requirement": "checkpoint_temperature_comparison",
+      "status": "not_collected"
+    },
+    {
+      "evidence": "Finite-K stability; constant error margins make phi undefined.",
+      "requirement": "modal_saturation_and_error_correlation",
+      "status": "finite_bank_only_phi_undefined"
+    },
+    {
+      "evidence": "Online clocks separate from offline proxies; no A100/serving claim.",
+      "requirement": "online_latency_VRAM",
+      "status": "passed_local_measured"
+    },
+    {
+      "evidence": "Paired K contrasts complete; checkpoint/temperature plan unexecuted.",
+      "requirement": "ablation",
+      "status": "partial_K_only"
+    },
+    {
+      "evidence": "5 distinct questions; literal checks are not causal.",
+      "requirement": "at_least_five_failure_cases",
+      "status": "passed"
+    },
+    {
+      "evidence": "No real calibrator/locked threshold, held-out scoring or efficacy claim.",
+      "requirement": "real_calibrated_and_heldout_efficacy",
+      "status": "not_established"
+    }
+  ],
+  "factor_status": {
+    "checkpoint": "no_controlled_contrast_collected",
+    "temperature": "no_controlled_contrast_collected"
+  },
+  "activities": {
+    "calibration_fit": false,
+    "heldout_scoring": false,
+    "new_model_inference": false,
+    "new_policy_replay": false,
+    "prior_decisions_and_timings_audited": true,
+    "threshold_selection": false,
+    "training": false
+  },
+  "checks": {
+    "baseline_full_regression_passed": 1033,
+    "baseline_full_regression_seconds": 327.27,
+    "baseline_full_regression_commit": "47361b69984a5eff2b79cbbc79a4296ca04b9d56",
+    "final_audit_portable_tests_passed": 7,
+    "final_audit_portable_tests_seconds": 33.01,
+    "final_targeted_commit": "adb9076623f38dbef3fd1feff2f9ffba85e287b1",
+    "source_checksums_reverified": true,
+    "transitive_benchmark_protocol_included": true,
+    "pngs_byte_identical": true,
+    "model_load_forward_fit_selection_new_replay_forbidden": true,
+    "partition_guard_before_label_read_tested": true,
+    "clock_memory_literal_step_oracles_tested": true,
+    "literal_model_text_never_executed": true,
+    "case_selection_distinct_deterministic_tested": true,
+    "lint_format_passed": true,
+    "wheel_sdist_build_passed": true,
+    "figures_visually_inspected": true,
+    "full_tests_passed": 1034,
+    "full_tests_seconds": 327.63,
+    "full_tests_commit": "adb9076623f38dbef3fd1feff2f9ffba85e287b1"
+  },
+  "package_verification": {
+    "wheel_run": "D:\\GRAST\\artifacts\\wp10-4\\wheel-runs\\20261130T084143208867Z-wp10-4-evaluation-review-seed42-d1137119",
+    "identical_files": [
+      "report.json",
+      "report.md",
+      "input_manifest.json",
+      "failure_cases.json",
+      "acceptance.csv",
+      "bank_metrics.csv",
+      "accuracy_token_tradeoff.csv",
+      "reliability_bins.csv",
+      "k_ablations.csv",
+      "online_timing_audit.jsonl"
+    ],
+    "pngs_byte_identical": true,
+    "model_load_forward_fit_selection_new_replay_forbidden": true,
+    "replot_model_free": true,
+    "sdist_excludes_weights_cache_raw_artifacts": true
+  },
+  "kit_verification": {
+    "portable_run": "D:\\GRAST\\artifacts\\wp10-4\\portable-extracted-v2\\reruns\\20261130T084415473010Z-wp10-4-evaluation-review-seed42-25c9a387",
+    "identical_files": [
+      "report.json",
+      "report.md",
+      "input_manifest.json",
+      "failure_cases.json",
+      "acceptance.csv",
+      "bank_metrics.csv",
+      "accuracy_token_tradeoff.csv",
+      "reliability_bins.csv",
+      "k_ablations.csv",
+      "online_timing_audit.jsonl"
+    ],
+    "pngs_byte_identical": true,
+    "model_load_forward_fit_selection_new_replay_forbidden": true
+  },
+  "archive": {
+    "path": "dist/grast-wp10-4-review-d8a79bbf8d75.zip",
+    "bytes": 1029343,
+    "sha256": "3c4d2b69ded344cdc29757b1dd5fcdaef7ff2a97bf36c7e05b2615662bc265d4",
+    "report_fingerprint": "d8a79bbf8d75fc49aabd468954aa7cee70085c44b728a0170b25b6bc0cdde624",
+    "source_package_commit": "adb9076623f38dbef3fd1feff2f9ffba85e287b1"
+  },
+  "files": {
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/acceptance.csv": "0755fc07966ff2226de3d658dd2ddfd06c4c55e95312b21e6fb73bb840ffa716",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/accuracy_token_tradeoff.csv": "4443e1ab199da3e002ed31c0fec9d89b87b6e840c5e67cfcca6c90816a9196b9",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/bank_metrics.csv": "6ab42dcb84710d44c146a376b94076c92582608650aa6a9817f78d2ccb8e29f9",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/failure_cases.json": "4243b575493fb88cd3c96d3ea1d8979eb92cb808c30998ee81624f8d38de3eef",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/analysis/figures/selected900-t080-pilot20/easy-recovery-selected-900/modal_errors.png": "fef82d7dd01b0ed84caf236478b5400328856f264b83d9cae28bcc13b0f6f2d4",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/analysis/figures/selected900-t080-pilot20/easy-recovery-selected-900/modal_errors.svg": "664c9b0b6b0d4deea275ed4e586e13355e4209fb7b0e4797f32d7692761e46e3",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/benchmark/figures/selected900-t080-pilot20/easy-recovery-selected-900/benchmark_curves.png": "aedd3a0713fecd97841706e71e93e7808ac385965ab5b42a93c39b79a457147b",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/benchmark/figures/selected900-t080-pilot20/easy-recovery-selected-900/benchmark_curves.svg": "a94e506e36fcae1eb83568a2d9a86058a16604a7f94d668da1735778a02cece1",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/online/policy_profile.png": "eb3889843709dda5341e86612321b130e95fb2d9041bfc3a3fedc94e0b920aab",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/online/policy_profile.svg": "c2cbf6bcbe90db57d153e4505208d0f8994b51e99c983537af4d754b1f151a78",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/online/system_profile.png": "85290dbc6e3caf43a6cd49a6e236ea262d94ad8413eecd934f1792d3bec82c4c",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/online/system_profile.svg": "0bb9c91140c50c6eb05b7db48d8fac8d8cca221a25cf3132d098a8494d24df1e",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/raw_reliability.png": "12194c413025f24ee72908a7dc2daec02899ac83d9f6ef0cb1d06dc727b2b8c1",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/figures/raw_reliability.svg": "3650900a81c7a0eb77ccb2bf47660d13b19a0ede635798a77c2cb31b32a6f771",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/input_manifest.json": "88bef3fcc3339babe71c2bad863c46916f14e9792e631c06f843d3915d956ea8",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/k_ablations.csv": "e3aae8c2a4087c03e7289492962d3d0e1a001c64b9bd33f082349091158f85dd",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/online_timing_audit.jsonl": "f04a8472ebcb58188558239182b1dae80a9f69256125ea37b053d6eded65b79c",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/reliability_bins.csv": "90a2ab8935af5b836d1610a7aff19b3a2345f8d7e7f219c70fa436f90a98d29e",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/report.json": "efb06a3f6cbe505373e05780277b968eddcf56a2cfc3503231c7d0a9c0b80213",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/artifacts/review/report.md": "727af2730d11eaab3c07895aa8cc2561208b57363b22e08ae96a645da64218ed",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/metadata.json": "3d59f6729be93dcf8286572bb048fee0b4601976cc4c841ea362107406c5f300",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/config.json": "7247f59e9370fabece9005f5f417fd419d6b579f72044f26174cc96ea9412cc3",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/run.json": "a65569ccc874ce5b903ec29b579ea6909053cba4f9059a75c4d7652ab842153d",
+    "artifacts/wp10-4/runs/20261130T084053626965Z-wp10-4-evaluation-review-seed42-39530f72/logs/events.jsonl": "ec4f073e4ee9ee737b9a3de8e310785b6cd8a3ba0498477fd3293f4aaf21c468",
+    "experiments/wp10_review_protocol_v1.json": "1bd434a2fac486f411720978607b9833c7af3200713ddf7f3d98527126079292",
+    "configs/evaluation/wp10_review.json": "d6ceee8efc801a6b207c4a5520be40d2db67635afd228e58753053612065eb67",
+    "experiments/wp10_4_error_cases_20261130.json": "4243b575493fb88cd3c96d3ea1d8979eb92cb808c30998ee81624f8d38de3eef"
+  },
+  "interpretation": "Engineering/diagnostic evidence is complete within the frozen calibration_fit pilot. No calibrated or held-out efficacy, infinite-K limit, nondegenerate error-correlation estimate, controlled checkpoint/temperature result, A100 performance or concurrent-memory claim. Error cases are illustrative post-hoc observations; literal-step checks do not establish causal model failures. Full20 offline accuracy/token metrics remain separate from subset online clocks. Missing measurements remain explicit; no new collection or training is launched.",
+  "next": "Results/Limitations and demo from frozen diagnostic evidence. Controlled checkpoint/temperature collection and real calibrated/held-out efficacy remain unmeasured. No automatic training/collection."
+}

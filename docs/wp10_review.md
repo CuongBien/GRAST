@@ -120,5 +120,9 @@ calibration/threshold/held-out evaluation; không dùng test để chọn thresh
 không tạo online latency mới trong lúc audit. Artifact/scorer data không đi vào policy.
 
 Receipt: `experiments/wp10_4_validation_20261130.json`.
+Full local suite cuối cùng:1.034 tests qua trong327.63 giây tại `adb9076`; audit/portable
+suite7 tests cũng qua. Wheel và ZIP giải nén cho10 file report/data và5 PNG khớp từng byte
+khi cấm load/forward,fit,threshold selection và tạo replay mới. Source catalog gồm
+protocol nền để full audit chạy độc lập; raw reliability diagram đã kiểm tra trực quan.
 Sau WP10.4,có thể chuyển sang biên soạn báo cáo/demo bằng evidence đã khóa và ghi đúng
 các giới hạn trên; chưa có nghiệm thu full scientific efficacy để tuyên bố.
