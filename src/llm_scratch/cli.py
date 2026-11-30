@@ -60,8 +60,27 @@ def main(argv: list[str] | None = None) -> int:
     )
     online.add_argument("--config", type=Path, required=True)
     online.add_argument("--output-root", type=Path)
+    review = commands.add_parser(
+        "review-evaluation", help="Audit WP10 evidence and export the final diagnostic review"
+    )
+    review.add_argument("--config", type=Path, required=True)
+    review.add_argument("--output-root", type=Path)
     args = parser.parse_args(argv)
     try:
+        if args.command == "review-evaluation":
+            from llm_scratch.evaluation.review import run
+
+            path = run(args.config, args.output_root)
+            print(
+                json.dumps(
+                    {
+                        "status": "completed",
+                        "mode": "offline_evidence_review",
+                        "run_directory": str(path),
+                    }
+                )
+            )
+            return 0
         if args.command == "profile-online":
             from llm_scratch.evaluation.online_profiling import run
 
