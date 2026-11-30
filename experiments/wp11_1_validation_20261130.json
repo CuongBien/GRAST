@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "work_package": "WP11.1",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "status": "proposal_and_evidence_package_complete_not_submitted",
+  "branch": "feat/wp11-1-proposal-and-claims",
+  "evidence_baseline_commit": "d38bb9405d5cf612e1d9ddecc25b9f0627123a2f",
+  "confirmed_requirements": {
+    "language": "English",
+    "report_format": "IEEE two-column",
+    "proposal_pages": 2,
+    "report_pages_min": 6,
+    "report_pages_max": 8,
+    "official_rubric_categories": 9,
+    "official_rubric_total_percent": 100
+  },
+  "audit": {
+    "status": "passed",
+    "claims": 16,
+    "source_files": 25,
+    "exact_assertions": 55,
+    "rubric_criteria": 9,
+    "rubric_weight": 100,
+    "model_loaded": false,
+    "experiments_rerun": false
+  },
+  "negative_checks": {
+    "wrong_parameter_count_rejected": "Claim value mismatch: C01 /checkpoint/parameter_count",
+    "wrong_evidence_hash_rejected": "Evidence hash drift: experiments/wp10_4_validation_20261130.json",
+    "wrong_rubric_weight_rejected": "Official rubric weights must be eight 10% and one 20%"
+  },
+  "pdf": {
+    "path": "output/pdf/grast_proposal.pdf",
+    "pages": 2,
+    "deterministic_rebuild_byte_identical": true,
+    "rendered_all_pages": true,
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "font": "PDF standard Times",
+    "paper_size": "A4",
+    "proposal_columns": 1,
+    "full_report_columns": 2,
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4"
+  },
+  "outline": {
+    "sections_with_budget": 10,
+    "planned_pages_including_references": 7.0,
+    "references_in_page_limit": "planning_assumption_not_official_rule"
+  },
+  "checks": {
+    "repository_ruff_check": true,
+    "repository_ruff_format": true,
+    "formatted_python_files": 215,
+    "new_ml_tests_run": false,
+    "new_training": false,
+    "new_sample_collection": false,
+    "model_loaded": false,
+    "pdf_marked_binary_in_gitattributes": true
+  },
+  "scope": {
+    "full_paper_complete": false,
+    "demo_clean_install_complete": false,
+    "slides_defense_complete": false,
+    "submitted": false,
+    "notion_status_changed": false,
+    "real_calibrated_heldout_efficacy": "not_established",
+    "controlled_checkpoint_temperature_contrasts": "not_collected"
+  },
+  "next": "WP11.2: write/render the English IEEE two-column 6-8-page report with scoped claims; author/affiliation and exact template remain unspecified.",
+  "files_sha256": {
+    "docs/wp11_1_proposal.md": "e0d95f3ac450088c39c6fcba379b088f3ba4ae24504a7686ed3ec9ca00aca5bb",
+    "output/pdf/grast_proposal.pdf": "1d966eab878876d64f251589605f180f4c65bd60264317424a110f132e144e7e",
+    "README.md": "3d020b96ea96f5c38da4432e50393ef241d571c746184422aa718c16f0fed872",
+    "reports/paper/build_proposal.py": "4b0275df33f65b1c882903e0945d5c01661a7e85ae0961ade5bc15180bb6e0b3",
+    "reports/paper/claims.json": "ae7555bec0e78e30108c741f2eb674d5ca63a1b4122c6b783b4c4b6eeb5737dd",
+    "reports/paper/claims.md": "3c45bd41492c9cfe6bb5c812bad12b98e949283c9f85a920a79f58705d08bf9d",
+    "reports/paper/outline.md": "7ce10d8f19fa10f355721aa6139923151a8dccb5a0fa1dd000ffe191a94035b9",
+    "reports/paper/proposal.json": "3592dad14cb4e05bc0e18a6d4f97e337dc7e7517b9092c0d5973e8055d10cde8",
+    "reports/paper/README.md": "ba4d4fd210c706adccb182820d7c084d8c69aad32f5ba9bbfef8ed3c3e8ec19f",
+    "reports/paper/references.bib": "9426408527239f2220de2164d27dc96b2474db4a731f26071be6b7453b28efdd",
+    "reports/paper/requirements-docs.txt": "449c3ee49431f961f1fe8ceb4ea31f0d0e30236a284c2faf08970309c5ce70b2",
+    "reports/paper/requirements_sources.md": "e7ca5a5757b44d7cc8d90c761df0188e37a487668f7bb72aa811bd9e255402c6",
+    "reports/paper/rubric.json": "a95550b26ef1988c78fe11820059b1b90c5d25dfb0816d68703c2c646453332e",
+    "reports/paper/rubric.md": "f0adf9632a5c4e2f55a16bb66f0b57977d44356808d6844304f1e7aba577d36a",
+    "reports/README.md": "a3dffa7e473415a4043a80362cc3f10fd5b271b84c29d1328511f97fb52e961b",
+    "scripts/check_paper_evidence.py": "677fdb50fe86d615e37645806e125b322a8c0f136572b3eb9821646f430e37ff",
+    ".gitattributes": "4fed40c3ded9947c30b767fc916a26b13388ffa08ddedd98e5819bed807d35d9"
+  }
+}

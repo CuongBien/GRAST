@@ -1,0 +1,79 @@
+{
+  "title": "When Does Confidence-Gated Test-Time Scaling Fail?",
+  "subtitle": "A Study of Reliability and Compute Efficiency in Small Language Models",
+  "project": "GRAST | Updated system proposal | 30 November 2026",
+  "pages": [
+    {
+      "sections": [
+        {
+          "heading": "1. Research objective and hypotheses",
+          "paragraphs": [
+            "Sampling several reasoning traces and voting over their answers can improve reasoning in capable language models [2, 3]. This project asks when that premise fails for a small model trained from scratch: does agreement indicate correctness, or merely repeated errors? A second question is whether an apparent reduction in sampled tokens becomes a measurable reduction in online inference cost.",
+            "H1: high answer agreement can coexist with consistently incorrect outputs in a low-capability regime. H2: increasing K can predominantly repeat the same wrong answers, adding compute without improving observed coverage or plurality accuracy. H3: logical prefix-token savings differ from physical-token and latency savings under batched generation. These are scoped hypotheses; a finite pilot cannot establish universal failure of confidence-gated sampling."
+          ]
+        },
+        {
+          "heading": "2. System architecture and training",
+          "paragraphs": [
+            "The system implements a decoder-only Transformer [1] directly in PyTorch: byte-level BPE, token embeddings, RoPE, RMSNorm, causal multi-head attention, SwiGLU, residual blocks, tied LM head, cross-entropy loss, and per-layer static Key/Value caches. No pretrained model architecture is imported. The tokenizer is shared across pretraining, supervised fine-tuning (SFT), and inference; it preserves UTF-8 bytes and reserves padding, sequence-boundary, reasoning, and final-answer tokens."
+          ],
+          "table": {
+            "headers": ["Component", "Implemented configuration"],
+            "rows": [
+              ["Model", "46,148,096 parameters; 10 layers; width 512; 8 heads"],
+              ["FFN / vocabulary", "SwiGLU width 2,048 / byte-BPE vocabulary 8,192"],
+              ["Positions / context", "RoPE theta 10,000; native context 1,024; dropout 0"],
+              ["Pretraining recipe", "TinyStories; AdamW; LR 3e-4; warmup 100; 2,000 updates"],
+              ["Batching / SFT", "Pretrain: batch 2 x accumulation 8, block 256; CoT SFT follows"],
+              ["Pilot decoding", "FP32; T=0.8; top-p=0.95; max 128 new tokens; batch 8"]
+            ]
+          },
+          "after": [
+            "TinyStories [5] provides the initial language corpus. The completed pretraining run optimized 8,130,916 target tokens; its validation loss decreased from 9.1670 to 1.5674. CoT SFT and arithmetic recovery follow, with checkpoint selection on development data. The confidence pilot uses recovery checkpoint selected-900. Lower text loss and a development recovery gate are not evidence of held-out reasoning performance."
+          ]
+        },
+        {
+          "heading": "3. Benchmark and comparison protocol",
+          "paragraphs": [
+            "The primary benchmark is generated arithmetic with adjustable operation count, reasoning steps, and prompt length. Manifests freeze question IDs, difficulty, splits, answer normalization, and source fingerprints. GSM8K [6] is supplementary: an earlier 16-question probe used two older checkpoints and must remain separate from the current pilot.",
+            "A frozen ordered sample bank records candidate text, normalized answer, token IDs/counts, raw model log-probability, seed, checkpoint, and generation settings. Fixed-K plurality and stopping policies replay the same prefixes for K in {1, 2, 4, 8, 16}; ties and invalid answers follow the locked protocol. Sampled-at-1 is distinguished from a dedicated greedy decode. References are available to scoring only, never to a stopping policy."
+          ]
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "heading": "4. Measurements and current feasibility evidence",
+          "paragraphs": [
+            "Report exact-match accuracy, empirical ordered coverage@K, plurality accuracy, agreement, entropy, log-probability, raw ECE/Brier [4], consumed-prefix tokens, and premature wrong stops. Coverage here is a finite-bank observation, not an unbiased pass@K estimator. Any future calibrator and threshold must be fitted/selected on their validation partitions before the locked confidence evaluation set is opened.",
+            "The current calibration-fit pilot contains 20 unique questions, three seeds (42, 43, 44), and 16 candidates per question/seed: 960 candidates, all incorrect. At K=16, mean agreement is 0.9167, raw agreement ECE is 0.9167, and raw Brier is 0.8625. The observed same-wrong-answer slot-pair rate is 87.46%; binary-error correlation is undefined because the error indicators are constant. Five distinct failure questions have curated output/trace audits. These results support a bounded failure diagnosis, not a fitted calibrator or a held-out accuracy claim.",
+            "Online profiling is separate from replay. On an RTX 4060 Laptop GPU in FP32, the L=2,048 cached decode median is 13.173 tokens/s versus 4.974 uncached (2.65x), with identical generated IDs. This system-only context-capacity override does not establish trained long-context quality. On a four-question, two-seed policy subset with three measured repeats, consensus versus fixed-K=16 saves 65.60% of logical prefix tokens, 37.52% of physical tokens, and 38.74% of mean request latency. All launched batch rows are charged. These timings do not establish accuracy-preserving policy gains; the full 20-question accuracy cohort is not pooled with this timing subset."
+          ]
+        },
+        {
+          "heading": "5. Reproducibility, limitations, and research contribution",
+          "paragraphs": [
+            "Runs preserve configuration, seeds, Git revision, tokenizer/checkpoint hashes, runtime versions, logs, and artifacts. Deterministic cached/uncached checks, source-audited replay, and a model-free review bundle support reproducible tables and plots. Reproduction distinguishes exact token/decision checks from hardware-dependent timings. The contribution is an auditable small-model reliability study and explicit physical-cost accounting; confidence stopping itself is not claimed as a new algorithm.",
+            "The all-wrong pilot cannot establish confidence discrimination or real calibration efficacy. Controlled checkpoint/temperature contrasts and locked held-out policy evaluation are still unmeasured. Repeated seeds do not create independent questions; historical development gates, earlier capability tests, and the GSM8K probe remain separate. Literal trace audits describe outputs, not internal causal mechanisms. Data provenance and licensing must accompany redistribution; generated reasoning can be confidently false and is not suitable for high-stakes use. No A100 serving, concurrent-memory, or RL claim is made."
+          ]
+        },
+        {
+          "heading": "6. Delivery plan and acceptance",
+          "paragraphs": [
+            "The original project window is 30 October-1 December 2026. Engineering and the bounded diagnostic review are complete through WP10; this revised proposal records that state. WP11.1 (30 November) locks requirements, claims, rubric evidence, and the two-page proposal. WP11.2 prepares the English 6-8-page IEEE two-column paper. WP11.3 packages a checkpoint-backed demo, README, and one-command reproduction. WP11.4 checks a clean install, prepares slides/defense, and freezes the submission. The remaining phases target the 1 December deadline; they are planned, not completed or submitted.",
+            "Acceptance requires traceable results, a runnable demo, reproducible main tables/figures, and an honest rubric audit. New calibration or factor experiments are conditional on obtaining mixed correct/incorrect validation outcomes and sufficient time; missing efficacy evidence will remain explicit rather than be filled by test-set tuning. Memory-constrained policy learning is a later research direction, gated on measured concurrent VRAM contention."
+          ]
+        }
+      ],
+      "references": [
+        "[1] A. Vaswani et al., \"Attention Is All You Need,\" 2017. arXiv:1706.03762.",
+        "[2] J. Wei et al., \"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,\" 2022. arXiv:2201.11903.",
+        "[3] X. Wang et al., \"Self-Consistency Improves Chain of Thought Reasoning in Language Models,\" ICLR, 2023. arXiv:2203.11171.",
+        "[4] C. Guo et al., \"On Calibration of Modern Neural Networks,\" ICML, PMLR 70, pp. 1321-1330, 2017.",
+        "[5] R. Eldan and Y. Li, \"TinyStories: How Small Can Language Models Be and Still Speak Coherent English?\" 2023. arXiv:2305.07759.",
+        "[6] K. Cobbe et al., \"Training Verifiers to Solve Math Word Problems,\" 2021. arXiv:2110.14168."
+      ]
+    }
+  ]
+}

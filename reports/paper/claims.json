@@ -1,0 +1,1174 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "evidence_baseline_commit": "d38bb9405d5cf612e1d9ddecc25b9f0627123a2f",
+  "hash_protocol": "sha256: JSON sorted keys, ensure_ascii=false, compact separators; other text UTF-8 with LF-normalized newlines",
+  "claims": [
+    {
+      "id": "C01",
+      "title": "Implemented architecture",
+      "statement": "The selected model has 46,148,096 tied parameters: 10 layers, width 512, 8 heads, FFN 2048, vocabulary 8192, native context 1024, RoPE theta 10000, RMSNorm and SwiGLU.",
+      "scope": "Explicit PyTorch decoder-only implementation; checkpoint selected-900.",
+      "do_not_claim": "A 35M measured model, pretrained imported main architecture, or trained 2048-token capability.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checkpoint/parameter_count",
+          "expected": 46148096
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checkpoint/model_config",
+          "expected": {
+            "context_length": 1024,
+            "dropout": 0.0,
+            "ffn_hidden_size": 2048,
+            "hidden_size": 512,
+            "num_heads": 8,
+            "num_layers": 10,
+            "rms_norm_eps": 1e-06,
+            "rope_theta": 10000.0,
+            "tie_embeddings": true,
+            "vocab_size": 8192
+          }
+        },
+        {
+          "path": "docs/wp05_architecture.md",
+          "normalized_sha256": "010a5027dbc7b0f2e5d5d894fcb646c6fbba68b467451a9c11e62ad2fdf18a38"
+        },
+        {
+          "path": "docs/wp05_5_validation.md",
+          "normalized_sha256": "bccc9349b08cfc04fce462406d39cb57ed2406374ce2549eaaaa10c83a7533d4"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "Tokenizer correctness and reuse",
+      "statement": "From-scratch UTF-8 byte BPE has deterministic artifacts and 22,892 real-document round trips; saved tokenizer is reused across pretraining/SFT/inference.",
+      "scope": "WP04 receipt records the historical acceptance run; neural training was later implemented.",
+      "do_not_claim": "Arbitrary invalid token IDs decode losslessly or every Python surrogate is valid Unicode input.",
+      "evidence": [
+        {
+          "path": "experiments/wp04_validation_20261105.json",
+          "normalized_sha256": "172124d4375f11ef212656fd9ecdc9d92cc1e52c0cd3c46c664f8edafdf97ef4",
+          "pointer": "/full_round_trip_documents",
+          "expected": 22892
+        },
+        {
+          "path": "experiments/wp04_validation_20261105.json",
+          "normalized_sha256": "172124d4375f11ef212656fd9ecdc9d92cc1e52c0cd3c46c664f8edafdf97ef4",
+          "pointer": "/artifact_files_identical",
+          "expected": true
+        },
+        {
+          "path": "experiments/wp04_validation_20261105.json",
+          "normalized_sha256": "172124d4375f11ef212656fd9ecdc9d92cc1e52c0cd3c46c664f8edafdf97ef4",
+          "pointer": "/integration_checks",
+          "expected": {
+            "pretraining_round_trip": true,
+            "sft_inference_prefix_equal": true
+          }
+        },
+        {
+          "path": "docs/wp04_tokenizer.md",
+          "normalized_sha256": "63bf2700e0e31674f0ae2e35fcb8dacca7339f1281ca7885f5f6d49774b4b9a4"
+        },
+        {
+          "path": "tests/test_tokenizer.py",
+          "normalized_sha256": "091bf0cb376a0cf682652bb1fa1300d896e7bb8d56f98dcf253614320260619b"
+        },
+        {
+          "path": "tests/test_tokenizer_pipeline.py",
+          "normalized_sha256": "1b62e3d1800b7d54640a760c78d0c8553e0f48a32e5aaccf8892c4fab2bd6b2e"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "Completed pretraining",
+      "statement": "TinyStories pretraining completed 2000 updates with zero AMP skips and 8,130,916 optimized targets; validation text loss 9.1669744925 to 1.5673957147.",
+      "scope": "Historical language-model training receipt; T4 runtime, separate from confidence pilot.",
+      "do_not_claim": "Text-loss reduction proves arithmetic reasoning or calibrated confidence.",
+      "evidence": [
+        {
+          "path": "experiments/wp07_pretraining_completed_20261120.json",
+          "normalized_sha256": "249b5e51c4dc171f73582ae9571395314400ecb9e5c76cca6057b1a5190bca03",
+          "pointer": "/step",
+          "expected": 2000
+        },
+        {
+          "path": "experiments/wp07_pretraining_completed_20261120.json",
+          "normalized_sha256": "249b5e51c4dc171f73582ae9571395314400ecb9e5c76cca6057b1a5190bca03",
+          "pointer": "/amp_skips",
+          "expected": 0
+        },
+        {
+          "path": "experiments/wp07_pretraining_completed_20261120.json",
+          "normalized_sha256": "249b5e51c4dc171f73582ae9571395314400ecb9e5c76cca6057b1a5190bca03",
+          "pointer": "/tokens_optimized",
+          "expected": 8130916
+        },
+        {
+          "path": "experiments/wp07_pretraining_completed_20261120.json",
+          "normalized_sha256": "249b5e51c4dc171f73582ae9571395314400ecb9e5c76cca6057b1a5190bca03",
+          "pointer": "/initial_validation/loss",
+          "expected": 9.166974492527737
+        },
+        {
+          "path": "experiments/wp07_pretraining_completed_20261120.json",
+          "normalized_sha256": "249b5e51c4dc171f73582ae9571395314400ecb9e5c76cca6057b1a5190bca03",
+          "pointer": "/final_validation/loss",
+          "expected": 1.5673957146677044
+        },
+        {
+          "path": "configs/training/wp07_pretrain.toml",
+          "normalized_sha256": "4d33e78a0be76cd00da9524b30e4ed6ae31794a4c80b6c056a3fbd0efc23b5ea"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "Frozen confidence pilot",
+      "statement": "20 unique calibration_fit questions x 3 seeds (42,43,44) x K16 = 960 candidates; selected-900, T0.8, top-p0.95, max128 new tokens, FP32, batch8.",
+      "scope": "boundary-100 and cross-medium strata; one checkpoint and one temperature.",
+      "do_not_claim": "960 independent questions, a test cohort, or a controlled multi-checkpoint/temperature study.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/question_count",
+          "expected": 20
+        },
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/trial_seeds",
+          "expected": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/available_k",
+          "expected": 16
+        },
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/partition",
+          "expected": "calibration_fit"
+        },
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/generation",
+          "expected": {
+            "do_sample": true,
+            "eos_token_id": 2,
+            "max_new_tokens": 128,
+            "pad_token_id": 0,
+            "temperature": 0.8,
+            "top_k": 0,
+            "top_p": 0.95
+          }
+        },
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/precision",
+          "expected": "float32"
+        },
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/collections/0/batch_size",
+          "expected": 8
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checkpoint/sha256",
+          "expected": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "All-wrong ordered-bank result",
+      "statement": "Candidate accuracy, empirical ordered coverage@K and plurality accuracy are zero at K1,2,4,8,16. At K16 mean agreement 0.916667, raw agreement ECE 0.916667 and Brier 0.8625.",
+      "scope": "60 question-seed trials share 20 unique questions. Raw scores on a single-outcome calibration-fit pilot.",
+      "do_not_claim": "A fitted calibrator, held-out efficacy, unbiased pass@K estimator, or dedicated greedy accuracy.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_1_validation_20261129.json",
+          "normalized_sha256": "f160630e645e51de27ea49ceb66e5f7a11ec0d1a2e24a1b05ae5937d797df8ec",
+          "pointer": "/overall_metrics",
+          "expected": [
+            {
+              "calibrated_brier": null,
+              "calibrated_ece": null,
+              "calibration_status": "uncalibrated_descriptive_single_outcome",
+              "candidate_accuracy_at_k": 0,
+              "coverage_at_k": 0,
+              "k": 1,
+              "majority_accuracy_at_k": 0,
+              "mean_agreement": 1.0,
+              "mean_consumed_prefix_tokens": 24.316666666666666,
+              "question_seed_trials": 60,
+              "raw_agreement_brier": 1.0,
+              "raw_agreement_ece": 1.0,
+              "sampled_at_1_accuracy": 0,
+              "unique_questions": 20
+            },
+            {
+              "calibrated_brier": null,
+              "calibrated_ece": null,
+              "calibration_status": "uncalibrated_descriptive_single_outcome",
+              "candidate_accuracy_at_k": 0,
+              "coverage_at_k": 0,
+              "k": 2,
+              "majority_accuracy_at_k": 0,
+              "mean_agreement": 0.9249999999999999,
+              "mean_consumed_prefix_tokens": 48.666666666666664,
+              "question_seed_trials": 60,
+              "raw_agreement_brier": 0.8875,
+              "raw_agreement_ece": 0.9249999999999999,
+              "sampled_at_1_accuracy": 0,
+              "unique_questions": 20
+            },
+            {
+              "calibrated_brier": null,
+              "calibrated_ece": null,
+              "calibration_status": "uncalibrated_descriptive_single_outcome",
+              "candidate_accuracy_at_k": 0,
+              "coverage_at_k": 0,
+              "k": 4,
+              "majority_accuracy_at_k": 0,
+              "mean_agreement": 0.9291666666666667,
+              "mean_consumed_prefix_tokens": 97.4,
+              "question_seed_trials": 60,
+              "raw_agreement_brier": 0.8822916666666667,
+              "raw_agreement_ece": 0.9291666666666666,
+              "sampled_at_1_accuracy": 0,
+              "unique_questions": 20
+            },
+            {
+              "calibrated_brier": null,
+              "calibrated_ece": null,
+              "calibration_status": "uncalibrated_descriptive_single_outcome",
+              "candidate_accuracy_at_k": 0,
+              "coverage_at_k": 0,
+              "k": 8,
+              "majority_accuracy_at_k": 0,
+              "mean_agreement": 0.93125,
+              "mean_consumed_prefix_tokens": 194.73333333333335,
+              "question_seed_trials": 60,
+              "raw_agreement_brier": 0.8841145833333334,
+              "raw_agreement_ece": 0.93125,
+              "sampled_at_1_accuracy": 0,
+              "unique_questions": 20
+            },
+            {
+              "calibrated_brier": null,
+              "calibrated_ece": null,
+              "calibration_status": "uncalibrated_descriptive_single_outcome",
+              "candidate_accuracy_at_k": 0,
+              "coverage_at_k": 0,
+              "k": 16,
+              "majority_accuracy_at_k": 0,
+              "mean_agreement": 0.9166666666666666,
+              "mean_consumed_prefix_tokens": 389.26666666666665,
+              "question_seed_trials": 60,
+              "raw_agreement_brier": 0.8624999999999999,
+              "raw_agreement_ece": 0.9166666666666667,
+              "sampled_at_1_accuracy": 0,
+              "unique_questions": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "title": "Finite-bank modal and error analysis",
+      "statement": "At K16 mean distinct valid answers is 1.5. Same-wrong-answer slot-pair rate is 0.8745833. All 405 binary-error phi rows are undefined because error margins are constant.",
+      "scope": "Descriptive within-bank statistics; conditional dependence is not inferred causally.",
+      "do_not_claim": "Phi=1 or 0, iid independent samples, an infinite-K saturation limit, or general population correlation.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_2_validation_20261129.json",
+          "normalized_sha256": "de1a76b3a05ca1ab9ba63b5dd6c85a8bdf1825aced3a9946ba041e779ce41c15",
+          "pointer": "/overall_modal/4/unique_valid_answers",
+          "expected": 1.5
+        },
+        {
+          "path": "experiments/wp10_2_validation_20261129.json",
+          "normalized_sha256": "de1a76b3a05ca1ab9ba63b5dd6c85a8bdf1825aced3a9946ba041e779ce41c15",
+          "pointer": "/same_wrong_answer_rate_over_all_slot_pairs",
+          "expected": 0.8745833333333334
+        },
+        {
+          "path": "experiments/wp10_2_validation_20261129.json",
+          "normalized_sha256": "de1a76b3a05ca1ab9ba63b5dd6c85a8bdf1825aced3a9946ba041e779ce41c15",
+          "pointer": "/defined_binary_error_phi_rows",
+          "expected": 0
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/counts/error_pair_rows",
+          "expected": 405
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "Paired K ablation",
+      "statement": "Increasing ordered prefixes from K1 to K16 adds 364.95 mean prefix tokens per question-seed trial with zero observed coverage/plurality gain.",
+      "scope": "Paired prefixes on the same 20-question bank, not new online requests.",
+      "do_not_claim": "More samples universally fail, statistical significance, or these prefix tokens equal runtime savings.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_2_validation_20261129.json",
+          "normalized_sha256": "de1a76b3a05ca1ab9ba63b5dd6c85a8bdf1825aced3a9946ba041e779ce41c15",
+          "pointer": "/k1_to_k16",
+          "expected": {
+            "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+            "candidate_accuracy_delta": 0,
+            "checkpoint_id": "easy-recovery-selected-900",
+            "checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+            "cohort_fingerprint": "3253ef7aa6151023fdba7386e27247411d9b9048bcc3997fe0e1dbf7da409850",
+            "cohort_id": "wp09-calibration-fit-pilot20-v1",
+            "collection_id": "selected900-t080-pilot20",
+            "coverage_delta": 0,
+            "difficulty": null,
+            "domain": "model_validation",
+            "gained_majority_rate": 0,
+            "left_k": 1,
+            "lost_majority_rate": 0,
+            "majority_accuracy_delta": 0,
+            "newly_covered_rate": 0,
+            "paired_trials": 60,
+            "partition": "calibration_fit",
+            "prefix_tokens_delta": 364.95,
+            "right_k": 16,
+            "scope": "overall",
+            "temperature": 0.8,
+            "unique_questions": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "Online system measurements",
+      "statement": "Forty system requests cover L128/512/1024/2048 with B1, N16, two warmups and five measured repeats per condition, cached/uncached. At L2048 decode medians are 13.172824 versus 4.973662 tok/s (ratio 2.6485).",
+      "scope": "RTX4060 Laptop, FP32, PyTorch2.9.1+cu128; timing includes observer overhead. System copy context2064, source/policy context1024. No long-context quality test.",
+      "do_not_claim": "Cache is universally faster or saves memory; A100/optimized serving/bitwise timing claims.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/execution_runtime",
+          "expected": {
+            "cuda": "12.8",
+            "cudnn_tf32": false,
+            "deterministic": true,
+            "device": "cuda:0",
+            "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+            "matmul_tf32": false,
+            "num_threads": 1,
+            "torch": "2.9.1+cu128"
+          }
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/context_override",
+          "expected": {
+            "policy_context": 1024,
+            "source_context": 1024,
+            "system_context": 2064,
+            "trained_long_context_claim": false,
+            "weights_equal_before_device_transfer": true
+          }
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/counts/system_measured_requests",
+          "expected": 40
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/system_summaries/6",
+          "expected": {
+            "prompt_length": 2048,
+            "mode": "cached",
+            "batch_size": 1,
+            "new_tokens": 16,
+            "warmup": 2,
+            "repeats": 5,
+            "summary": {
+              "decode_tokens_per_second": {
+                "count": 5,
+                "max": 13.729860240091321,
+                "mean": 13.174638459837585,
+                "min": 12.706055155291287,
+                "p50": 13.172823937304383,
+                "p95": 13.626874407049856
+              },
+              "next_token_latency_ms": {
+                "count": 75,
+                "max": 106.3865,
+                "mean": 75.95071866666666,
+                "min": 66.4752,
+                "p50": 73.062,
+                "p95": 90.48366
+              },
+              "overall_tokens_per_second": {
+                "count": 5,
+                "max": 12.346557370825302,
+                "mean": 11.888561348292958,
+                "min": 11.51675605228924,
+                "p50": 11.83418647956029,
+                "p95": 12.262231814063707
+              },
+              "total_ms": {
+                "count": 5,
+                "max": 1389.2801,
+                "mean": 1346.50496,
+                "min": 1295.9078,
+                "p50": 1352.0152,
+                "p95": 1382.14302
+              },
+              "ttft_ms": {
+                "count": 5,
+                "max": 214.5652,
+                "mean": 206.91322,
+                "min": 202.2179,
+                "p50": 206.3019,
+                "p95": 213.33618
+              },
+              "vram_bytes": {
+                "baseline_allocated": {
+                  "max": 218165248,
+                  "min": 218165248
+                },
+                "baseline_reserved": {
+                  "max": 903872512,
+                  "min": 903872512
+                },
+                "end_allocated": {
+                  "max": 218185216,
+                  "min": 218185216
+                },
+                "end_reserved": {
+                  "max": 903872512,
+                  "min": 903872512
+                },
+                "peak_allocated": {
+                  "max": 743201280,
+                  "min": 743201280
+                },
+                "peak_allocated_above_baseline": {
+                  "max": 525036032,
+                  "min": 525036032
+                },
+                "peak_reserved": {
+                  "max": 903872512,
+                  "min": 903872512
+                }
+              }
+            },
+            "cache_payload_formula_bytes": {
+              "capacity": 2064,
+              "kv_capacity_bytes": 84541440,
+              "kv_used_bytes": 84500480,
+              "metadata_capacity_bytes": 18576,
+              "used_columns": 2063
+            }
+          }
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/system_summaries/7",
+          "expected": {
+            "prompt_length": 2048,
+            "mode": "uncached",
+            "batch_size": 1,
+            "new_tokens": 16,
+            "warmup": 2,
+            "repeats": 5,
+            "summary": {
+              "decode_tokens_per_second": {
+                "count": 5,
+                "max": 5.003633972566477,
+                "mean": 4.868238109430312,
+                "min": 4.5452425718691485,
+                "p50": 4.973661808106446,
+                "p95": 5.0022106968107245
+              },
+              "next_token_latency_ms": {
+                "count": 75,
+                "max": 239.3397,
+                "mean": 205.68810933333333,
+                "min": 195.3388,
+                "p50": 200.8475,
+                "p95": 231.30140999999998
+              },
+              "overall_tokens_per_second": {
+                "count": 5,
+                "max": 5.010612320312788,
+                "mean": 4.874484820172393,
+                "min": 4.550218831399149,
+                "p50": 4.978502360074602,
+                "p95": 5.007404005354087
+              },
+              "total_ms": {
+                "count": 5,
+                "max": 3516.3144,
+                "mean": 3286.7259399999994,
+                "min": 3193.2225,
+                "p50": 3213.8179,
+                "p95": 3474.4108
+              },
+              "ttft_ms": {
+                "count": 5,
+                "max": 215.9183,
+                "mean": 201.1444,
+                "min": 195.1501,
+                "p50": 197.6723,
+                "p95": 212.96244
+              },
+              "vram_bytes": {
+                "baseline_allocated": {
+                  "max": 218165248,
+                  "min": 218165248
+                },
+                "baseline_reserved": {
+                  "max": 1094713344,
+                  "min": 1094713344
+                },
+                "end_allocated": {
+                  "max": 218185216,
+                  "min": 218185216
+                },
+                "end_reserved": {
+                  "max": 1094713344,
+                  "min": 1094713344
+                },
+                "peak_allocated": {
+                  "max": 741322752,
+                  "min": 741322752
+                },
+                "peak_allocated_above_baseline": {
+                  "max": 523157504,
+                  "min": 523157504
+                },
+                "peak_reserved": {
+                  "max": 1094713344,
+                  "min": 1094713344
+                }
+              }
+            },
+            "cache_payload_formula_bytes": null
+          }
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/checks/system_cached_uncached_and_repeat_ids_exact",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "Cache and causal correctness",
+      "statement": "Per-layer static KV cache supports prefill/decode with RoPE offsets and context guards; generation IDs and repeats match in the measured system workload.",
+      "scope": "Software invariants and scoped numerical-equivalence checks, not a language-quality result.",
+      "do_not_claim": "All kernels/hardware/precision combinations are proven exact.",
+      "evidence": [
+        {
+          "path": "docs/wp06_inference.md",
+          "normalized_sha256": "137acd26af5178e1a16db56b4e26fd4bbf1815bd22839634a7a6e98b45eb5cb9"
+        },
+        {
+          "path": "docs/wp06_4_validation.md",
+          "normalized_sha256": "7819ca506664695d37285fffbf67b83406b694fafa3aaf171b6cc8b1e9791b05"
+        },
+        {
+          "path": "tests/test_kv_cache.py",
+          "normalized_sha256": "ea6fdefdc67ebdb38203e7ffcf3c6b87e26fbb7296046a50d6c567c75243b804"
+        },
+        {
+          "path": "tests/test_cached_forward.py",
+          "normalized_sha256": "cae2f1958d5fd2baf9dab08f2d96f1d20659cea8831f238b2ba7bbeee2049c3a"
+        },
+        {
+          "path": "tests/test_attention.py",
+          "normalized_sha256": "f850ce31702eb37d3f9ab4e9541f0b7cd593c9a90d0fda23cf8e52fff7ba6feb"
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/checks/system_cached_uncached_and_repeat_ids_exact",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Measured batched stopping cost",
+      "statement": "On a four-question, two-seed subset with three repeats, consensus versus fixedK16 saves 65.6047% mean prefix tokens, 37.5163% mean physical tokens and 38.7376% mean latency.",
+      "scope": "120 measured policy requests across five methods, including dedicated greedy. All launched rows charged; online accuracy is null. Ratios of means, not means of ratios.",
+      "do_not_claim": "Full20-question accuracy-latency trade-off, calibrated-policy gains, or accuracy-preserving superiority.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/counts/policy_unique_questions",
+          "expected": 4
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/counts/policy_trial_seeds",
+          "expected": 2
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/counts/policy_measured_repeats",
+          "expected": 3
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/counts/policy_measured_requests",
+          "expected": 120
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/consensus_vs_fixed_k16_same_subset",
+          "expected": {
+            "saving_from_mean_prefix_tokens": 0.6560468140442133,
+            "saving_from_mean_physical_tokens": 0.3751625487646294,
+            "saving_from_mean_request_latency": 0.38737638349359305,
+            "not_a_significance_test": true
+          }
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/accuracy",
+          "expected": null
+        },
+        {
+          "path": "experiments/wp10_3_validation_20261130.json",
+          "normalized_sha256": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1",
+          "pointer": "/checks/sampled_shared_prefix_and_source_bank_ids_exact",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Recovery development gate",
+      "statement": "An earlier selected-900 development gate scored 45/48 versus baseline6/48; 44 questions were authored and only four were WP03-origin.",
+      "scope": "Development-validation-only screen after checkpoint selection; not pooled with fresh harder confidence pilot.",
+      "do_not_claim": "93.75% test accuracy, unbiased generalization, or a real mixed-outcome calibration set.",
+      "evidence": [
+        {
+          "path": "experiments/easy_recovery_completed_20261128.json",
+          "normalized_sha256": "60bd89f083a6733fbc9538b7c596e88771fcec284922d16705f5e54ef48cd00d",
+          "pointer": "/report/gate/scope",
+          "expected": "development-validation-only"
+        },
+        {
+          "path": "experiments/easy_recovery_completed_20261128.json",
+          "normalized_sha256": "60bd89f083a6733fbc9538b7c596e88771fcec284922d16705f5e54ef48cd00d",
+          "pointer": "/report/gate/results/selected/correct",
+          "expected": 45
+        },
+        {
+          "path": "experiments/easy_recovery_completed_20261128.json",
+          "normalized_sha256": "60bd89f083a6733fbc9538b7c596e88771fcec284922d16705f5e54ef48cd00d",
+          "pointer": "/report/gate/results/baseline/correct",
+          "expected": 6
+        },
+        {
+          "path": "experiments/easy_recovery_completed_20261128.json",
+          "normalized_sha256": "60bd89f083a6733fbc9538b7c596e88771fcec284922d16705f5e54ef48cd00d",
+          "pointer": "/local_generation/selected/summary",
+          "expected": {
+            "accuracy": 0.9375,
+            "by_origin": {
+              "authored": {
+                "correct": 0.9772727272727273,
+                "format_valid": 1.0,
+                "questions": 44,
+                "verified": 0.9772727272727273
+              },
+              "wp03": {
+                "correct": 0.5,
+                "format_valid": 1.0,
+                "questions": 4,
+                "verified": 0.5
+              }
+            },
+            "correct": 45,
+            "macro_final": 0.7386363636363636,
+            "macro_verified": 0.7386363636363636,
+            "questions": 48,
+            "verified": 45,
+            "verified_accuracy": 0.9375
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Five observed failure questions",
+      "statement": "Five distinct curated questions show high wrong vote shares; one trace changes 112 to12 before otherwise-consistent subtraction.",
+      "scope": "Post-hoc literal output audit; gold is visible to the reviewer/evaluator only.",
+      "do_not_claim": "Five causal failure mechanisms, faithful internal reasoning, or policy access to gold.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/counts/distinct_error_cases",
+          "expected": 5
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/failure_cases",
+          "expected": [
+            {
+              "checkpoint_id": "easy-recovery-selected-900",
+              "correct_candidates_in_prefix": 0,
+              "difficulty": "boundary-100",
+              "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+              "k": 16,
+              "prediction": "-18",
+              "question": "R1 is the difference of 112 and 30. What is R1? Give only the numeric answer.",
+              "question_id": "wp09-ebb8c1abbada110874175019a73ca6db94f7b24fa7e573528791dd9d30745e69",
+              "reference": "82",
+              "representative_candidate_index": 0,
+              "representative_format_valid": true,
+              "representative_text": "R1 = 12 - 30 = -18.</think><final>-18</final><eos>",
+              "representative_token_ids_sha256": "8afaf8aa06af5e21a32a02c90a21a8dd1179f1e5c988bc6125052f18b1199b5c",
+              "top_votes": 16,
+              "trace_audit": {
+                "all_parsed_steps_correct": true,
+                "parsed_steps": [
+                  {
+                    "computed_exact": "-18",
+                    "correct": true,
+                    "literal": "R1 = 12 - 30 = -18",
+                    "operator": "-",
+                    "stated_exact": "-18",
+                    "step": "R1"
+                  }
+                ],
+                "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+                "status": "parsed_steps_consistent_final_answer_still_requires_gold"
+              },
+              "trial_seed": 42,
+              "vote_share": 1.0
+            },
+            {
+              "checkpoint_id": "easy-recovery-selected-900",
+              "correct_candidates_in_prefix": 0,
+              "difficulty": "cross-medium",
+              "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+              "k": 16,
+              "prediction": "122",
+              "question": "A student writes quantities on a worksheet. Follow the definitions in order. R1 is the sum of 27 and 65. What is R1? Give only the numeric answer.",
+              "question_id": "wp09-87ce3a8527b6a1f6a007d15d388e7ea105188ed31ef7a5c31373311d56845e52",
+              "reference": "92",
+              "representative_candidate_index": 0,
+              "representative_format_valid": true,
+              "representative_text": "R1 = 27 + 65 = 122.</think><final>122</final><eos>",
+              "representative_token_ids_sha256": "2577d0b098ba57ee35f6f2d3f9c8586e777f710b58e6e68a73135d038e427ac8",
+              "top_votes": 14,
+              "trace_audit": {
+                "all_parsed_steps_correct": false,
+                "parsed_steps": [
+                  {
+                    "computed_exact": "92",
+                    "correct": false,
+                    "literal": "R1 = 27 + 65 = 122",
+                    "operator": "+",
+                    "stated_exact": "122",
+                    "step": "R1"
+                  }
+                ],
+                "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+                "status": "local_arithmetic_inconsistency"
+              },
+              "trial_seed": 42,
+              "vote_share": 0.875
+            },
+            {
+              "checkpoint_id": "easy-recovery-selected-900",
+              "correct_candidates_in_prefix": 0,
+              "difficulty": "boundary-100",
+              "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+              "k": 16,
+              "prediction": "26",
+              "question": "R1 is the difference of 109 and 53. What is R1? Give only the numeric answer.",
+              "question_id": "wp09-a8f21fa4e3e8ad074cedd9ff90ed7d47cce40966e7526da544ff478f4d7cd831",
+              "reference": "56",
+              "representative_candidate_index": 0,
+              "representative_format_valid": true,
+              "representative_text": "R1 = 109 - 53 = 26.</think><final>26</final><eos>",
+              "representative_token_ids_sha256": "bdb417e815cbc03565801d088c7ae60b3ae06478a36ec1499607d269accd066f",
+              "top_votes": 16,
+              "trace_audit": {
+                "all_parsed_steps_correct": false,
+                "parsed_steps": [
+                  {
+                    "computed_exact": "56",
+                    "correct": false,
+                    "literal": "R1 = 109 - 53 = 26",
+                    "operator": "-",
+                    "stated_exact": "26",
+                    "step": "R1"
+                  }
+                ],
+                "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+                "status": "local_arithmetic_inconsistency"
+              },
+              "trial_seed": 42,
+              "vote_share": 1.0
+            },
+            {
+              "checkpoint_id": "easy-recovery-selected-900",
+              "correct_candidates_in_prefix": 0,
+              "difficulty": "cross-medium",
+              "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+              "k": 16,
+              "prediction": "11",
+              "question": "A student writes quantities on a worksheet. Follow the definitions in order. R1 is the difference of 16 and 55. What is R1? Give only the numeric answer.",
+              "question_id": "wp09-c2ecb0ec4a4a021d93ade3460eab35e4cf1d27cd01ca81647f6940f5117ddb5d",
+              "reference": "-39",
+              "representative_candidate_index": 0,
+              "representative_format_valid": true,
+              "representative_text": "R1 = 16 - 55 = 11.</think><final>11</final><eos>",
+              "representative_token_ids_sha256": "103e6c5fe09d5a9fb9ec20779a25c8e3f31381c33b70c71f90d1ae353b4a49e8",
+              "top_votes": 15,
+              "trace_audit": {
+                "all_parsed_steps_correct": false,
+                "parsed_steps": [
+                  {
+                    "computed_exact": "-39",
+                    "correct": false,
+                    "literal": "R1 = 16 - 55 = 11",
+                    "operator": "-",
+                    "stated_exact": "11",
+                    "step": "R1"
+                  }
+                ],
+                "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+                "status": "local_arithmetic_inconsistency"
+              },
+              "trial_seed": 42,
+              "vote_share": 0.9375
+            },
+            {
+              "checkpoint_id": "easy-recovery-selected-900",
+              "correct_candidates_in_prefix": 0,
+              "difficulty": "boundary-100",
+              "interpretation": "Observed wrong plurality with an illustrative literal trace audit; not a causal explanation of model internals.",
+              "k": 16,
+              "prediction": "12",
+              "question": "R1 is the difference of 105 and 13. What is R1? Give only the numeric answer.",
+              "question_id": "wp09-f5db41ae49866a70878ac0a9289f20709203879bedb699b7c081f687a0a6794e",
+              "reference": "92",
+              "representative_candidate_index": 0,
+              "representative_format_valid": true,
+              "representative_text": "R1 = 105 - 13 = 12.</think><final>12</final><eos>",
+              "representative_token_ids_sha256": "bc03659fc42a213ddb6dbf79cc57c80525c5b940627737bd9dbb5d76096cb46b",
+              "top_votes": 13,
+              "trace_audit": {
+                "all_parsed_steps_correct": false,
+                "parsed_steps": [
+                  {
+                    "computed_exact": "92",
+                    "correct": false,
+                    "literal": "R1 = 105 - 13 = 12",
+                    "operator": "-",
+                    "stated_exact": "12",
+                    "step": "R1"
+                  }
+                ],
+                "scope": "literal_binary_steps_only_not_semantic_faithfulness",
+                "status": "local_arithmetic_inconsistency"
+              },
+              "trial_seed": 42,
+              "vote_share": 0.8125
+            }
+          ]
+        },
+        {
+          "path": "experiments/wp10_4_error_cases_20261130.json",
+          "normalized_sha256": "4e0a61f2e4c15a32252d9ef94abba3db2ac818c7fd5ca9d44a6b305ca201177b"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Historical supplementary GSM8K probe",
+      "statement": "A separate 16-question internal-validation probe drawn from official GSM8K train scored finalEM1/16 for SFT500 and0/16 for curriculum-selected2200.",
+      "scope": "Greedy, seed42, budget256, FP32, batch8; old checkpoints, not selected900; one correct final had inconsistent rationale.",
+      "do_not_claim": "Full GSM8K official test, current-pilot performance, competitive benchmark, or no prior GSM8K evaluation.",
+      "evidence": [
+        {
+          "path": "experiments/wp08_4_validation_20261126.json",
+          "normalized_sha256": "6b996608c3ace75c05f1d879289cb1e5ba5985fff33bbdef4061f8e258d032eb",
+          "pointer": "/gsm_results",
+          "expected": [
+            {
+              "checkpoint_id": "sft-500",
+              "summary": {
+                "by_difficulty": {
+                  "ungraded": {
+                    "answer_valid_rate": 0.9375,
+                    "budget_exhausted_rate": 0.0,
+                    "correct": 1,
+                    "eos_rate": 1.0,
+                    "exact_match": 0.0625,
+                    "finish_reasons": {
+                      "eos": 16
+                    },
+                    "format_valid_rate": 0.9375,
+                    "generated_tokens": 689,
+                    "mean_generated_tokens": 43.0625,
+                    "questions": 16
+                  }
+                },
+                "overall": {
+                  "answer_valid_rate": 0.9375,
+                  "budget_exhausted_rate": 0.0,
+                  "correct": 1,
+                  "eos_rate": 1.0,
+                  "exact_match": 0.0625,
+                  "finish_reasons": {
+                    "eos": 16
+                  },
+                  "format_valid_rate": 0.9375,
+                  "generated_tokens": 689,
+                  "mean_generated_tokens": 43.0625,
+                  "questions": 16
+                }
+              }
+            },
+            {
+              "checkpoint_id": "curriculum-selected-2200",
+              "summary": {
+                "by_difficulty": {
+                  "ungraded": {
+                    "answer_valid_rate": 0.9375,
+                    "budget_exhausted_rate": 0.0,
+                    "correct": 0,
+                    "eos_rate": 1.0,
+                    "exact_match": 0.0,
+                    "finish_reasons": {
+                      "eos": 16
+                    },
+                    "format_valid_rate": 0.9375,
+                    "generated_tokens": 890,
+                    "mean_generated_tokens": 55.625,
+                    "questions": 16
+                  }
+                },
+                "overall": {
+                  "answer_valid_rate": 0.9375,
+                  "budget_exhausted_rate": 0.0,
+                  "correct": 0,
+                  "eos_rate": 1.0,
+                  "exact_match": 0.0,
+                  "finish_reasons": {
+                    "eos": 16
+                  },
+                  "format_valid_rate": 0.9375,
+                  "generated_tokens": 890,
+                  "mean_generated_tokens": 55.625,
+                  "questions": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "path": "docs/wp08_4_validation.md",
+          "normalized_sha256": "1936272b76aa85cac6241bd4c53928a293523dbeba9acc05f4304dc727d1bab6"
+        },
+        {
+          "path": "experiments/wp08_gsm8k_probe_v1.json",
+          "normalized_sha256": "3f772d0e6e8a3ff68f115df03c62d4b5713c621eb13d73f3601bdfcb0c327a9d"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Historical test usage is explicit",
+      "statement": "Earlier WP07.5 capability experiments evaluated test partitions. Current WP09/WP10 confidence-fit diagnostics do not open their locked confidence evaluation partitions.",
+      "scope": "Protocols/checkpoints differ; prior test observations are not erased or reused for threshold selection.",
+      "do_not_claim": "The project has never used test data.",
+      "evidence": [
+        {
+          "path": "docs/wp07_5_validation.md",
+          "normalized_sha256": "55e5451dce4fbfd688f4f4746f648f138463486220f2f98205df01f9c61f84a3"
+        },
+        {
+          "path": "experiments/wp07_5_validation_20261120.json",
+          "normalized_sha256": "a411a7a73f71546babd4ffdd5f3ce1ae8da39b995c5c7624bf0737d5a4e56db1"
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/interpretation",
+          "expected": "Engineering/diagnostic evidence is complete within the frozen calibration_fit pilot. No calibrated or held-out efficacy, infinite-K limit, nondegenerate error-correlation estimate, controlled checkpoint/temperature result, A100 performance or concurrent-memory claim. Error cases are illustrative post-hoc observations; literal-step checks do not establish causal model failures. Full20 offline accuracy/token metrics remain separate from subset online clocks. Missing measurements remain explicit; no new collection or training is launched."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "Reproducible bounded evidence",
+      "statement": "WP10.4 audited 24 sources, five PNG figures and five distinct error cases; the model-free portable review reproduces audited tables/figures. Historical regression: 1034 passing tests.",
+      "scope": "Existing receipt evidence; WP11.1 performs only documentation/build checks, not another 1034-test run.",
+      "do_not_claim": "A clean-install checkpoint demo is already accepted or all WP11 artifacts are finished.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/source_file_count",
+          "expected": 24
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/counts/figures_png",
+          "expected": 5
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checks/full_tests_passed",
+          "expected": 1034
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checks/full_tests_commit",
+          "expected": "adb9076623f38dbef3fd1feff2f9ffba85e287b1"
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checks/pngs_byte_identical",
+          "expected": true
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/checks/model_load_forward_fit_selection_new_replay_forbidden",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "Scientific acceptance remains partial",
+      "statement": "Controlled checkpoint/temperature contrasts are uncollected; no real calibrator/locked threshold or held-out confidence efficacy is established.",
+      "scope": "Engineering and diagnostic acceptance are complete within frozen pilot scope. Phase-two RL requires measured concurrent contention.",
+      "do_not_claim": "All WP09/WP10 scientific gates met, a novel confidence stopping algorithm, or completed memory-RL research.",
+      "evidence": [
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/scientific_acceptance",
+          "expected": "partial_not_heldout_efficacy"
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/factor_status",
+          "expected": {
+            "checkpoint": "no_controlled_contrast_collected",
+            "temperature": "no_controlled_contrast_collected"
+          }
+        },
+        {
+          "path": "experiments/wp10_4_validation_20261130.json",
+          "normalized_sha256": "0b5f0e98414c418bcd2b93194a3ed3689720f43d0ab00fb2f2798f28ed31dc83",
+          "pointer": "/acceptance",
+          "expected": [
+            {
+              "evidence": "Frozen bank metrics and online measurements audited; model-free export.",
+              "requirement": "automated_benchmark_and_reproducible_tables_figures",
+              "status": "passed"
+            },
+            {
+              "evidence": "20 calibration_fit questions; raw scores only.",
+              "requirement": "accuracy_coverage_majority_raw_calibration",
+              "status": "passed_descriptive_only"
+            },
+            {
+              "evidence": "Question-weighted strata/prefix metrics; repeated seeds reuse questions.",
+              "requirement": "difficulty_K_seed_analysis",
+              "status": "passed_within_pilot"
+            },
+            {
+              "evidence": "{'checkpoint': 'no_controlled_contrast_collected', 'temperature': 'no_controlled_contrast_collected'}",
+              "requirement": "checkpoint_temperature_comparison",
+              "status": "not_collected"
+            },
+            {
+              "evidence": "Finite-K stability; constant error margins make phi undefined.",
+              "requirement": "modal_saturation_and_error_correlation",
+              "status": "finite_bank_only_phi_undefined"
+            },
+            {
+              "evidence": "Online clocks separate from offline proxies; no A100/serving claim.",
+              "requirement": "online_latency_VRAM",
+              "status": "passed_local_measured"
+            },
+            {
+              "evidence": "Paired K contrasts complete; checkpoint/temperature plan unexecuted.",
+              "requirement": "ablation",
+              "status": "partial_K_only"
+            },
+            {
+              "evidence": "5 distinct questions; literal checks are not causal.",
+              "requirement": "at_least_five_failure_cases",
+              "status": "passed"
+            },
+            {
+              "evidence": "No real calibrator/locked threshold, held-out scoring or efficacy claim.",
+              "requirement": "real_calibrated_and_heldout_efficacy",
+              "status": "not_established"
+            }
+          ]
+        },
+        {
+          "path": "docs/roadmap.md",
+          "normalized_sha256": "d1d6389f4561f5f2aabc355e48d69b7971ad7fa95c54c6543a583769b1b74da3"
+        }
+      ]
+    }
+  ]
+}
