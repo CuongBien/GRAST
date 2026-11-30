@@ -127,8 +127,11 @@ Không dùng `AutoModelForCausalLM` làm kiến trúc chính.
 Bộ tài liệu WP11.1: [proposal và hướng dẫn dựng lại](reports/paper/README.md),
 [outline báo cáo IEEE hai cột](reports/paper/outline.md),
 [rubric chính thức và evidence](reports/paper/rubric.md),
-[claim ledger](reports/paper/claims.md). Full paper và demo acceptance ở phase sau;
+[claim ledger](reports/paper/claims.md). Báo cáo đầy đủ được bổ sung ở WP11.2;
 chưa tuyên bố calibrated/held-out efficacy từ pilot hiện tại.
+WP11.2: [báo cáo IEEE 7 trang](output/pdf/grast_paper.pdf),
+[source và lệnh dựng lại](reports/paper/README.md),
+[review/rubric hiện tại](reports/paper/paper_review.md). Demo acceptance ở WP11.3.
 
 Cài [uv](https://docs.astral.sh/uv/getting-started/installation/), rồi chạy trong repository:
 

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "author": "Bien Cao Cuong",
+  "department": "Faculty of Information Technology",
+  "institution": "Da Nang University of Science and Technology",
+  "identity_source": "Author and affiliation supplied by user in chat, 2026-11-30; faculty spelling normalized in English",
+  "language": "English",
+  "document_class": "IEEEtran",
+  "class_options": ["conference"],
+  "page_limit_including_references": [6, 8],
+  "page_count_convention": "Working convention pending instructor-specific template rules",
+  "evidence_baseline_commit": "a19bebb",
+  "date": "2026-11-30",
+  "submitted": false
+}

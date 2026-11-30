@@ -51,10 +51,13 @@ scope, not erased or pooled into the current confidence pilot.
 
 ## Submission details still needed for the final paper
 
-Author name, affiliation/course information, exact IEEE template variant, whether
-references count toward 6-8 pages, and delivery portal/format are not supplied.
-WP11.1 uses no invented identity. Seven pages including references is an outline
-budget, not an instructor rule. No additional experiment or training is started.
+At WP11.1, author/affiliation and exact submission details were not supplied.
+In WP11.2 the user supplied **Bien Cao Cuong**, **Da Nang University of Science
+and Technology**, **Faculty of Information Technology** (faculty spelling
+normalized); `paper_metadata.json` records these confirmed fields. Course/lecturer,
+exact IEEE template variant, whether references count toward 6-8 pages, and
+delivery portal remain unspecified. Seven pages including references is a working
+convention, not an instructor rule. No additional experiment or training is started.
 
 ## Literature verification
 
@@ -63,4 +66,7 @@ Primary publication pages were checked for the six proposal references: arXiv
 calibration paper. Self-consistency is cited as ICLR 2023, rather than treating its
 2022 preprint date as its conference year. `references.bib` preserves their URLs.
 The bibliography will be extended for BPE/RoPE/RMSNorm/SwiGLU/KV-specific discussion
-in WP11.2; this phase does not claim a complete related-work review.
+in WP11.2. The full paper adds BPE, RoFormer, RMSNorm, SwiGLU and the pinned CGES
+v1 source (the latest v2 is not silently substituted for the implemented routine).
+The format uses the [IEEEtran class](https://ctan.org/pkg/ieeetran), conference mode,
+version 1.8b. The manuscript does not claim an exhaustive related-work review.

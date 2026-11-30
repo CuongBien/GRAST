@@ -1,7 +1,12 @@
 # WP11 writing workspace
 
 WP11.1 contains the updated two-page proposal and planning/evidence package.
-The **full English IEEE two-column paper is the next phase (WP11.2)**.
+WP11.2 adds the **7-page English IEEE two-column report**, including references.
+
+- Full report: [`../../output/pdf/grast_paper.pdf`](../../output/pdf/grast_paper.pdf).
+- Editable report: [`manuscript.tex`](manuscript.tex), [`paper_metadata.json`](paper_metadata.json).
+- [`paper_review.md`](paper_review.md): current review and all nine rubric criteria.
+- [`paper_sources.json`](paper_sources.json): 29 pinned sources and the table/figure map.
 
 - Final proposal: [`../../output/pdf/grast_proposal.pdf`](../../output/pdf/grast_proposal.pdf).
 - Editable prose: [`proposal.json`](proposal.json); layout: [`build_proposal.py`](build_proposal.py).
@@ -20,6 +25,7 @@ kept separate from the model/training environment:
 python -m pip install -r reports/paper/requirements-docs.txt
 python reports/paper/build_proposal.py
 python scripts/check_paper_evidence.py
+python reports/paper/build_ieee_paper.py
 ```
 
 The audit uses only Python's standard library; it needs no GPU, model, dataset
@@ -45,10 +51,35 @@ additionally requires the repository's versioned evidence files. The WP10.4
 portable review archive is separate and can reproduce audited result tables/plots
 without loading weights; this is not yet WP11's clean-install demo acceptance.
 
+## IEEE report toolchain
+
+The report additionally requires **Tectonic** (tested `0.17.0+20260731`) and
+**Poppler** (`pdfinfo`/`pdftoppm` on PATH). IEEEtran 1.8b and standard LaTeX
+packages/fonts come from the TeX bundle. The default build uses cached resources;
+on a new machine use `python reports/paper/build_ieee_paper.py --allow-download`
+to allow missing public TeX resources to be fetched. No document is uploaded.
+Matplotlib is pinned separately from the model runtime in `requirements-docs.txt`.
+
+The build produces `output/pdf/grast_paper.pdf` and the local editable source
+bundle `dist/grast-wp11-2-paper-source.zip`. Generated inputs/figures and logs go
+under `artifacts/wp11-2/build`. Extract the source ZIP and compile
+`grast_paper.tex` with Tectonic, or XeLaTeX/BibTeX with IEEEtran installed, to
+compile the frozen exports independently of the repository or its model runtime.
+The ZIP includes no weights/raw bank/dataset. Regenerating numeric exports from
+receipts uses the repository builder. Compiler/font/library versions can change
+pagination or PDF bytes; reproduce the recorded toolchain for byte comparisons.
+
+The builder checks 6-8 pages including references, resolved citations and no
+overfull boxes. Render the report for inspection after any layout/prose change:
+
+```text
+pdftoppm -r 110 -png output/pdf/grast_paper.pdf artifacts/wp11-2/page
+```
+
 ## Delivery state
 
-Proposal and outline are prepared, **not submitted**. No marks are assigned from
-the rubric. Author/affiliation and exact IEEE template details remain to be added
-to the final paper. The 20-question confidence pilot is a diagnostic fit cohort;
+Proposal and full report are prepared, **not submitted**. No marks are assigned
+from the rubric. Author/affiliation are confirmed; instructor-specific IEEE
+template details remain unspecified. The 20-question confidence pilot is a diagnostic fit cohort;
 real calibrated/held-out efficacy remains unestablished. Do not fill missing
 measurements with predictions or with results from a different checkpoint/cohort.

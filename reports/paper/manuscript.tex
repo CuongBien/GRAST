@@ -1,0 +1,550 @@
+\def\rmdefault{ptm}
+\RequirePackage[T1]{fontenc}
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,cite,url}
+\usepackage[hidelinks]{hyperref}
+\input{numbers}
+\title{When Does Confidence-Gated Test-Time Scaling Fail?\\
+A Study of Reliability and Compute Efficiency in Small Language Models}
+\author{\IEEEauthorblockN{\PaperAuthor}
+\IEEEauthorblockA{\PaperDepartment\\\PaperInstitution}}
+\hypersetup{pdftitle={When Does Confidence-Gated Test-Time Scaling Fail?},
+pdfauthor={\PaperAuthor}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Confidence-gated sampling aims to reduce the cost of repeated reasoning
+generation, but confidence is useful only when it relates to correctness.
+We study this prerequisite using GRAST, a \ModelParameters-parameter language
+model with a tokenizer, decoder-only Transformer, and Key/Value cache implemented
+from scratch. A frozen arithmetic calibration-fit pilot contains \PilotQuestions\
+unique questions, three seeds, and sixteen candidates per question and seed.
+All \PilotCandidates\ candidates are incorrect, while mean answer agreement at
+sixteen samples is \PilotAgreement. More sampling therefore adds cost without
+improving observed coverage or plurality accuracy in this bank. Raw reliability
+and five output audits expose confident repeated errors; they do not establish
+calibrated or held-out policy efficacy. Separate online profiling shows why
+logical sampling savings need physical accounting: consensus reduces mean
+prefix tokens by \PrefixSaving\%, physical tokens by \PhysicalSaving\%, and
+request latency by \LatencySaving\% on a four-question timing subset. The study
+contributes an auditable diagnostic workflow and explicitly scoped measurements,
+rather than a new stopping algorithm or a general claim against self-consistency.
+\end{abstract}
+\begin{IEEEkeywords}
+small language models, self-consistency, confidence calibration, early stopping,
+KV cache, reproducibility
+\end{IEEEkeywords}
+
+\section{Introduction}
+Test-time sampling can aggregate several generated reasoning paths instead of
+relying on one completion. Chain-of-thought prompting and self-consistency
+motivate this strategy in capable language models
+\cite{wei2022chain,wang2023selfconsistency}. A practical system may stop once
+answers agree or a confidence threshold is crossed. Yet repeated agreement can
+also reflect a model repeatedly making the same mistake. Before optimizing the
+stopping rule, a small-model experiment must establish what its samples contain.
+
+This report studies a \emph{failure regime}, not a competitive mathematics
+benchmark. GRAST combines a trainable byte-level tokenizer, a decoder-only
+Transformer, cached generation, a fixed sample bank, and gold-free policy replay.
+The main pilot contains only incorrect candidates. This is a useful diagnostic
+outcome, but it prevents the intended comparison of calibrated confidence across
+correct and incorrect model predictions. Synthetic two-outcome checks validate
+software behavior separately; they cannot replace missing model evidence.
+
+We ask three questions. \textbf{RQ1:} Can high answer agreement accompany wrong
+outputs in the observed small-model regime? \textbf{RQ2:} Does increasing the
+ordered sample budget improve coverage or plurality accuracy, or mainly repeat
+wrong answers? \textbf{RQ3:} How closely do logical prefix-token savings track
+physical work and measured latency when sampling uses batches?
+
+Our contributions are: (i) a verified from-scratch system with a shared tokenizer
+and position-correct KV cache; (ii) an auditable, bounded confidence-failure study
+on a frozen arithmetic bank, including reliability and five failure questions;
+and (iii) a separation of offline token proxies from actual batched inference
+cost. No new confidence-stopping algorithm is claimed. Missing controlled
+checkpoint/temperature contrasts and real held-out calibrated evaluation remain
+explicit throughout.
+
+\section{Related Work}
+The architecture follows Transformer attention \cite{vaswani2017attention}, with
+rotary positions \cite{su2021roformer}, RMSNorm \cite{zhang2019rmsnorm}, and a
+SwiGLU feed-forward network \cite{shazeer2020glu}. BPE learns frequent subword
+merges \cite{sennrich2016bpe}; our codec adapts the merge idea to a complete UTF-8
+byte alphabet and project-specific pretokenization. These are established
+components, not architectural novelties. TinyStories provides a bounded initial
+language-model corpus \cite{eldan2023tinystories}; GSM8K originates in work on
+math-word-problem verification \cite{cobbe2021verifiers}.
+
+Self-consistency aggregates diverse sampled reasoning outputs
+\cite{wang2023selfconsistency}. We use plurality over canonical numeric answers,
+calling it ``majority'' only when referring to legacy API names. Calibration
+concerns the relation between a score and empirical correctness
+\cite{guo2017calibration}; agreement and token likelihood are not automatically
+correctness probabilities. The CGES framework \cite{aghazadeh2025cges} motivates
+one likelihood-based baseline. We pin its version-1 scoring reference and adapt
+it to fixed anonymous answer slots. Neither that paper's guarantees nor its
+reported benefits are transferred to this uncalibrated small-model experiment.
+
+\section{Methodology}
+\subsection{Tokenizer and Answer Representation}
+The tokenizer begins with all 256 UTF-8 byte values and eight reserved tokens:
+\texttt{<pad>}, \texttt{<bos>}, \texttt{<eos>}, \texttt{<unk>}, and opening/closing
+\texttt{think} and \texttt{final} markers. Training counts adjacent byte-token
+pairs within pieces, merges the most frequent eligible pair, and breaks
+frequency ties lexicographically by token IDs. Pieces group whitespace, letters,
+numbers, underscores, and punctuation; pieces are capped at 256 bytes. Merges
+cross neither piece nor document boundaries. This is a project codec, not a claim
+of compatibility with GPT-2's pretokenizer.
+
+Encoding applies learned merge ranks; decoding concatenates stored bytes and
+decodes UTF-8. The full byte alphabet avoids unknown words for valid ordinary
+Unicode text. Explicit special-token handling remains distinct from literal
+text; invalid token IDs are rejected rather than silently mapped to text.
+Vocabulary, merges, configuration, and checksums are saved together. A shared
+tokenizer fingerprint binds training examples, checkpoints, and inference.
+The vocabulary is trained only on the selected TinyStories training texts.
+
+CoT examples use a prompt, a reasoning span, and a delimited final answer. The
+primary evaluator extracts a native final-token span and canonicalizes its
+numeric content using the locked \texttt{numeric-v1} protocol. Invalid final
+answers count as wrong. Format validity is reported separately and cannot
+substitute for answer accuracy. Policy observations expose generated outputs and
+their extracted answers, not reference answers or correctness labels.
+
+\subsection{Decoder and Training Objective}
+Let $H=512$, $F=2048$, and $h=8$. Each of the ten pre-norm decoder blocks has
+bias-free attention projections and three bias-free FFN projections. For a
+hidden vector $x$, RMSNorm and SwiGLU are
+\begin{align}
+ \operatorname{RMS}(x)&=\gamma\odot x\big/\sqrt{H^{-1}\sum_i x_i^2+\epsilon},\\
+ \operatorname{FFN}(x)&=W_d\big[\operatorname{SiLU}(W_gx)\odot(W_ux)\big].
+\end{align}
+RoPE rotates adjacent pairs in queries and keys, with angle
+$p\,10000^{-2i/(H/h)}$ for position $p$ and pair $i$. Values are not rotated.
+Attention computes
+\begin{equation}
+ A=\operatorname{softmax}\!\left(QK^\top/\sqrt{H/h}+M\right)V,
+\end{equation}
+where $M$ excludes future keys and invalid padding. Causality follows sequence
+order; explicit position IDs govern rotations, not permission to attend.
+
+Each block adds an attention residual followed by an FFN residual. Padding is
+cleared before projections and after residual additions; all-masked query rows
+are handled without a softmax over all negative infinities. Attention reductions
+and normalization use FP32 for low-precision inputs. The implementation uses
+PyTorch tensors, parameters, and autograd, without a pretrained main architecture,
+\texttt{nn.Transformer}, or \texttt{nn.MultiheadAttention}.
+
+A final RMSNorm precedes the LM head, which shares the embedding parameter.
+The parameter count is independently checked against
+\begin{equation}
+ VH+N_{\ell}(4H^2+3HF+2H)+H=\text{\ModelParameters}.
+\end{equation}
+Cross-entropy predicts the next token, shifting logits and labels once inside
+the model. Prompt and padding labels are ignored. Only valid supervised
+query-target pairs contribute; their summed loss is divided by the number of
+supervised targets. SFT therefore optimizes reasoning/final targets rather than
+an unqualified average over prompt tokens.
+
+\subsection{KV Cache and Generation}
+Every layer maintains request-local, preallocated key/value storage and validity
+metadata. Prefill processes the prompt. Each decode step projects the next input
+token, appends its key/value, and attends to the allowed prefix. RoPE positions
+use the physical sequence index plus the supplied offset, consistently between
+prefill and decode. Capacity/context errors are rejected before work begins;
+caches are not reused across independent requests. Greedy decoding, temperature,
+top-$k$, nucleus sampling, EOS handling, and per-row lengths share the same
+generation contracts in cached and uncached paths.
+
+Equivalence checks compare active logits with predetermined dtype tolerances
+and generated IDs exactly on the tested workloads. FP32 uses relative/absolute
+tolerances $10^{-4}/10^{-5}$; FP16 uses $0.005/0.002$ and BF16 $0.02/0.01$.
+Tests cover padding, nonzero position offsets, EOS asymmetry, finite gradients,
+future perturbation, and checkpoint reload. Numerical closeness does not promise
+identical sampled IDs near every possible tie or filtering boundary.
+
+\subsection{Ordered Bank, Voting, and Confidence}
+For question $q$, seed $s$, and candidate index $j$, the bank stores generated
+text/IDs, canonical answer, token count, raw model token log-probabilities,
+checkpoint, and generation metadata. Candidate order is immutable. Every replay
+policy receives only its currently consumed prefix. This pairing avoids
+confounding policies with independently resampled banks. Bank acquisition cost
+has already been paid; replay does not refund it.
+
+At prefix size $n$, let $c_a$ count valid occurrences of answer $a$. The plurality
+winner maximizes $c_a$; ties go to the earliest observed answer class. Invalid
+answers abstain but remain in the draw denominator. Agreement and entropy are
+\begin{align}
+ g_n&=\max_a c_a/n,\\
+ H_n&=-\sum_{a\in\mathcal A_n\cup\{\bot\}}p_a\log p_a,\\
+ \widetilde H_n&=H_n/\log n\quad(n>1).
+\end{align}
+The invalid bucket $\bot$ enters entropy. Raw likelihood summaries include
+reasoning, formatting tokens, and generated EOS, excluding padding. They come
+from the original model softmax, not the temperature/top-$p$ sampling distribution.
+
+Baselines include dedicated greedy, sampled fixed-$K$ plurality, and unanimous
+consensus after at least two draws. Preset raw-threshold policies stop when
+agreement crosses a fixed threshold, subject to minimum draws and a valid latest
+answer. The implemented calibrator is a group-weighted L2 logistic model using
+agreement, normalized entropy, winner-member mean token log-probability, and
+$\log n/\log16$. Fitting/standardization are restricted to calibration-fit groups;
+threshold selection has a separate partition. A single-outcome real pilot fails
+the positive/negative-group screen, so no real calibrator is exported.
+
+The CGES-style baseline uses $C_j=\exp(\ell_j)$, where $\ell_j$ is the mean raw
+model token log-probability, clipped to $[10^{-6},1-10^{-6}]$ after exponentiation.
+Seventeen slots start with a uniform prior;
+new observed answers occupy anonymous unseen slots. Matching-answer evidence
+adds $\log[C_j(17-1)/(1-C_j)]$ to that answer's log score. Normalization retains
+all unseen slots; invalid responses add no evidence but consume budget. This is
+a fixed-capacity adaptation for free-form numeric outputs, not a calibrated
+posterior or a complete replication of CGES \cite{aghazadeh2025cges}.
+
+\subsection{Metrics and Cost Boundaries}
+For $Q$ questions and $S$ seeds, empirical ordered coverage is
+\begin{equation}
+ \widehat{\operatorname{cov}}(K)=\frac{1}{Q}\sum_q\frac{1}{S}\sum_s
+ \mathbb{I}\{\exists j\le K:\hat a_{qsj}=a_q\}.
+\end{equation}
+Plurality accuracy scores the prefix winner instead of the existence of a
+correct candidate. These are distinct from an unbiased pass@$K$ estimator.
+Seeds/prefixes reuse questions, so they are not new independent questions.
+Raw agreement Brier averages $(g-y)^2$, and ECE uses ten fixed bins and the
+question-weighted absolute confidence/accuracy gap. Here $y$ indicates whether
+the current winner is correct. The adjective ``raw'' is essential.
+
+A wrong early stop is an incorrect decision before budget exhaustion. An
+avoidable wrong stop additionally requires the full-$K$ comparator to be
+correct. Zero avoidable regret is uninformative when that comparator is always
+wrong. Finite-bank modal stability is not an infinite-sample saturation estimate;
+binary-error phi is undefined when marginal variance is zero.
+
+Logical prefix cost counts tokens in consumed candidates. Physical cost charges
+every launched batch row, including unread suffix candidates; padding slots and
+prompt tokens are tracked separately. Online TTFT, next-token latency,
+throughput, and allocated/reserved VRAM use actual clocks/counters. Offline token
+proxies are never relabeled as online latency or memory measurements.
+
+\section{Experimental Setup}
+\subsection{Data, Training, and Checkpoint Lineage}
+The bounded TinyStories selection contains 10,000 training documents, with 1,000
+validation and 1,000 test documents held separately. Source revisions, selected
+row counts, SHA-256 hashes, and normalized duplicate checks are recorded in the
+dataset manifest. It is a selected shard subset, not the entire TinyStories
+corpus. Arithmetic data supports configurable operands, operation/step count,
+and prompt length. Canonical task grouping and deterministic split assignment
+reduce direct train/validation/test overlap; these checks do not rule out every
+semantic resemblance or template shortcut.
+
+The tokenizer learns \TokenizerMerges\ merges to reach \TokenizerVocab\ tokens.
+Ordinary-text round trips cover \RoundTripDocuments\ documents across the
+registered corpora, with zero observed unknown tokens. On TinyStories training
+text its token/character ratio is \StoryRatio; on arithmetic validation questions
+it is \MathRatio. Unicode code points define characters, and these measurements
+exclude automatic BOS/EOS insertion.
+
+\input{architecture_table}
+Pretraining completes 2,000 optimizer updates on one Tesla T4 with FP16 mixed precision, no
+AMP skips and \PretrainTargets\ optimized target tokens. Actual runtime receipts
+take precedence over the draft BF16 recipe. AdamW uses learning rate $3\times
+10^{-4}$, weight decay $0.1$, 100 warmup updates, gradient clipping at 1, block
+length 256, batch two, and accumulation eight. Text-validation loss decreases
+from \PretrainInitial\ to \PretrainFinal. Initial CoT SFT runs 500 updates,
+learning rate $5\times10^{-5}$, 25 warmup updates, block length 512, and
+accumulation four. Its target loss decreases from \SftInitial\ to \SftFinal.
+These losses measure teacher-forced prediction, not free-running math accuracy.
+
+Subsequent curriculum training supplies an earlier selected checkpoint at step
+2,200, followed by a 1,000-update easy-recovery run whose selected step is 900.
+The main bank uses this exported selected-900 model. Full run lengths are not
+summed as if the final export had followed every update of each run. A
+development recovery gate improves from 6/48 to 45/48, but 44 of its 48 questions
+are authored and it is not a test result. Earlier capability protocols did
+evaluate test partitions; this report does not claim the entire project has
+never used test data.
+
+\subsection{Confidence Pilot and Historical Probes}
+Six arithmetic strata were considered using eight design questions each. None
+met the planned mixed-outcome eligibility criterion. A deterministic fallback
+therefore selected \texttt{boundary-100} and \texttt{cross-medium}, explicitly
+marked diagnostic-only. The former uses operands around the 100 boundary; the
+latter changes operand ranges and uses a longer wording. The current pilot
+uses ten questions from each selected stratum, all in \texttt{calibration\_fit}.
+It must not be described as a balanced calibration study.
+
+The protocol reserves disjoint question groups for calibration fit, threshold
+selection, and evaluation. Only a 20-question fit subset was collected for the
+main confidence bank: seeds 42, 43, 44; $K=16$; FP32; temperature 0.8; top-$p$
+0.95; top-$k=0$; 128 new-token budget; batch eight. The checkpoint/tokenizer/bank
+fingerprints identify the exact collection. The locked confidence threshold and
+evaluation partitions remain unopened in these runs. Hyperparameter grids were
+fixed after earlier diagnostic outcomes, not preregistered before all pilot work.
+
+\input{cohort_table}
+GSM8K is supplementary. A separate earlier probe uses 16 fixed internal-validation
+questions from the official training split, greedy generation, seed 42, a
+256-token budget, and two older checkpoints. It scores 1/16 for SFT-500 and 0/16
+for curriculum-selected-2200. The one correct final answer has an inconsistent
+rationale. This is neither official GSM8K test performance nor a controlled
+comparison with selected-900. It motivates retaining adjustable arithmetic as
+the diagnostic benchmark, without implying that the harder pilot has adequate
+reasoning feasibility.
+
+\subsection{Online Workloads and Reproducibility}
+The profiling machine is an NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB,
+PyTorch 2.9.1+cu128 and CUDA 12.8. Weights/KV are FP32, TF32 is off, deterministic
+mode is enabled, and CPU thread count is one. Timings are warm, synchronized,
+host-observed measurements including observation/bookkeeping overhead; they
+exclude loading weights, tokenization, and report writing.
+
+The system workload uses synthetic all-valid prompts at $L\in\{128,512,1024,2048\}$,
+batch one, sixteen greedy output tokens, EOS disabled, two warmups and five
+measured repeats per condition: forty measured requests. A context-capacity-only
+copy permits 2,064 positions for the longest prompt plus output, with weights
+checked equal before device transfer. The trained checkpoint and policy model
+retain native context 1,024; this is not a long-context quality experiment.
+
+The policy workload is different: four fixed pilot questions, seeds 42/43,
+three repeats, and five methods, producing 120 measured requests plus 40
+warmups. Sampled methods physically launch batches of eight; greedy uses batch
+one. Generated IDs for all 96 sampled measured requests match the source bank
+exactly. Gold references are not loaded by this profiler, which reports online
+accuracy as null. Its subset clocks are not paired with full-20 accuracy values.
+
+Run directories preserve Git revision, resolved configuration, seeds, runtime,
+checkpoint/tokenizer hashes, logs, and result artifacts. The historical WP10.4
+regression contains 1,034 passing tests. The evidence review audits 24 source
+files and reproduces tables and five figures without model loading. The writing
+phase rebuilds the paper from versioned receipts; it does not rerun training or
+present previous test counts as a new test execution.
+
+\section{Results}
+\subsection{High Agreement Without Correct Candidates}
+All \PilotCandidates\ sampled candidates are wrong. Coverage and plurality
+accuracy remain zero for $K=1,2,4,8,16$ in both pilot strata. Table~\ref{tab:bank}
+shows the full-cohort ordered-prefix comparison. Sampled-at-one is not a greedy
+decode; a dedicated earlier greedy run is also incorrect on these twenty
+questions but is kept distinct from the sampled prefix statistic.
+
+\input{bank_table}
+At $K=16$, mean agreement is \PilotAgreement, raw ECE is \RawECE, and raw Brier
+is \RawBrier. Figure~\ref{fig:reliability} shows why agreement must not be read
+as a success probability here. Every occupied reliability bin has zero observed
+accuracy. A calibrator could produce a constant low score on the same data,
+but that would not validate discrimination or generalization. The real fitting
+pipeline refuses the single-outcome collection rather than reporting such an
+artifact as scientific calibration success.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{assets/reliability.pdf}
+\caption{Raw reliability and prefix cost on the twenty-question fit pilot,
+three seeds, selected-900, $T=0.8$. Left: ten fixed bins at K16; empty bins are
+omitted and point size reflects question-weighted mass.
+Right: increasing K adds tokens while coverage and plurality accuracy remain
+zero. Source: WP10.1 metrics and audited WP10.4 reliability bins; no fitted calibrator.}
+\label{fig:reliability}
+\end{figure}
+
+\subsection{Repeated Errors and Preset Stopping}
+At sixteen draws, mean distinct valid answers is \DistinctAnswers\ and normalized
+answer entropy is \NormalizedEntropy. The same-wrong-answer rate across
+candidate-slot pairs is \SameWrong\%. This indicates repeated answer content
+within this finite bank, not a causal estimate of model error dependence.
+All 405 binary-error phi rows are undefined because every candidate error
+indicator is constant. Reporting phi as zero or one would invent information.
+
+The paired $K=1\rightarrow16$ contrast adds \AddedPrefixTokens\ prefix tokens
+per question-seed trial without an observed accuracy/coverage gain. This
+supports RQ2 in the frozen bank; it does not prove that no larger budget,
+different temperature, or better checkpoint could help.
+
+Twenty-nine historical policy variants, including dedicated greedy and preset
+raw/CGES-style rules, total 1,700 decisions; all are incorrect.
+Table~\ref{tab:policies} presents predeclared illustrative rules, not policies
+selected as winners on this pilot. Ten calibrated variants are skipped because
+no real calibrator exists. The grid's thresholds are presets, not learned real
+operating points. Offline batch-token accounting reflects the native launch
+schedule and is still separate from measured latency.
+
+\input{policy_table}
+Unanimous-min2 makes 51 wrong early stops in 60 question-seed trials; raw
+min2/0.90 makes 54, and CGES-style min2/0.90 makes 60. Avoidable regret versus
+fixed-$K=16$ is zero only because that comparator is wrong too. Thus ``no regret''
+does not imply trustworthy early decisions. The likelihood-based pseudo-score
+also supplies no rescue evidence for these candidates.
+
+\subsection{Online Cache and Physical Policy Cost}
+\input{system_table}
+Table~\ref{tab:system} gives measured decode throughput and TTFT. At $L=2048$,
+the ratio of cached to uncached decode medians is \CacheSpeedup$\times$.
+Generated IDs match exactly in the measured system workload. At $L=128$ and
+$L=512$ in this run, cached decode is slower; allocation, validation, and small
+matrix operations can dominate. This is a descriptive workload result, not an
+optimization-kernel or universal cache-speedup claim.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{assets/system.pdf}
+\caption{System-only decode medians on RTX 4060 Laptop/FP32; five measured
+repeats per point, B=1, sixteen greedy tokens, EOS disabled. Synthetic prompt
+length L varies; the L=2048 context override is not a quality result. Source:
+WP10.3, distinct from the EOS-terminated policy workload.}
+\label{fig:system}
+\end{figure}
+
+The largest system peak allocated memory is \CachedPeakMiB\ MiB cached versus
+\UncachedPeakMiB\ MiB uncached. This workload therefore establishes neither a
+memory-saving claim nor concurrent VRAM contention. Allocated and reserved
+memory have different meanings; the raw receipts retain both.
+
+On the policy subset, mean fixed-$K=16$ latency is \FixedLatency\ ms, versus
+\ConsensusLatency\ ms for consensus. Mean prefix tokens fall from 384.50 to
+132.25, but physical generated tokens fall only to 240.25 because launched,
+unconsumed candidate rows still execute. Figure~\ref{fig:cost} contrasts the
+three savings definitions, all ratios of means on the same subset. Fixed-$K=1$
+and $K=4$ both launch eight candidates and average 192.25 physical tokens;
+consuming fewer of them does not undo the launch. Dedicated greedy has a
+different batch-one execution and must not be conflated with sampled-at-one.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{assets/cost.pdf}
+\caption{Consensus versus fixed-K16 on the same four-question timing subset:
+two seeds, three repeats, FP32, sampled batch eight. Savings are ratios of mean
+costs; all launched rows are charged. No accuracy measurement is performed by
+this profiler. Source: WP10.3.}
+\label{fig:cost}
+\end{figure}
+
+These measurements support RQ3: prefix proxies can materially overstate the
+reduction in physical work. They do not show that early stopping preserves useful
+accuracy, because no sampled candidate in the source cohort is correct. The
+observed latency saving is not a full-cohort accuracy-latency Pareto frontier,
+and repeat-level timing variability is not additional independent task evidence.
+
+\subsection{Five Failure Questions}
+\input{failure_table}
+Table~\ref{tab:failures} uses five distinct questions, seed 42, and $K=16$.
+The cases were selected by a predetermined hash/stratum procedure rather than
+chosen to create five different causal categories. Their reference answers enter
+the offline audit only. Complete prompts, outputs, token hashes, and literal
+trace checks are available in the curated evidence file.
+
+The first case replaces 112 with 12 before subtracting 30. The resulting local
+step is arithmetically consistent, yet the answer to the question is wrong.
+The next four cases retain the displayed operands but assert incorrect sums or
+differences; valid final markers and high vote shares do not repair the content.
+The negative-result case $16-55$ is especially clear: the output is positive
+despite a negative reference. These are observed output properties. A literal
+parser using exact rational arithmetic cannot infer whether the internal model
+copied an operand, memorized a template, or used a particular reasoning strategy.
+
+\section{Discussion}
+\subsection{What the Evidence Supports}
+RQ1 is supported descriptively: high agreement coexists with wrong answers in
+the observed low-capability pilot. RQ2 is supported within $K\le16$: more
+ordered candidates repeat a small set of wrong answers while increasing token
+cost. RQ3 is supported by online subset clocks: logical prefix savings differ
+substantially from physical-token and latency savings under batch-eight launches.
+The evidence is consistent with a capability bottleneck preceding calibration,
+without identifying a unique causal explanation for that bottleneck.
+
+The development recovery improvement and the failed new pilot are not
+contradictory. They use different questions, difficulty regimes, and purposes.
+The recovery gate is heavily authored and follows checkpoint selection, whereas
+the pilot deliberately explores harder strata. Its failure shows why a high
+development number must not be used as a substitute for confidence feasibility.
+Likewise, low teacher-forced target loss and excellent marker compliance do not
+establish correct free-running computation.
+
+\subsection{Improvements and Their Boundaries}
+The measured cached/uncached comparison demonstrates a scoped system improvement
+at the longest synthetic prompt, with exact generated tokens. The batch-aware
+ledger improves the interpretability of stopping-cost comparisons by charging
+real work. Neither is a new confidence algorithm. Consensus reduces measured
+cost on a subset but cannot establish useful quality preservation in an
+all-wrong cohort. Recovery's 6/48-to-45/48 development change is also separate
+from this confidence result. We do not pool these comparisons into a single
+claim of general end-to-end superiority.
+
+Synthetic calibration and threshold-selection fixtures cover separate
+fit/selection/evaluation groups, artifact reload, and data-boundary failures.
+They establish implementability and guardrails. Their labels, likelihoods, and
+candidate costs are authored, so their favorable scores are not model results.
+No synthetic artifact is reused as a real-model calibrator.
+
+\subsection{What Would Enable a Stronger Study?}
+A next collection first needs a validation regime with both correct and
+incorrect outputs. The locked plan calls for controlled checkpoint and
+temperature contrasts on common questions, followed by separate calibration
+fit, threshold selection, and held-out assessment. These are currently
+uncollected, not failed positive results. If attempted later, the protocol must
+preserve the question-group boundary and disclose any revision prompted by
+diagnostics. A new collection should not be tuned on the locked evaluation set.
+
+Memory-constrained adaptive policies are a later research direction only after
+concurrent workloads demonstrate actual VRAM contention. The present
+single-request local profiling supplies neither that gate nor an RL result.
+Within the current scope, transparent negative findings and reproducible
+measurement are more informative than an unsupported calibrated-efficacy claim.
+
+\section{Ethics and Limitations}
+\textbf{Sampling and scope.} The main pilot has twenty unique questions, one
+checkpoint, one temperature, two diagnostic-only strata, and a single outcome
+class. Repeated seeds and candidate prefixes increase observations of the same
+questions, not population diversity. There is no confidence interval or
+significance claim treating 960 candidates as independent tasks. Finite-bank
+stability cannot identify an infinite-$K$ limit, and zero-variance binary errors
+cannot support a phi estimate.
+
+\textbf{Selection and leakage.} Development checkpoint selection and the authored
+recovery gate constrain interpretation. Earlier capability experiments exposed
+their own test splits; only the current confidence threshold/evaluation partitions
+are unopened in this study. Source hashes, canonical-group checks, and
+scorer-only labels reduce specific leakage risks but do not prove the absence
+of every distributional or semantic overlap. Gold answers never enter the
+stopping-policy observation. Case review occurs after decisions are committed.
+
+\textbf{Measurement.} Timing uses one laptop GPU and a deliberately explicit
+PyTorch implementation, not an optimized serving engine. Thermal/scheduling
+noise, observer synchronization, batch size, and precision affect clocks.
+The four-question policy subset differs from the twenty-question offline
+cohort; system throughput differs from policy throughput. No A100 performance,
+serving capacity, exact cross-hardware timing, or trained long-context quality is
+established. Full resume identity across the T4 training and laptop inference
+runtimes is not assumed.
+
+\textbf{Data and use.} The pinned source manifest records TinyStories as
+CDLA-Sharing-1.0 and GSM8K as MIT; redistribution must follow the actual source
+terms and preserve provenance. Selected data and checkpoints require explicit
+packaging rather than being implied by a code-only repository. Generated
+reasoning can be confidently false, including arithmetic sign and operand
+errors. It is unsuitable as unchecked advice in high-stakes settings. Literal
+trace consistency is not evidence that the model's internal reasoning is
+faithful or causally understood.
+
+\section{Conclusion}
+GRAST provides a functioning from-scratch small language-model system and a
+reproducible diagnostic study of confidence-gated sampling. In the frozen fit
+pilot, high agreement accompanies exclusively wrong candidates and increasing
+$K$ adds cost without an observed accuracy gain. Actual batch execution reduces
+the savings suggested by logical prefixes. These findings identify concrete
+capability and measurement prerequisites for a future calibrated study; they
+do not establish held-out policy efficacy or universal failure of test-time
+scaling.
+
+\section*{Reproducibility Statement}
+The repository is \url{https://github.com/CuongBien/GRAST}. The paper build reads
+versioned JSON receipts, verifies an evidence manifest, generates tables/plots,
+and compiles this IEEEtran source without loading model weights. The WP10.4
+model-free review bundle reproduces audited tables and figures. A checkpoint-backed
+clean-install demo and submission freeze remain subsequent WP11 phases.
+The accompanying source map binds each result table/figure to its receipts,
+protocols, and seeds; the main bank fingerprint begins
+\texttt{8752dbb5c275}, the selected checkpoint \texttt{6b24c29a7be8}, and the
+tokenizer \texttt{49187f5c5a80}. Full hashes are preserved in machine-readable
+evidence. This report is prepared for review and has not been submitted.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
