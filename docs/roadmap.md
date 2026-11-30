@@ -157,6 +157,10 @@ WP10.3 đo online latency/VRAM riêng; WP10.4 tổng hợp error analysis/nghi�
 requests,selected900/RTX4060/FP32. Batch overshoot được charge; measured latency savings
 khác prefix proxies. Source-bank token IDs khớp exact; không đọc references/chấm accuracy.
 Tiếp theo WP10.4 tổng hợp kết quả,ít nhất5 failure cases và giới hạn scientific acceptance.
+[WP10.4 đã chốt review](wp10_review.md):23 source files được audit,5 distinct failure
+cases và bảng nghiệm thu có scope. Engineering/diagnostic hoàn tất; full scientific
+efficacy còn partial do chưa thu controlled checkpoint/temperature hoặc có real
+calibrator/held-out evaluation. Bước bàn giao là báo cáo/demo với các giới hạn này.
 
 ## Giai đoạn 1 — đồ án, hạn 01/12/2026
 

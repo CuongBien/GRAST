@@ -106,6 +106,10 @@ plan đã khóa budget nhưng chưa thực hiện; bước tiếp theo WP10.3 on
 40 system +120 policy requests; exact bank-token equivalence. L2048 cached decode2,65×;
 consensus mean latency saving38,74% so fixed-K16 trên subset4 câu,khác prefix proxy65,60%.
 Không chấm accuracy/fit threshold; bước tiếp theo WP10.4 tổng hợp và error analysis.
+[WP10.4 đã audit/tổng hợp](docs/wp10_review.md): một lệnh `grast review-evaluation`,
+5 failure cases, bảng nghiệm thu và5 figures có thể tái tạo không cần model.
+Đóng engineering/diagnostic trong pilot đã khóa; controlled CP/temperature collection
+và real calibrated/held-out efficacy vẫn chưa hoàn tất. Không tự mở thêm lượt train.
 
 1. **Đồ án:** *When Does Confidence-Gated Test-Time Scaling Fail? A Study of
    Reliability and Compute Efficiency in Small Language Models.* Nghiên cứu confidence
