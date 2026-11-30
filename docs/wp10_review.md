@@ -14,7 +14,7 @@ uv run --no-sync grast review-evaluation --config configs/evaluation/wp10_review
 Lệnh dùng frozen bank và measurements đã có,không cần weights/GPU. Luôn in bắt đầu,
 hoàn tất audit offline,online/error cases và run directory. Mỗi run lưu config snapshot,
 Git/runtime,source checksums và protocol. Protocol đã commit `9d463c1` trước phân tích;
-primary implementation `47361b6`,Git clean.
+Primary run từ implementation `6c03aed`,Git clean.
 
 Từ report ZIP đã giải nén,có thể chỉ vẽ lại mà không chạy model:
 
@@ -36,7 +36,7 @@ Các5 curated excerpts trong error report là dẫn chứng đã chọn,không p
   generated-token vs padding/overshoot accounting,CUDA allocator peaks,shared tokens,
   repeat decisions và archived stopping history.96 sampled timing requests khớp bank;
   đây là kiểm chứng offline,không phải chạy lại GPU.
-- 23 source files được kiểm SHA trước/sau audit; checkpoint provenance nhập từ source
+- 24 source files được kiểm SHA trước/sau audit; checkpoint provenance nhập từ source
   bank và original online run đã checksum/Git-clean verify,không nạp/check lại weights.
 - Gold chỉ từ20 calibration_fit questions. Reserved threshold/evaluation/test không đọc.
   Policy decision audit nhận immutable prefix; không có references trong policy inputs.

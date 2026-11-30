@@ -177,7 +177,7 @@ def source(tmp_path_factory):
     for name in ["wp10_protocol_v1", "wp10_analysis_protocol_v1", "wp10_review_protocol_v1"]:
         shutil.copyfile(ROOT / f"experiments/{name}.json", root / f"{name}.json")
     registry = json.loads((ROOT / "configs/evaluation/wp10_benchmark.json").read_text())
-    registry.update(project_root=str(root), protocol="wp10_protocol_v1.json")
+    registry.update(project_root=".", protocol="wp10_protocol_v1.json")
     registry["artifacts"]["root"] = str(root / "benchmark-runs")
     registry["collections"] = [
         {
