@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "wp10-4-evidence-consolidation-v1",
+  "allowed_partition": "calibration_fit",
+  "minimum_error_cases": 5,
+  "case_seed": 42,
+  "case_k": 16,
+  "definitions": {
+    "selection": "Post-hoc illustrative failures: minimum trial seed for each question; wrong nonabstaining K16 plurality; hash [42,wp10.4-error-case-v1,question_id] within difficulty; round-robin sorted difficulties, distinct question IDs. No threshold/recipe selection.",
+    "trace_audit": "Parse only literal Rn = a op b = c arithmetic with exact Fraction; never eval generated text. Check local numeric consistency, not semantic reasoning faithfulness or causal root cause.",
+    "source_audit": "Pin canonical JSON fingerprints; recompute offline metrics/modal/error/K tables from frozen bank, recompute online quantiles from raw timings, verify online IDs and decisions against bank after measurement. No model inference or new policy trajectories.",
+    "scopes": "Keep full20 offline diagnostics separate from online4-question performance; do not join latency with accuracy across scopes. Repeated seeds/prefixes/timing repeats are not independent problems.",
+    "acceptance": "Engineering and bounded diagnostic evidence may pass. Real calibrated/held-out efficacy, checkpoint/temperature collection and nondegenerate error correlation remain partial or unavailable; no fabricated values.",
+    "gold_boundary": "Only source pilot20 labels in offline scorer. No threshold/evaluation/test reads, fit, threshold selection or training. Curated failure examples are report evidence, not policy inputs.",
+    "online": "Validate current report/trace provenance without rerunning GPU or using offline timings as latency. No A100, optimized serving or concurrent-memory claim."
+  },
+  "fingerprint": "7e42c0b99beb3b17811af3835a9fdcda99d7c9e699b7091aa12dd1eab5ad25f0"
+}

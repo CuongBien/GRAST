@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "name": "wp10-4-evaluation-review"
+  },
+  "reproducibility": {
+    "seed": 42
+  },
+  "artifacts": {
+    "root": "../../artifacts/wp10-4/runs"
+  },
+  "project_root": "../..",
+  "protocol": "experiments/wp10_review_protocol_v1.json",
+  "protocol_fingerprint": "7e42c0b99beb3b17811af3835a9fdcda99d7c9e699b7091aa12dd1eab5ad25f0",
+  "registry": {
+    "path": "configs/evaluation/wp10_benchmark.json",
+    "fingerprint": "5c33a4ff3e6c47afd236db685d5c04e4487adabf8248bed0c9a478e7125bb861"
+  },
+  "evidence": {
+    "benchmark": {
+      "path": "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/benchmark_results.json",
+      "fingerprint": "7150510808167ac59b5b44c1078dd22ec9849f8ac7b4aff0f018c8a5710b6be8"
+    },
+    "analysis": {
+      "path": "artifacts/wp10-2/runs/20261129T160649365682Z-wp10-2-offline-analysis-seed42-739c0e5f/artifacts/analysis/analysis_results.json",
+      "fingerprint": "c668d5667cef0594fa3231105ab73189317b43d7c1aa89031a3bf75b030e3d77"
+    },
+    "online": {
+      "path": "experiments/wp10_3_online_measurements_20261130.json",
+      "fingerprint": "975f837dbf65e9bfa0ddb7f3841cd035b4f1ceb92d2057f9c245af2ac7c93880"
+    },
+    "online_timings": {
+      "path": "experiments/wp10_3_timing_samples_20261130.json",
+      "fingerprint": "08c952c24549d85325b2bdd248e1f4ae67c764a2a305fab9edf101256ab02cde"
+    },
+    "online_receipt": {
+      "path": "experiments/wp10_3_validation_20261130.json",
+      "fingerprint": "cf132c789dafa2f0ddad5d7e22b68895606f0fa49e282fa3ff14eec6d03ed1e1"
+    },
+    "ablation_plan": {
+      "path": "experiments/wp10_ablation_plan_v1.json",
+      "fingerprint": "8260c4bab1fe035acecc66bdada8815c5c4233bad4a9fa88e931dcc2bd1c7329"
+    }
+  },
+  "online_raw_requests": {
+    "path": "artifacts/wp10-3/runs/20261129T165422919013Z-wp10-3-online-profiling-seed42-27fc1c0b/artifacts/online/policy_requests.jsonl",
+    "sha256": "a5f8bef685e0aab0c09dba25d075ee168cab792a7cef9269a99b2fefb4e2d356"
+  }
+}
