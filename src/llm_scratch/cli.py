@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import zipfile
 from pathlib import Path
 
 from llm_scratch.utils.config import load_config
@@ -15,6 +16,28 @@ from llm_scratch.utils.io import write_json
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="grast")
     commands = parser.add_subparsers(dest="command", required=True)
+    demo = commands.add_parser(
+        "demo", help="Generate text/reasoning from a pinned selected checkpoint"
+    )
+    demo.add_argument("--assets", type=Path, required=True)
+    demo.add_argument("--prompt", required=True)
+    demo.add_argument("--mode", choices=("reasoning", "text"), default="reasoning")
+    demo.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    demo.add_argument("--seed", type=int, default=42)
+    demo.add_argument("--max-new-tokens", type=int, default=64)
+    demo.add_argument("--sample", action="store_true")
+    demo.add_argument("--temperature", type=float, default=0.8)
+    demo.add_argument("--top-k", type=int, default=0)
+    demo.add_argument("--top-p", type=float, default=0.95)
+    demo.add_argument("--output-root", type=Path, default=Path("artifacts/demo"))
+    reproduce = commands.add_parser(
+        "reproduce", help="Audit a portable kit and replay frozen results"
+    )
+    reproduce.add_argument("--kit", type=Path, required=True)
+    reproduce.add_argument("--sha256")
+    reproduce.add_argument("--results-only", action="store_true")
+    reproduce.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    reproduce.add_argument("--output-root", type=Path, default=Path("artifacts/reproduction"))
     smoke = commands.add_parser(
         "smoke", help="Create a run and verify two seeded processes plus RNG resume"
     )
@@ -67,6 +90,34 @@ def main(argv: list[str] | None = None) -> int:
     review.add_argument("--output-root", type=Path)
     args = parser.parse_args(argv)
     try:
+        if args.command == "demo":
+            from llm_scratch.demo import run_demo
+
+            run_demo(
+                args.assets,
+                args.prompt,
+                mode=args.mode,
+                device=args.device,
+                seed=args.seed,
+                max_new_tokens=args.max_new_tokens,
+                sample=args.sample,
+                temperature=args.temperature,
+                top_k=args.top_k,
+                top_p=args.top_p,
+                output_root=args.output_root,
+            )
+            return 0
+        if args.command == "reproduce":
+            from llm_scratch.reproduction import reproduce
+
+            reproduce(
+                args.kit,
+                expected_sha256=args.sha256,
+                results_only=args.results_only,
+                device=args.device,
+                output_root=args.output_root,
+            )
+            return 0
         if args.command == "review-evaluation":
             from llm_scratch.evaluation.review import run
 
@@ -170,7 +221,14 @@ def main(argv: list[str] | None = None) -> int:
         path = run_smoke(config)
         print(json.dumps({"status": "passed", "run_directory": str(path)}, ensure_ascii=False))
         return 0
-    except (ValueError, OSError, RuntimeError, AssertionError, ImportError) as error:
+    except (
+        ValueError,
+        OSError,
+        RuntimeError,
+        AssertionError,
+        ImportError,
+        zipfile.BadZipFile,
+    ) as error:
         print(f"grast: {error}", file=sys.stderr)
         return 1
 

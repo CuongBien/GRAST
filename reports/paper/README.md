@@ -49,7 +49,8 @@ Create `artifacts/wp11-1` first for the preview PNGs. Previews are local QA outp
 The proposal can rebuild with the pinned documentation dependencies; the audit
 additionally requires the repository's versioned evidence files. The WP10.4
 portable review archive is separate and can reproduce audited result tables/plots
-without loading weights; this is not yet WP11's clean-install demo acceptance.
+without loading weights. WP11.3 subsequently verifies the checkpoint-backed
+clean-install demo; see the [demo/reproduction guide](../../docs/wp11_demo.md).
 
 ## IEEE report toolchain
 

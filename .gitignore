@@ -32,6 +32,10 @@ Thumbs.db
 !/artifacts/**/
 !/artifacts/**/.gitkeep
 !/artifacts/README.md
+# Prune deeply nested local reproduction runs before Git traverses them on Windows.
+/artifacts/wp11-3/
+/artifacts/reproduction/
+/artifacts/demo/
 /reports/figures/**
 !/reports/figures/.gitkeep
 *.pt

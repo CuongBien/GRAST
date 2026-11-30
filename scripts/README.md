@@ -33,11 +33,8 @@ hoặc profiling latency/VRAM. Xem `docs/wp06_inference.md`.
 probe. Optional `--checkpoint PATH --tokenizer PATH` kiểm tra candidate đã overfit ở WP05
 với fixture được encode qua codec WP04. Chưa chạy sampling/generation/profiling.
 
-Các script model/training bên dưới giữ tên theo HQ và hiện exit 1 với thông báo `skeleton only`.
-Chưa có training/evaluation loops cho các entry points còn placeholder.
-
-`pretrain`, `finetune`, `build_sample_bank`, `replay_policies`,
-`evaluate`, `demo` sẽ được triển khai theo critical path và có kiểm tra tương ứng.
+Các entry points training/sample-bank/replay/evaluation đã được triển khai ở WP07-WP10;
+xem hướng dẫn tương ứng. `demo.py` hiện gọi `grast demo`, không còn là placeholder.
 ## WP06.3 generation
 
 `uv run --no-sync python scripts/check_generation.py --device cpu` chạy greedy và
@@ -114,3 +111,12 @@ gold reads, EM theo difficulty, text samples và stage loss curves. Default ch�
 validation; `--diagnostic-limit` cũng validation-only. `check_capability.py` verify
 pipeline với tiny authored fixtures, không đọc checkpoint/pilot thật. Không train
 hoặc fit threshold. Xem `docs/wp07_capability.md`.
+
+## WP11.3 demo và reproduction
+
+`python scripts/demo.py --assets configs/demo/selected900.json --prompt "What is 2 plus 3?"`
+chạy checkpoint thật, luôn in progress và lưu run/config/token IDs/logs. Có `--mode text`,
+`--sample`, `--seed`, `--device cpu|cuda`; không chấm correctness hoặc truyền gold.
+`grast reproduce --kit PATH.zip` audit evidence rồi verify hai demo cùng seed.
+`scripts/build_demo_kit.py --wheel PATH.whl` đóng gói assets/evidence đã có, không train.
+Kit có weights/raw bank, chỉ giữ local. Xem [hướng dẫn](../docs/wp11_demo.md).
