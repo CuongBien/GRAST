@@ -392,3 +392,30 @@ def test_reserved_partition_rejected_before_label_read(source, monkeypatch):
     monkeypatch.setattr(benchmarks, "load_references", forbidden)
     with pytest.raises(ValueError, match="partition is not authorized"):
         review.run(root / "reserved-review.json")
+
+
+def test_manifest_covers_transitive_protocol_and_portable_review(source, monkeypatch):
+    root, _, cfg, _, _, _ = source
+
+    def forbidden(*a, **k):
+        raise AssertionError("Portable review cannot load or forward model")
+
+    monkeypatch.setattr(torch, "load", forbidden)
+    monkeypatch.setattr(torch.nn.Module, "__call__", forbidden)
+    run = review.run(root / "review.json", root / "portability-source-runs")
+    art = run / "artifacts/review"
+    manifest = json.loads((art / "input_manifest.json").read_text())
+    assert "wp10_protocol_v1.json" in manifest["source_file_checksums"]
+    portable = root / "portable"
+    for name, sha in manifest["source_file_checksums"].items():
+        dest = portable / "evidence" / name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(root / name, dest)
+        assert file_sha256(dest) == sha
+    config = copy.deepcopy(cfg)
+    config["project_root"] = "../evidence"
+    config["artifacts"]["root"] = "../reruns"
+    write_json(portable / "configs/review.json", config)
+    fresh = review.run(portable / "configs/review.json")
+    for name in ["report.json", "report.md", "input_manifest.json", "failure_cases.json"]:
+        assert (fresh / "artifacts/review" / name).read_bytes() == (art / name).read_bytes()

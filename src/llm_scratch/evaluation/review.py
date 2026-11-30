@@ -90,7 +90,11 @@ def prepare(path, output_root=None):
     ):
         raise ValueError("Review admits one frozen calibration_fit collection only")
     evidence, paths = {}, [path, ppath, registry_path]
-    checks = {d["registry"]["path"]: file_sha256(registry_path), d["protocol"]: file_sha256(ppath)}
+    checks = {
+        d["registry"]["path"]: file_sha256(registry_path),
+        d["protocol"]: file_sha256(ppath),
+        registry.data["protocol"]: file_sha256(within(root, registry.data["protocol"])),
+    }
     for role, spec in d["evidence"].items():
         evidence[role], file = pinned(root, spec)
         checks[spec["path"]] = file_sha256(file)
