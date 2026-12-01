@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "status": "subtraction_diagnosis_verified_no_new_training",
+  "branch": "feat/subtraction-diagnosis",
+  "baseline_commit": "99dfe1d",
+  "source_code_committed_before_generation": false,
+  "plan_written_before_generation": true,
+  "plan_fingerprint": "b941ae7a26a1ac7ef9fd82a2754d2ba1c30dd774d76abdd13d840d655ef41c59",
+  "checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "dataset_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+  "implementation_package_fingerprint": "16b8abe55baca928e66789349ad353cd0fd5702061a8ed6d2619ae4ca86ca99c",
+  "protocol": {
+    "date": "2026-12-01",
+    "scope": "posthoc_development_diagnosis_not_heldout",
+    "seed": 20261203,
+    "generation_seed": 42,
+    "precision": "float32",
+    "batch_size": 8,
+    "max_new_tokens": 64,
+    "checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+    "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+    "dataset_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+    "inputs": {
+      "artifacts/arithmetic-repair-v1/data-v2/manifest.json": "a5eacc03a630fc0f5ae15140466df6e699ba5a750ddc3a345152fb3d7bf9266b",
+      "artifacts/arithmetic-repair-v1/data-v2/train.jsonl": "918ca8fd7b10d39ecb470f45266b9674c316d46799559c197f420f93185203a1",
+      "artifacts/arithmetic-repair-v1/data-v2/selection.jsonl": "f767dea92d487d0d3f2243fecc436e7bd131fe56e78bfe4c8f1184ed3f89a684",
+      "artifacts/arithmetic-repair-v1/data-v2/gate.jsonl": "f965308adea4d89e5e7c9ca2d7d8ee74e18c3415f6346125c2df9b98e0823524",
+      "artifacts/checkpoints/arithmetic-repair-2000-selected-2000/evidence/summary/artifacts/gate-selected.jsonl": "b589502c34a622401521ad36716cd887885132a7e0f82eba5e65b09397aa72c1",
+      "scripts/diagnose_model_failure.py": "1c3102d1f010d496545f5d9546e8f704a313d9442403056ba2198924c7561510",
+      "configs/demo/arithmetic_repair_2000.json": "518331419ef3ba824590d8d81cbb8e5940394e17532ea5d130ff6bda0e050e38"
+    },
+    "matched_base_pairs": 32,
+    "train_controls": 256,
+    "paired_questions": 128,
+    "paired_views_exclude_all_prepared_splits_and_protected_groups": true,
+    "older_warmstart_training_exposure_not_certified_absent": true,
+    "modes": [
+      "free",
+      "gold_operands",
+      "gold_result_token_prefix"
+    ],
+    "oracle_modes_are_not_model_accuracy": true,
+    "digit_metrics_use_joint_labels_for_merged_tokens": true,
+    "new_training": false,
+    "old_reserved_confidence_payloads_opened": false
+  },
+  "primary_predictions": 640,
+  "additional_cache_check_completions": 16,
+  "teacher_forced_questions": 384,
+  "numeric_merged_spelling_count": 24,
+  "cohort_metrics": [
+    {
+      "cohort": "paired_hh",
+      "mode": "free",
+      "n": 32,
+      "correct": 14,
+      "operands_preserved": 32,
+      "first_failure": {
+        "arithmetic_wrong_with_correct_operands": 18,
+        "correct": 14
+      }
+    },
+    {
+      "cohort": "paired_hh",
+      "mode": "gold_operands",
+      "n": 32,
+      "correct": 14,
+      "operands_preserved": 32,
+      "first_failure": {
+        "arithmetic_wrong_with_correct_operands": 18,
+        "correct": 14
+      }
+    },
+    {
+      "cohort": "paired_hh",
+      "mode": "gold_result_token_prefix",
+      "n": 32,
+      "correct": 23,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 23,
+        "arithmetic_wrong_with_correct_operands": 9
+      }
+    },
+    {
+      "cohort": "paired_hn",
+      "mode": "free",
+      "n": 32,
+      "correct": 13,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 13,
+        "arithmetic_wrong_with_correct_operands": 19
+      }
+    },
+    {
+      "cohort": "paired_hn",
+      "mode": "gold_operands",
+      "n": 32,
+      "correct": 13,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 13,
+        "arithmetic_wrong_with_correct_operands": 19
+      }
+    },
+    {
+      "cohort": "paired_hn",
+      "mode": "gold_result_token_prefix",
+      "n": 32,
+      "correct": 32,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 32
+      }
+    },
+    {
+      "cohort": "paired_nh",
+      "mode": "free",
+      "n": 32,
+      "correct": 7,
+      "operands_preserved": 32,
+      "first_failure": {
+        "arithmetic_wrong_with_correct_operands": 25,
+        "correct": 7
+      }
+    },
+    {
+      "cohort": "paired_nh",
+      "mode": "gold_operands",
+      "n": 32,
+      "correct": 7,
+      "operands_preserved": 32,
+      "first_failure": {
+        "arithmetic_wrong_with_correct_operands": 25,
+        "correct": 7
+      }
+    },
+    {
+      "cohort": "paired_nh",
+      "mode": "gold_result_token_prefix",
+      "n": 32,
+      "correct": 31,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 31,
+        "arithmetic_wrong_with_correct_operands": 1
+      }
+    },
+    {
+      "cohort": "paired_nn",
+      "mode": "free",
+      "n": 32,
+      "correct": 29,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 29,
+        "arithmetic_wrong_with_correct_operands": 3
+      }
+    },
+    {
+      "cohort": "paired_nn",
+      "mode": "gold_operands",
+      "n": 32,
+      "correct": 29,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 29,
+        "arithmetic_wrong_with_correct_operands": 3
+      }
+    },
+    {
+      "cohort": "paired_nn",
+      "mode": "gold_result_token_prefix",
+      "n": 32,
+      "correct": 29,
+      "operands_preserved": 32,
+      "first_failure": {
+        "correct": 29,
+        "arithmetic_wrong_with_correct_operands": 3
+      }
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "mode": "free",
+      "n": 128,
+      "correct": 128,
+      "operands_preserved": 128,
+      "first_failure": {
+        "correct": 128
+      }
+    },
+    {
+      "cohort": "train_three-three-sub",
+      "mode": "free",
+      "n": 128,
+      "correct": 128,
+      "operands_preserved": 128,
+      "first_failure": {
+        "correct": 128
+      }
+    }
+  ],
+  "paired_offset": {
+    "base_pairs": 32,
+    "nn_correct_hh_wrong": 16,
+    "nn_correct": 29,
+    "hh_correct": 14,
+    "equal_answer_prediction_nn_hh": 14
+  },
+  "result_token_positions": [
+    {
+      "cohort": "paired_hh",
+      "role": "sign",
+      "tokens": 16,
+      "top1_correct": 14,
+      "mean_nll": 1.4953758883284678
+    },
+    {
+      "cohort": "paired_hh",
+      "role": "tens",
+      "tokens": 24,
+      "top1_correct": 15,
+      "mean_nll": 2.3413802380772117
+    },
+    {
+      "cohort": "paired_hh",
+      "role": "units",
+      "tokens": 32,
+      "top1_correct": 23,
+      "mean_nll": 1.3815508938846506
+    },
+    {
+      "cohort": "paired_hn",
+      "role": "hundreds",
+      "tokens": 11,
+      "top1_correct": 11,
+      "mean_nll": 0.0002369787252973765
+    },
+    {
+      "cohort": "paired_hn",
+      "role": "hundreds+tens",
+      "tokens": 5,
+      "top1_correct": 4,
+      "mean_nll": 0.19998144621495156
+    },
+    {
+      "cohort": "paired_hn",
+      "role": "tens",
+      "tokens": 27,
+      "top1_correct": 9,
+      "mean_nll": 4.871293933814202
+    },
+    {
+      "cohort": "paired_hn",
+      "role": "units",
+      "tokens": 32,
+      "top1_correct": 32,
+      "mean_nll": 0.016074868170107948
+    },
+    {
+      "cohort": "paired_nh",
+      "role": "hundreds",
+      "tokens": 13,
+      "top1_correct": 13,
+      "mean_nll": 0.00228933409883981
+    },
+    {
+      "cohort": "paired_nh",
+      "role": "hundreds+tens",
+      "tokens": 3,
+      "top1_correct": 1,
+      "mean_nll": 3.8127279728651047
+    },
+    {
+      "cohort": "paired_nh",
+      "role": "sign",
+      "tokens": 32,
+      "top1_correct": 32,
+      "mean_nll": 1.9973640121406788e-05
+    },
+    {
+      "cohort": "paired_nh",
+      "role": "tens",
+      "tokens": 29,
+      "top1_correct": 7,
+      "mean_nll": 5.469636714631884
+    },
+    {
+      "cohort": "paired_nh",
+      "role": "units",
+      "tokens": 32,
+      "top1_correct": 31,
+      "mean_nll": 0.035622707198513126
+    },
+    {
+      "cohort": "paired_nn",
+      "role": "sign",
+      "tokens": 16,
+      "top1_correct": 15,
+      "mean_nll": 0.31580979313127955
+    },
+    {
+      "cohort": "paired_nn",
+      "role": "tens",
+      "tokens": 24,
+      "top1_correct": 24,
+      "mean_nll": 0.04505083635922347
+    },
+    {
+      "cohort": "paired_nn",
+      "role": "units",
+      "tokens": 32,
+      "top1_correct": 29,
+      "mean_nll": 0.4221661415602398
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "role": "hundreds",
+      "tokens": 39,
+      "top1_correct": 39,
+      "mean_nll": 9.835737854210983e-05
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "role": "hundreds+tens",
+      "tokens": 16,
+      "top1_correct": 16,
+      "mean_nll": 0.0006870776160212699
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "role": "sign",
+      "tokens": 64,
+      "top1_correct": 64,
+      "mean_nll": 4.1720021483726555e-05
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "role": "tens",
+      "tokens": 108,
+      "top1_correct": 108,
+      "mean_nll": 0.002297719292022925
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "role": "tens+units",
+      "tokens": 1,
+      "top1_correct": 1,
+      "mean_nll": 0.0006860524881631136
+    },
+    {
+      "cohort": "train_medium-three-sub",
+      "role": "units",
+      "tokens": 127,
+      "top1_correct": 127,
+      "mean_nll": 0.00016200036118495668
+    },
+    {
+      "cohort": "train_three-three-sub",
+      "role": "sign",
+      "tokens": 64,
+      "top1_correct": 64,
+      "mean_nll": 8.511783421027985e-05
+    },
+    {
+      "cohort": "train_three-three-sub",
+      "role": "tens",
+      "tokens": 96,
+      "top1_correct": 96,
+      "mean_nll": 0.00032167286997264455
+    },
+    {
+      "cohort": "train_three-three-sub",
+      "role": "tens+units",
+      "tokens": 4,
+      "top1_correct": 4,
+      "mean_nll": 0.0009681351875769906
+    },
+    {
+      "cohort": "train_three-three-sub",
+      "role": "units",
+      "tokens": 124,
+      "top1_correct": 124,
+      "mean_nll": 0.00020473968172682948
+    }
+  ],
+  "free_error_digits": {
+    "paired_hh": {
+      "wrong_with_correct_operands": 18,
+      "sign_correct": 15,
+      "absolute_units_correct": 10,
+      "difference_is_nonzero_multiple_of_10": 12
+    },
+    "paired_nh": {
+      "wrong_with_correct_operands": 25,
+      "sign_correct": 25,
+      "absolute_units_correct": 24,
+      "difference_is_nonzero_multiple_of_10": 24
+    },
+    "paired_hn": {
+      "wrong_with_correct_operands": 19,
+      "sign_correct": 19,
+      "absolute_units_correct": 19,
+      "difference_is_nonzero_multiple_of_10": 19
+    },
+    "paired_nn": {
+      "wrong_with_correct_operands": 3,
+      "sign_correct": 2,
+      "absolute_units_correct": 1,
+      "difference_is_nonzero_multiple_of_10": 2
+    }
+  },
+  "mixed_case_localization": {
+    "questions": 64,
+    "correct": 20,
+    "operands_preserved": 64,
+    "sign_correct": 64,
+    "wrong": 44,
+    "wrong_difference_nonzero_multiple_of_10": 43,
+    "standalone_tens_tokens": 56,
+    "standalone_tens_top1_correct": 16,
+    "units_tokens": 64,
+    "units_top1_correct": 63,
+    "teacher_forced_metrics_condition_on_gold_prefix": true,
+    "free_absolute_units_correct": 63
+  },
+  "verification": {
+    "records_rescored_exact": 640,
+    "native_oracle_prefixes_verified": 256,
+    "train_exact_canonical_sequences": 256,
+    "train_controls": 256,
+    "cache_exact_rows": 8,
+    "script_snapshot_matches_execution": true,
+    "inputs_unchanged": true,
+    "examples_by_frozen_base_order": [
+      {
+        "base_operands": [
+          97,
+          52
+        ],
+        "lifted_operands": [
+          197,
+          152
+        ],
+        "reference": "45",
+        "base_prediction": "45",
+        "lifted_prediction": "15"
+      },
+      {
+        "base_operands": [
+          96,
+          42
+        ],
+        "lifted_operands": [
+          196,
+          142
+        ],
+        "reference": "54",
+        "base_prediction": "54",
+        "lifted_prediction": "135"
+      },
+      {
+        "base_operands": [
+          96,
+          75
+        ],
+        "lifted_operands": [
+          196,
+          175
+        ],
+        "reference": "21",
+        "base_prediction": "21",
+        "lifted_prediction": "31"
+      }
+    ]
+  },
+  "checks": {
+    "focused_tests_passed": 9,
+    "ruff_check": true,
+    "ruff_format": true,
+    "full_ml_suite_rerun": false,
+    "model_training_source_unchanged": true,
+    "checkpoint_file_unchanged": true,
+    "frozen_wp11_archive_and_tag_unchanged": true
+  },
+  "environment": {
+    "python": "3.11.16 (main, Sep 24 2026, 17:55:08) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "requested_device": "cuda",
+    "selected_device": "cuda:0",
+    "numpy_version": "2.4.6",
+    "pytorch_version": "2.9.1+cu128",
+    "cuda_version": "12.8",
+    "cudnn_version": 91002,
+    "cuda_available": true,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "total_memory_bytes": 8585216000,
+        "compute_capability": [
+          8,
+          9
+        ]
+      }
+    ],
+    "nvidia_smi": "NVIDIA GeForce RTX 4060 Laptop GPU, 610.47, 8188 MiB",
+    "process_environment": {
+      "PYTHONHASHSEED": null,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    },
+    "validation": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "files": {
+    "artifacts/subtraction-diagnosis/v1/plan.json": {
+      "sha256": "cb39614f1621b209efe05d113be5c69b894ded2913843e6d7eedb8afd56318f1",
+      "bytes": 199122
+    },
+    "artifacts/subtraction-diagnosis/v1/results.json": {
+      "sha256": "86b54037f4df486890e195ef8e08c43aef138c967362cdc7aa723b84cd4e9cda",
+      "bytes": 864911
+    },
+    "artifacts/subtraction-diagnosis/v1/summary.json": {
+      "sha256": "0706be4e31460b9753c478e79856a4452cb1e2e3d5ce0b7d04c51e61e40a3a7f",
+      "bytes": 8397
+    },
+    "artifacts/subtraction-diagnosis/v1/verification.json": {
+      "sha256": "63a495af357aac9d0141eac1b152f142560756f6607d81ad78aabba99c9d7d8f",
+      "bytes": 992
+    }
+  },
+  "script_sha256": "387df298325e48aae0a0c2ccdf217cc32ed300ca4398558f217cabb60cb51808",
+  "new_training": false,
+  "oracle_assistance_is_not_model_accuracy": true,
+  "old_reserved_confidence_payloads_opened": false,
+  "calibration_or_threshold_selection": false,
+  "remote_push": false,
+  "raw_outputs_publication": "local_only",
+  "scope": "posthoc_development_diagnosis_not_heldout_or_internal_mechanism_proof",
+  "next_experiment_hypothesis": "Explicit place-value, subtraction/borrow-state and magnitude/sign supervision with controlled validation; not yet implemented or trained."
+}

@@ -111,6 +111,10 @@ comparison. Even the no-borrow example 183-181 fails; these observations do not
 identify the model's internal subtraction algorithm or prove a single carry/borrow
 mechanism. The next diagnostic priority is three-digit subtraction and place value.
 
+That follow-up has now been measured in the [subtraction diagnosis](subtraction_diagnosis.md).
+It preserves the gate above and uses separate paired facts to isolate the remaining
+generalization and tens-position failures.
+
 ## Independent verification
 
 - ZIP safety/CRC, source model SHA, selected model SHA and weight-content digest pass.

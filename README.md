@@ -109,6 +109,9 @@ the arithmetic/generalization bottleneck. A fixed-budget
 training and [independent review](docs/arithmetic_repair_completed.md): 278/480
 development-gate finals are correct, while the per-regime screen remains unmet.
 This follow-up does not replace the frozen selected900 confidence bank.
+The subsequent [subtraction diagnosis](docs/subtraction_diagnosis.md) records
+exact train fit and failures on new common-offset/tens-position probes; no extra
+training is included in that diagnostic phase.
 
 For the original bounded RNG/environment acceptance:
 
