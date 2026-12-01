@@ -93,6 +93,8 @@ OUTPUT_BASE = Path('/kaggle/working/arithmetic-repair-v1')
 OUTPUT_ROOT = OUTPUT_BASE / ARM / 'runs'
 """
     install = """
+import importlib.util
+
 source = Path(KIT_PATH)
 if source.is_file():
     if sha(source) != KIT_SHA256:
@@ -119,7 +121,6 @@ for name, expected in manifest['files'].items():
     path = KIT / name
     if path.is_symlink() or sha(path) != expected:
         raise ValueError('Kit payload checksum mismatch: ' + name)
-import importlib.util
 missing = [package for module, package in
            [('numpy', 'numpy>=1.26,<3'), ('matplotlib', 'matplotlib>=3.9,<4')]
            if importlib.util.find_spec(module) is None]

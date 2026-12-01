@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "status": "prepared_and_local_smoke_verified_pending_user_cloud_training",
+  "branch": "feat/arithmetic-repair-data",
+  "training_implementation_commit": "d5f992a39a4f2a469a763b3a001aad6894a5c0ed",
+  "implementation_package_fingerprint": "16b8abe55baca928e66789349ad353cd0fd5702061a8ed6d2619ae4ca86ca99c",
+  "source_checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+  "dataset_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+  "data": {
+    "train_rows": 6144,
+    "selection_rows": 192,
+    "gate_rows": 480,
+    "control_train_rows": 2048,
+    "regimes": 12,
+    "training_templates": 4,
+    "unseen_gate_templates": 1,
+    "selection_fact_groups": 48,
+    "gate_fact_groups": 92,
+    "protected_wp09_fact_groups_excluded": 200,
+    "all_excluded_groups": 337,
+    "prior_recovery_training_overlap_selection": 0,
+    "prior_recovery_training_overlap_gate": 0,
+    "independent_prepares_byte_exact": true,
+    "frozen_old_question_reference_payloads_opened": false,
+    "previous_curriculum_and_pretraining_exposure_not_certified_absent": true
+  },
+  "recipe": {
+    "successful_update_budget": 2000,
+    "batch_size": 8,
+    "gradient_accumulation": 4,
+    "learning_rate": 0.0001,
+    "warmup_steps": 100,
+    "default_arm": "repair",
+    "control_optional": true,
+    "control_range_coverage_ablation_with_shared_templates": true,
+    "equal_updates_not_equal_tokens": true,
+    "gate_after_budget_and_selection_only": true
+  },
+  "checks": {
+    "full_tests_passed": 1066,
+    "full_tests_seconds": 340.05,
+    "new_repair_tests": 9,
+    "focused_repair_and_legacy_recovery_tests_passed": 16,
+    "ruff_check_all": true,
+    "ruff_format_all": true,
+    "formatted_files_checked": 232,
+    "wheel_built_offline": true,
+    "wheel_code_matches_tested_source": true,
+    "tiny_continuous_resume_exact": true,
+    "cross_arm_resume_rejected": true,
+    "kit_integrity_checked_from_installed_wheel": true,
+    "frozen_wp11_archive_and_tag_unchanged": true
+  },
+  "real_model_local_smoke": {
+    "run": "artifacts/arithmetic-repair-v1/candidate-smoke/20261201T075753685509Z-arithmetic-repair-v1-seed42-4e7a1e79",
+    "report_sha256": "7a4cc44f87074067189ea496e0359fe1de85b3d2e35e85dace3e7e134e93adf8",
+    "model_parameters": 46148096,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "precision": "float16",
+    "step": 2,
+    "attempts": 2,
+    "amp_skips": 0,
+    "status": "controlled_stop",
+    "full_budget_run": false,
+    "gate_evaluated": false,
+    "initial_selection_correct": 12,
+    "initial_selection_questions": 192,
+    "capability_improvement_established": false,
+    "source_git_at_run_start": {
+      "branch": "feat/arithmetic-repair-data",
+      "commit": "5762de344d840b4bb349183d5411fa8bbe9ab776",
+      "dirty": true,
+      "state": "committed",
+      "untracked_files": 7
+    },
+    "executed_package_sources_match_committed_training_implementation": true
+  },
+  "wheel_verification": {
+    "module": "artifacts\\arithmetic-repair-v1\\wheel-install\\llm_scratch\\__init__.py",
+    "editable_source_used": false,
+    "dependency_environment_reused": true,
+    "kit_verified": true,
+    "package_fingerprint": "16b8abe55baca928e66789349ad353cd0fd5702061a8ed6d2619ae4ca86ca99c",
+    "tiny_control_run": "artifacts\\arithmetic-repair-v1\\wheel-control-smoke\\20261201T080801981180Z-arithmetic-repair-v1-seed42-d4f8a2fc",
+    "tiny_control_step": 4,
+    "tiny_control_gate_evaluated": true
+  },
+  "notebook_verification": {
+    "colab": {
+      "code_cells_compiled": 7,
+      "outputs_cleared": true,
+      "sha256": "85d32af5364a7d37f760df9bd2d19c89213fce109caf92111f24fca1c3c0e906"
+    },
+    "kaggle": {
+      "code_cells_compiled": 7,
+      "outputs_cleared": true,
+      "sha256": "79f201fba43543c820a72e75eda61ae0236a57a18ed66056929209bf81da2b62"
+    },
+    "local_tiny_interface": {
+      "smoke_step": 2,
+      "resumed_step": 4,
+      "gate_after_completed_tiny_budget_only": true,
+      "selected_model_exported": true,
+      "summary_zip_exported": true,
+      "stdout_streamed": true,
+      "cloud_acquisition_install_cells_executed": false,
+      "note": "Tiny local fixture budget4; actual cloud recipe budget2000 unchanged."
+    }
+  },
+  "kit": {
+    "path": "dist\\grast-arithmetic-repair-v1.zip",
+    "sha256": "8dcd2c4c2f3d904ae861eb5d7b8179f7045c58a3ef921efd7611d99ea5b3f2bb",
+    "bytes": 188045099,
+    "source_commit": "d5f992a39a4f2a469a763b3a001aad6894a5c0ed",
+    "dataset_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+    "contains_weights": true,
+    "publication": "local_training_handoff_only"
+  },
+  "kit_manifest_sha256": "cce102cc78b2a33f73900047b8ffa16b49437519802822ad862ec7958b0f51f2",
+  "kit_entries": 12,
+  "notebooks": {
+    "colab": {
+      "path": "notebooks/arithmetic_repair_colab.ipynb",
+      "sha256": "85d32af5364a7d37f760df9bd2d19c89213fce109caf92111f24fca1c3c0e906"
+    },
+    "kaggle": {
+      "path": "notebooks/arithmetic_repair_kaggle.ipynb",
+      "sha256": "79f201fba43543c820a72e75eda61ae0236a57a18ed66056929209bf81da2b62"
+    }
+  },
+  "artifact_evidence": {
+    "artifacts/arithmetic-repair-v1/full-tests.log": {
+      "sha256": "117168f73d807a4a74ed53d8c00ea321466114a55cd9714cf871476f66f10e5e",
+      "bytes": 1249
+    },
+    "artifacts/arithmetic-repair-v1/wheel_verification.json": {
+      "sha256": "2a7d404165740d8129795263a7535327fe0582d760d2832b3537f28d66f8c01c",
+      "bytes": 496
+    },
+    "artifacts/arithmetic-repair-v1/notebook_verification.json": {
+      "sha256": "fe7074eb445332f1fa850387aa7e7e96384b115694400d7ac24e10fb303b24df",
+      "bytes": 709
+    },
+    "artifacts/arithmetic-repair-v1/data-v2/manifest.json": {
+      "sha256": "a5eacc03a630fc0f5ae15140466df6e699ba5a750ddc3a345152fb3d7bf9266b",
+      "bytes": 219935
+    }
+  },
+  "cloud_notebooks_actually_run": false,
+  "full_repair_training_complete": false,
+  "full_control_training_complete": false,
+  "calibrator_fit": false,
+  "confidence_threshold_selection": false,
+  "reserved_confidence_evaluation": false,
+  "remote_push": false,
+  "scientific_acceptance": "pending_training_and_capability_review",
+  "next_user_action": "Upload the private kit, run a cloud smoke, resume its latest.pt to the fixed 2000-update budget, return selected model and summary ZIP."
+}

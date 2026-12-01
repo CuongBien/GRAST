@@ -125,3 +125,14 @@ The old paper, archived kits and `wp11-local-freeze-20261201` remain frozen.
 Package source has changed for the new runner, so the old runtime fingerprint
 audit applies to its original freeze checkout/installed kit, not this new branch.
 No remote push, cloud launch or new reserved-confidence scoring is performed.
+
+Final local verification: 1,066 tests passed in 340.05 seconds; repository lint
+and format checks passed. The target-installed wheel imports independently of
+the source package and completes a four-update tiny control run with a final
+gate. Both notebooks compile all seven code cells; their training/resume/export
+cells also pass a tiny local interface simulation. Cloud acquisition/install
+cells and actual cloud training have not been executed.
+
+The local kit is 188,045,099 bytes, SHA-256
+`8dcd2c4c2f3d904ae861eb5d7b8179f7045c58a3ef921efd7611d99ea5b3f2bb`.
+Detailed evidence: `experiments/arithmetic_repair_validation_20261201.json`.
