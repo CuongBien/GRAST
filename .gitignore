@@ -35,6 +35,8 @@ Thumbs.db
 # Prune deeply nested local reproduction runs before Git traverses them on Windows.
 /artifacts/wp11-3/
 /artifacts/wp11-4/
+/artifacts/arithmetic-repair-v1/
+/artifacts/t-ar-*/
 /artifacts/reproduction/
 /artifacts/demo/
 /reports/figures/**

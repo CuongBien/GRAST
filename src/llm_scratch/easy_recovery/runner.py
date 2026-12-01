@@ -154,12 +154,13 @@ def rank(summary):
 
 
 class RecoveryJob(PretrainingJob):
-    def __init__(self, session, recipe):
+    def __init__(self, session, recipe, *, score_fn=score, rank_fn=rank, kind="easy-recovery-v1"):
         super().__init__(session, recipe)
+        self.score_fn, self.rank_fn = score_fn, rank_fn
         package = Path(__file__).parents[1]
         # Hash every executable package source used by training, generation or data validation.
         self.contract.update(
-            kind="easy-recovery-v1",
+            kind=kind,
             source_sha256=recipe["initialization"]["sha256"],
             evaluation=recipe["evaluation"],
             gate=recipe["gate"],
@@ -192,7 +193,7 @@ class RecoveryJob(PretrainingJob):
             )
         finally:
             engine.model.train(was_training)
-        _, summary = score(
+        _, summary = self.score_fn(
             predictions, self.session.validation.examples, self.session.validation.codec
         )
         record = {
@@ -202,7 +203,7 @@ class RecoveryJob(PretrainingJob):
             "predictions": predictions,
         }
         self.generated.append(record)
-        if self.best is None or rank(summary) > rank(self.best["summary"]):
+        if self.best is None or self.rank_fn(summary) > self.rank_fn(self.best["summary"]):
             self.best_weights = snapshot(engine.model)
             self.best = {
                 "step": engine.step,
@@ -237,13 +238,13 @@ class RecoveryJob(PretrainingJob):
                 or r["step"] not in {v["step"] for v in extra["history"]["validation"]}
             ):
                 raise ValueError("Invalid generated selection schedule")
-            _, summary = score(
+            _, summary = self.score_fn(
                 r["predictions"], self.session.validation.examples, self.session.validation.codec
             )
             if summary != r["summary"]:
                 raise ValueError("Generated selection summary mismatch")
             previous = r["step"]
-        winner = max(generated, key=lambda r: rank(r["summary"]))  # earliest tie
+        winner = max(generated, key=lambda r: self.rank_fn(r["summary"]))  # earliest tie
         best = extra["best"]
         if best["step"] != winner["step"] or best["summary"] != winner["summary"]:
             raise ValueError("Selected checkpoint does not follow frozen selection rule")

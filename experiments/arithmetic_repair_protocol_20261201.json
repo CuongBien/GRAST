@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "scope": "fixed_budget_development_arithmetic_repair",
+  "frozen_before_full_training": true,
+  "engineering_smoke_preceded_receipt": true,
+  "data_config": {
+    "schema_version": 1,
+    "seed": 20261202,
+    "facts_per_regime": {
+      "train": 128,
+      "selection": 4,
+      "gate": 8
+    },
+    "block_size": 128,
+    "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+    "source_checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+    "protected_index_sha256": "0068b5b6b0dba54a4adf9f8a8dd8a9fa5daf6bc8eed2cd1bdb2897cf2ada7bcc",
+    "prior_train_sha256": "79243d551776831eb84c6eba699fe44f27192a2d2fb690ea0c67a7d92a37eb15",
+    "diagnostic_plan_sha256": "da7879eb687c4c2e775729410db3cda5db4ce569ffa905bda49df7bb736acfd1"
+  },
+  "dataset_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+  "splits": {
+    "gate": {
+      "fact_groups": 92,
+      "max_tokens": 74,
+      "prior_recovery_train_fact_groups": 0,
+      "records": 480,
+      "regimes": {
+        "medium-medium-add": 40,
+        "medium-medium-sub": 40,
+        "medium-three-add": 40,
+        "medium-three-sub": 40,
+        "small-medium-add": 40,
+        "small-medium-sub": 40,
+        "small-small-add": 40,
+        "small-small-sub": 40,
+        "small-three-add": 40,
+        "small-three-sub": 40,
+        "three-three-add": 40,
+        "three-three-sub": 40
+      },
+      "sha256": "f965308adea4d89e5e7c9ca2d7d8ee74e18c3415f6346125c2df9b98e0823524",
+      "templates": {
+        "compute": 96,
+        "instruction": 96,
+        "r1": 96,
+        "symbolic": 96,
+        "unseen_wording": 96
+      }
+    },
+    "selection": {
+      "fact_groups": 48,
+      "max_tokens": 74,
+      "prior_recovery_train_fact_groups": 0,
+      "records": 192,
+      "regimes": {
+        "medium-medium-add": 16,
+        "medium-medium-sub": 16,
+        "medium-three-add": 16,
+        "medium-three-sub": 16,
+        "small-medium-add": 16,
+        "small-medium-sub": 16,
+        "small-small-add": 16,
+        "small-small-sub": 16,
+        "small-three-add": 16,
+        "small-three-sub": 16,
+        "three-three-add": 16,
+        "three-three-sub": 16
+      },
+      "sha256": "f767dea92d487d0d3f2243fecc436e7bd131fe56e78bfe4c8f1184ed3f89a684",
+      "templates": {
+        "compute": 48,
+        "instruction": 48,
+        "r1": 48,
+        "symbolic": 48
+      }
+    },
+    "train": {
+      "fact_groups": 1445,
+      "max_tokens": 74,
+      "prior_recovery_train_fact_groups": 355,
+      "records": 6144,
+      "regimes": {
+        "medium-medium-add": 512,
+        "medium-medium-sub": 512,
+        "medium-three-add": 512,
+        "medium-three-sub": 512,
+        "small-medium-add": 512,
+        "small-medium-sub": 512,
+        "small-small-add": 512,
+        "small-small-sub": 512,
+        "small-three-add": 512,
+        "small-three-sub": 512,
+        "three-three-add": 512,
+        "three-three-sub": 512
+      },
+      "sha256": "918ca8fd7b10d39ecb470f45266b9674c316d46799559c197f420f93185203a1",
+      "templates": {
+        "compute": 1536,
+        "instruction": 1536,
+        "r1": 1536,
+        "symbolic": 1536
+      }
+    }
+  },
+  "protected_groups": 200,
+  "excluded_groups": 337,
+  "arms": {
+    "control": [
+      "medium-medium-add",
+      "medium-medium-sub",
+      "small-small-add",
+      "small-small-sub"
+    ],
+    "repair": "all twelve regimes"
+  },
+  "budget_successful_updates_per_arm": 2000,
+  "default_arm": "repair",
+  "optional_control": true,
+  "control_isolates": "range coverage with instruction templates shared by both arms",
+  "equal_updates_not_equal_tokens_or_epochs": true,
+  "checkpoint_selection": "macro_verified, worst_regime_verified, macro_final; earliest tie",
+  "gate_used_for_checkpoint_selection": false,
+  "new_confidence_threshold_selection": false,
+  "old_reserved_question_or_reference_payloads_read": false,
+  "previous_curriculum_and_pretraining_exposure_not_certified_absent": true,
+  "new_model_accuracy_improvement_established": false
+}

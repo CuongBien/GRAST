@@ -11,8 +11,8 @@ Da Nang University of Science and Technology.
 
 The engineering/diagnostic study is complete through WP10. The English
 [IEEE report](output/pdf/grast_paper.pdf) is seven pages. WP11.3 adds a working
-checkpoint-backed CLI demo and portable reproduction; slides, defense and the
-final release are WP11.4. Work branches use `feat/`; `main` remains unchanged.
+checkpoint-backed CLI demo and portable reproduction; WP11.4 adds slides, defense
+materials and a verified local handoff. Work branches use `feat/`; `main` remains unchanged.
 
 The current 20-question confidence-fit pilot contains 960 candidates, all wrong.
 High agreement here is **not calibrated correctness**. Real calibration,
@@ -102,6 +102,11 @@ answer input, and a valid final marker does not mean the arithmetic is correct.
 More details and clean-install steps: [demo/reproduction guide](docs/wp11_demo.md).
 
 ## Research and development
+
+The follow-up [model failure diagnosis](docs/model_failure_diagnosis.md) localizes
+the arithmetic/generalization bottleneck. A fixed-budget
+[arithmetic repair experiment](docs/arithmetic_repair.md) is prepared for user-run
+Colab/Kaggle training; its smoke is not evidence of improved model accuracy.
 
 For the original bounded RNG/environment acceptance:
 
