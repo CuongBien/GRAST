@@ -14,7 +14,7 @@ The engineering/diagnostic study is complete through WP10. The English
 checkpoint-backed CLI demo and portable reproduction; WP11.4 adds slides, defense
 materials and a verified local handoff. Work branches use `feat/`; `main` remains unchanged.
 
-The current 20-question confidence-fit pilot contains 960 candidates, all wrong.
+The frozen selected900 20-question confidence-fit pilot contains 960 candidates, all wrong.
 High agreement here is **not calibrated correctness**. Real calibration,
 threshold selection, controlled checkpoint/temperature contrasts and held-out
 confidence efficacy remain unestablished. A successful demo/reproduction does
@@ -105,8 +105,10 @@ More details and clean-install steps: [demo/reproduction guide](docs/wp11_demo.m
 
 The follow-up [model failure diagnosis](docs/model_failure_diagnosis.md) localizes
 the arithmetic/generalization bottleneck. A fixed-budget
-[arithmetic repair experiment](docs/arithmetic_repair.md) is prepared for user-run
-Colab/Kaggle training; its smoke is not evidence of improved model accuracy.
+[arithmetic repair experiment](docs/arithmetic_repair.md) has completed user-run
+training and [independent review](docs/arithmetic_repair_completed.md): 278/480
+development-gate finals are correct, while the per-regime screen remains unmet.
+This follow-up does not replace the frozen selected900 confidence bank.
 
 For the original bounded RNG/environment acceptance:
 

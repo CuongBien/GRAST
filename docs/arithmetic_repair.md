@@ -1,5 +1,9 @@
 # Arithmetic repair v1 - training handoff
 
+The user has since completed the repair arm. See the
+[completed result review](arithmetic_repair_completed.md); the protocol below
+records the original handoff and remains unchanged.
+
 This experiment follows the 1 December model-failure diagnosis. It addresses
 mixed operand bands, three-digit prompt numbers and dependence on the R1 wording.
 It is a fixed-budget development experiment; improvement is not yet established.
