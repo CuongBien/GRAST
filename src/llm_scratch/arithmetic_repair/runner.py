@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import sys
 from pathlib import Path
 
 import torch
 from torch.nn import functional as F
 
-from llm_scratch.arithmetic_repair.data import REGIMES, Corpus, audit
+from llm_scratch.arithmetic_repair.data import REGIMES, audit
+from llm_scratch.arithmetic_repair.data import Corpus as Corpus
 from llm_scratch.curriculum.evaluation import export_selected, generate_validation, load_selected
 from llm_scratch.data.datasets import file_sha256
 from llm_scratch.data.tokenizer import ByteBPETokenizer
@@ -26,6 +28,9 @@ from llm_scratch.utils.environment import inspect_environment
 from llm_scratch.utils.io import write_json
 from llm_scratch.utils.logging import Run
 from llm_scratch.utils.seed import seed_everything
+
+EVENT_PREFIX = "arithmetic_repair"
+REPORT_NAME = "repair_report.json"
 
 
 def audit_parts(parts):
@@ -201,7 +206,9 @@ def run(
     precision=None,
     stop_after=None,
     output_root=None,
+    _workflow=None,
 ):
+    workflow = sys.modules[__name__] if _workflow is None else _workflow
     loaded = load_recipe(config)
     d = loaded.data
     if precision is not None:
@@ -211,8 +218,10 @@ def run(
     if type(goal) is not int or not 1 <= goal <= cfg.max_steps:
         raise ValueError("stop_after is an absolute successful step within the fixed budget")
     codec = ByteBPETokenizer.load(tokenizer)
-    train, selection = (Corpus(prepared_root, k, codec, arm) for k in ("train", "selection"))
-    audit_parts({"train": train, "selection": selection})
+    train, selection = (
+        workflow.Corpus(prepared_root, k, codec, arm) for k in ("train", "selection")
+    )
+    workflow.audit_parts({"train": train, "selection": selection})
     if (
         train.meta["block_size"] != d["data"]["block_size"]
         or train.meta["config"]["source_checkpoint_sha256"] != d["initialization"]["sha256"]
@@ -250,7 +259,7 @@ def run(
             accumulation_steps=cfg.gradient_accumulation_steps,
             seed=d["data"]["shuffle_seed"],
         )
-        job = RepairJob(SFTSession(engine, cursor, selection), d)
+        job = workflow.RepairJob(SFTSession(engine, cursor, selection), d)
         job.contract["arm"] = arm
         if resume is not None:
             job.load(resume)
@@ -270,7 +279,7 @@ def run(
         )
         codec.save(art / "tokenizer")
         engine._emit(
-            "arithmetic_repair_started",
+            f"{workflow.EVENT_PREFIX}_started",
             run_directory=str(active.path),
             target_step=goal,
             planned_steps=cfg.max_steps,
@@ -283,7 +292,7 @@ def run(
 
         def save():
             engine._emit(
-                "arithmetic_repair_checkpoint_started", step=engine.step, directory=str(ckpt)
+                f"{workflow.EVENT_PREFIX}_checkpoint_started", step=engine.step, directory=str(ckpt)
             )
             export_selected(ckpt / "selected_model.pt", job.best_weights, job.best, job.contract)
             write_json(art / "generated_selection.json", job.generated)
@@ -337,14 +346,15 @@ def run(
             "best": job.best,
             "source_sha256": source_meta["sha256"],
             "dataset_fingerprint": train.meta["fingerprint"],
-            "improved_on_selection": rank(job.best["summary"]) > rank(job.generated[0]["summary"]),
+            "improved_on_selection": workflow.rank(job.best["summary"])
+            > workflow.rank(job.generated[0]["summary"]),
             "gate_evaluated": False,
             "planned_steps": cfg.max_steps,
         }
         if status == "completed":
-            gate = Corpus(prepared_root, "gate", codec, arm)
-            audit_parts({"train": train, "selection": selection, "gate": gate})
-            report["gate"] = final_gate(
+            gate = workflow.Corpus(prepared_root, "gate", codec, arm)
+            workflow.audit_parts({"train": train, "selection": selection, "gate": gate})
+            report["gate"] = workflow.final_gate(
                 source_checkpoint,
                 ckpt / "selected_model.pt",
                 gate,
@@ -356,8 +366,8 @@ def run(
             )
             report["gate_evaluated"] = True
         report["selected_sha256"] = file_sha256(ckpt / "selected_model.pt")
-        write_json(art / "repair_report.json", report)
-        engine._emit("arithmetic_repair_finished", run_directory=str(active.path), **report)
+        write_json(art / workflow.REPORT_NAME, report)
+        engine._emit(f"{workflow.EVENT_PREFIX}_finished", run_directory=str(active.path), **report)
     return active.path
 
 

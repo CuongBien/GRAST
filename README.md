@@ -112,6 +112,9 @@ This follow-up does not replace the frozen selected900 confidence bank.
 The subsequent [subtraction diagnosis](docs/subtraction_diagnosis.md) records
 exact train fit and failures on new common-offset/tens-position probes; no extra
 training is included in that diagnostic phase.
+The next [digit-subtraction experiment](docs/digit_subtraction.md) prepares explicit
+column supervision, atomic borrow tasks and an identical-question one-line control,
+with a fixed 2,000-update Colab/Kaggle handoff. Its training effect is not yet known.
 
 For the original bounded RNG/environment acceptance:
 

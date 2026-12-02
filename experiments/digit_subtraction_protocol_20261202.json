@@ -1,0 +1,167 @@
+{
+  "arms": {
+    "control": {
+      "addition": "one_line",
+      "whole_questions": 6144,
+      "whole_subtraction": "one_line"
+    },
+    "digit": {
+      "addition": "one_line",
+      "whole_questions": 6144,
+      "whole_subtraction": "signed_column_trace"
+    },
+    "shared": {
+      "atomic_slot_fraction": 0.25,
+      "atomic_slots": 2048,
+      "initialization": "weights_only_fresh_optimizer_scheduler_scaler_rng_cursor",
+      "unique_atomic_cells": 400,
+      "unique_rows": 6544,
+      "virtual_rows": 8192,
+      "whole_question_ids_prompts_answers_identical": true
+    }
+  },
+  "baseline_commit": "61aac99",
+  "branch": "feat/digit-subtraction-curriculum",
+  "budget": {
+    "automatic_extension": false,
+    "batch_size": 8,
+    "block_cap": 256,
+    "checkpoint_every_attempts": 200,
+    "equal_updates_do_not_imply_equal_tokens_or_compute": true,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0001,
+    "max_prepared_frame_tokens": 193,
+    "milestones": [
+      1000,
+      2000
+    ],
+    "notebook_precision": "BF16 on supported compute capability >=8; FP16 otherwise",
+    "successful_updates": 2000,
+    "validate_every_updates": 400,
+    "warmup_updates": 100
+  },
+  "dataset_fingerprint": "b5b41cadea6e70d302eea2e1b5ff5bad215335f240e97e453ea1b72d78522491",
+  "date": "2026-12-02",
+  "files": {
+    "digit_cells.jsonl": {
+      "max_tokens": 92,
+      "records": 400,
+      "sha256": "f1f4772cd42ed8e6fc3b44203c381a61d854bd9cf0dbf931ee138a328e46cd5f"
+    },
+    "gate.jsonl": {
+      "max_tokens": 74,
+      "records": 480,
+      "sha256": "d9b791986007ee762c04b3c20f07207d6396279548d1d7b80a610ac92a4d27ca"
+    },
+    "offset_gate.jsonl": {
+      "max_tokens": 73,
+      "records": 128,
+      "sha256": "2b98e179d6144760de643cce2ee4ef0f571a18b51230083b01ae35a97bc7f102"
+    },
+    "selection-control.jsonl": {
+      "max_tokens": 74,
+      "records": 96,
+      "sha256": "fbaddc283abed19cce0474ee1f7d1050ef5eccb91ad962f16ce009037075e672"
+    },
+    "selection-digit.jsonl": {
+      "max_tokens": 192,
+      "records": 96,
+      "sha256": "29ae71adb2009e06953c2d8880f5070d22fbef58898efe8c06810996dfd6d07a"
+    },
+    "train-control.jsonl": {
+      "max_tokens": 74,
+      "records": 6144,
+      "sha256": "d8c733b2112f53bcb0b861b1e15cc0f57a6eb60e7a240a8761ec966d2c3fdaec"
+    },
+    "train-digit.jsonl": {
+      "max_tokens": 193,
+      "records": 6144,
+      "sha256": "d76be6bce1f53c1a8a4b3075cdc30dc734d7adaad97898dfe775d851f9b4db39"
+    }
+  },
+  "gates": {
+    "fresh_offset_base_pairs": 32,
+    "fresh_offset_questions": 128,
+    "fresh_offset_views": [
+      "nn",
+      "hh",
+      "hn",
+      "nh"
+    ],
+    "inherited_minimum_correct_and_wrong_not_used_by_this_screen": true,
+    "old_gate_groups": 92,
+    "old_gate_questions": 480,
+    "old_question_ids_prompts_answers_preserved": true,
+    "pairs_per_cell": 8,
+    "per_regime_minimum_final": 0.5,
+    "per_regime_minimum_verified": 0.4,
+    "run_only_after_fixed_budget_and_selection_frozen": true,
+    "selects_checkpoint": false,
+    "sign_borrow_cells": 4
+  },
+  "implementation_package_fingerprint": "b52e3cea9629525a7914f6bcac07a5d4131a2470e7f9e4bb195c34267ed61b54",
+  "inputs": {
+    "artifacts/arithmetic-repair-v1/data-v2/manifest.json": "a5eacc03a630fc0f5ae15140466df6e699ba5a750ddc3a345152fb3d7bf9266b",
+    "artifacts/subtraction-diagnosis/v1/plan.json": "cb39614f1621b209efe05d113be5c69b894ded2913843e6d7eedb8afd56318f1",
+    "configs/data/digit_subtraction.json": "58df8b3f7175564c0d7368a21412e8fe4ef9ec63bab042f45aebc91fd19d4952",
+    "configs/training/digit_subtraction.toml": "a9ad5cb30d88a236585f0e05119c9b37915bd806b3a955b6f6dfbda1a6814909"
+  },
+  "interpretation": "Combined curriculum hypothesis only unless matched control is run; no capability-improvement claim from smoke.",
+  "isolation": {
+    "fresh_offset_excludes_all_parent_splits_and_previous_diagnosis_pairs": true,
+    "legacy_confidence_groups": 200,
+    "legacy_confidence_primitive_overlap": 0,
+    "primitive_overlap_old_gate_groups": 5,
+    "primitive_overlap_selection_groups": 1,
+    "prior_warmstart_exposure_not_certified_absent": true,
+    "reserved_confidence_payloads_opened": false,
+    "threshold_fitting": false,
+    "whole_problem_partitions_disjoint": true
+  },
+  "schema_version": 1,
+  "scope": "development_only_not_heldout_confidence",
+  "scoring": {
+    "column_states": [
+      "units_borrow",
+      "tens_borrow",
+      "units_digit",
+      "tens_digit",
+      "hundreds_digit"
+    ],
+    "generation_precision": "float32",
+    "max_new_tokens": 256,
+    "numeric_result_nll": "final R1 after gold digits/V; copy-conditioned for column traces",
+    "primary": "correct normalized final AND valid native frame",
+    "selection_seed": 42,
+    "state_reference": "same gold column trace for both arms; teacher forced",
+    "verified": "primary AND exact one-line OR exact column canonical trace"
+  },
+  "selection": {
+    "groups": 48,
+    "known_development_data": true,
+    "questions": 96,
+    "rank": [
+      "macro_final",
+      "worst_regime_final",
+      "macro_verified"
+    ],
+    "templates": [
+      "r1",
+      "symbolic"
+    ],
+    "tie": "earliest",
+    "validation_steps": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ]
+  },
+  "source_checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+  "source_selection": "arithmetic-repair-2000 selected step 2000",
+  "status": "frozen_before_full_budget_training",
+  "timezone": "Asia/Bangkok",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3"
+}
