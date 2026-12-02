@@ -137,6 +137,18 @@ or launched on your cloud account as part of this handoff.
 
 ## Local reproduction
 
+Local handoff checks passed: 1,094 regression tests; byte-identical data regeneration;
+exact tiny CPU checkpoint continuation; installed-wheel kit verification; and both
+notebooks' smoke/resume/export cells exercised with a tiny model on local CUDA.
+The real 46,148,096-parameter model completed two FP16 updates with zero AMP skips
+on an RTX 4060 Laptop GPU and saved a full checkpoint. No production gate or full
+training was run. These checks reuse local dependencies and do not substitute for
+an actual Colab/Kaggle run.
+
+Kit SHA256:
+`0a359b82941ada8873203c9c20d8045c0907b1a2de26a248a6d8fd55780c1b92`.
+The ZIP has 15 checksummed payloads plus its manifest and is 188,742,331 bytes.
+
 The committed data config pins the parent manifest, diagnosis plan, tokenizer and
 source checkpoint. Recreate the prepared data with:
 
