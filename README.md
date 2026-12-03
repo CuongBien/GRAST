@@ -121,6 +121,10 @@ Addition retention and unseen-wording transfer remain weaknesses; the per-regime
 screen still fails. These results do not replace the frozen confidence bank.
 The [matched-control handoff](docs/digit_subtraction_control.md) supplies dedicated
 Colab/Kaggle notebooks that reuse the original kit with one-line supervision and FP16.
+Its [completed comparison](docs/digit_subtraction_matched_control.md) records
+278/480 old-gate and 59/128 offset answers for control. Digit performs better on
+structured subtraction with 2.65 times the target tokens; both arms still fail
+the full regime screen.
 
 For the original bounded RNG/environment acceptance:
 

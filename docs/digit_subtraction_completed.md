@@ -1,5 +1,10 @@
 # Digit subtraction v1: completed result review
 
+This records the digit-only review of 3 December. The subsequent
+[matched-control comparison](digit_subtraction_matched_control.md) now reports
+both arms and their different target-token budgets; this historical review and
+its original receipt are preserved.
+
 The digit-supervised stage improves the old development gate from **278/480
 (57.92%) to 332/480 (69.17%)**. The fresh structured subtraction probes improve
 from **61/128 (47.66%) to 123/128 (96.09%)**. The per-regime screen still fails:

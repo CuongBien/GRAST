@@ -240,9 +240,24 @@ def column_analysis(predictions, references):
     }
 
 
-def audit(archive, model_path, prepared, output, regenerate):
+def validate_arm(report, contract, arm):
+    if (
+        arm not in ("digit", "control")
+        or report.get("arm") != arm
+        or contract.get("arm") != arm
+        or contract.get("kind") != "digit-subtraction-v1"
+    ):
+        raise ValueError("Result and checkpoint contract must match the requested arm")
+
+
+def audit(
+    archive, model_path, prepared, output, regenerate, *, arm="digit", review_date="2026-12-03"
+):
     import torch
 
+    datetime.strptime(review_date, "%Y-%m-%d")
+    if arm not in ("digit", "control"):
+        raise ValueError("Expected digit or control arm")
     output.mkdir(parents=True, exist_ok=False)
     with zipfile.ZipFile(archive) as z:
         infos = z.infolist()
@@ -270,9 +285,9 @@ def audit(archive, model_path, prepared, output, regenerate):
     lifecycle = read(extracted / "run.json")
     expected = read(ROOT / "experiments/digit_subtraction_validation_20261202.json")
     assert report["status"] == lifecycle["status"] == "completed"
-    assert report["arm"] == "digit" and report["step"] == report["planned_steps"] == 2000
+    validate_arm(report, contract, arm)
+    assert report["step"] == report["planned_steps"] == 2000
     assert report["source_sha256"] == expected["preserved"]["repaired_source_sha256"]
-    assert contract["kind"] == "digit-subtraction-v1" and contract["arm"] == "digit"
     assert contract["source_sha256"] == report["source_sha256"]
     fingerprint = package_fingerprint()
     assert metadata["package_source"] == fingerprint
@@ -306,7 +321,7 @@ def audit(archive, model_path, prepared, output, regenerate):
         assert value == config[key]
     codec = ByteBPETokenizer.load(art / "tokenizer")
     parts = {
-        name: Corpus(prepared, name, codec)
+        name: Corpus(prepared, name, codec, arm)
         for name in ("train", "selection", "gate", "offset_gate")
     }
     audit_parts(parts)
@@ -408,7 +423,10 @@ def audit(archive, model_path, prepared, output, regenerate):
                 ("gate", "offset_gate"),
             ),
         ):
-            evaluated, _ = load_selected(path, codec)
+            expected_sha = (
+                report["source_sha256"] if label == "baseline" else report["selected_sha256"]
+            )
+            evaluated, _ = load_selected(path, codec, expected_sha)
             evaluated.to(device="cuda", dtype=torch.float32).eval()
             for name in names:
                 predictions = generate_validation(
@@ -449,10 +467,14 @@ def audit(archive, model_path, prepared, output, regenerate):
         local["environment"] = inspect_environment("cuda")
     numeric = [r["numeric_diagnostics"] for r in generated]
     receipt = {
-        "date": "2026-12-03",
+        "date": review_date,
+        "arm": arm,
         "status": "user_training_completed_artifact_verified",
         "archive_sha256": file_sha256(archive),
         "selected_model_sha256": file_sha256(model_path),
+        "source_checkpoint_sha256": report["source_sha256"],
+        "tokenizer_fingerprint": codec.fingerprint,
+        "seed": config["reproducibility"]["seed"],
         "implementation_package_fingerprint": fingerprint["sha256"],
         "dataset_fingerprint": report["dataset_fingerprint"],
         "selected_step": winner["step"],
@@ -500,13 +522,14 @@ def audit(archive, model_path, prepared, output, regenerate):
         "old_reserved_confidence_payloads_opened": False,
         "calibration_or_threshold_selection": False,
         "scope": "development_only_not_heldout_confidence_efficacy",
-        "control_arm_available": False,
+        "control_arm_available": arm == "control",
     }
     (output / "audit.json").write_text(
         json.dumps(receipt, indent=2) + "\n", encoding="utf-8", newline="\n"
     )
     emit(
         "digit_result_verified",
+        arm=arm,
         selected_step=winner["step"],
         gate_correct=gate["results"]["selected"]["correct"],
         gate_total=gate["results"]["selected"]["questions"],
@@ -524,5 +547,13 @@ if __name__ == "__main__":
     )
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--regenerate", action="store_true")
+    parser.add_argument("--arm", choices=("digit", "control"), default="digit")
+    parser.add_argument(
+        "--review-date",
+        default="2026-12-03",
+        help="Local review date YYYY-MM-DD; default preserves the original digit audit",
+    )
     a = parser.parse_args()
-    audit(a.archive, a.model, a.prepared, a.output, a.regenerate)
+    audit(
+        a.archive, a.model, a.prepared, a.output, a.regenerate, arm=a.arm, review_date=a.review_date
+    )

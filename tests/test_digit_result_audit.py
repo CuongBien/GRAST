@@ -17,6 +17,19 @@ auditor = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(auditor)
 
 
+@pytest.mark.parametrize("arm", ["digit", "control"])
+def test_audit_binds_report_and_contract_to_requested_arm(arm):
+    contract = {"arm": arm, "kind": "digit-subtraction-v1"}
+    auditor.validate_arm({"arm": arm}, contract, arm)
+    other = "control" if arm == "digit" else "digit"
+    with pytest.raises(ValueError, match="requested arm"):
+        auditor.validate_arm({"arm": other}, contract, arm)
+    with pytest.raises(ValueError, match="requested arm"):
+        auditor.validate_arm({"arm": arm}, contract | {"arm": other}, arm)
+    with pytest.raises(ValueError, match="requested arm"):
+        auditor.validate_arm({"arm": arm}, contract | {"kind": "another-stage"}, arm)
+
+
 def test_paired_changes_match_question_identity_not_row_order():
     old = [{"question_id": str(i), "correct": a} for i, a in enumerate([False, False, True, True])]
     new = [{"question_id": str(i), "correct": a} for i, a in enumerate([False, True, False, True])]

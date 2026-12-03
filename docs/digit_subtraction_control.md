@@ -1,5 +1,9 @@
 # Matched control: Colab/Kaggle handoff
 
+The control has since completed. See the
+[verified matched comparison](digit_subtraction_matched_control.md). The original
+handoff below is retained without changing its frozen training settings.
+
 The completed digit arm improved structured subtraction but regressed on some
 addition and unseen-wording questions. This handoff runs the **control already
 specified in the original protocol**, using one-line whole-problem reasoning.

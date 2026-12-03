@@ -1,0 +1,688 @@
+{
+  "checkpoint_or_budget_changed_after_gates": false,
+  "comparison_script_sha256": "fc7676ece63514d9ec1aae95a6e9bc59dd55852dd9c9a0d25559b1aed6f6d3db",
+  "dataset_fingerprint": "b5b41cadea6e70d302eea2e1b5ff5bad215335f240e97e453ea1b72d78522491",
+  "date": "2026-12-04",
+  "digit_to_control_target_token_ratio": 2.6536770409223553,
+  "equal_compute_or_target_tokens": false,
+  "implementation_package_fingerprint": "b52e3cea9629525a7914f6bcac07a5d4131a2470e7f9e4bb195c34267ed61b54",
+  "input_hashes": {
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\audit.json": "4a13c0b21ecdaf3df02ab02c49558d181b4f336ba4866b2f90c54fc251ca216a",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\digit_repair_report.json": "21829e38be43e6c2ba11c5a9abd1509d2de9321c48353dd6934572bde26ebe81",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\environment.json": "b99d039629de89bc0a068c78f39301238e41c9ff9c231b88e9ed28b6b69b02b0",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\gate-baseline.jsonl": "21395e9cf67bb4780f5f78d94df5004b9fcefff223f165d5e6e5d2f03d53b4bb",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\gate-selected.jsonl": "2d327921d14158dd2cd8fb51c497aed225394c18f6c0c46e5cb1ddd7778b84da",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\offset-baseline.jsonl": "6b05458f85c1d62d51597d2367d5bb1ea49647a0c3f58f505b95e665cfa684cf",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\offset-selected.jsonl": "347b8367d3ee7bacaac55de82648602de3ee02676f9aec71f2f6781c7a0a02d6",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\merges.json": "7a631cf8143b67db9c4246ed83a54d680f5300e55236851a1429d46551d0d8ed",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\tokenizer_config.json": "fae3d75d7ddb0fda306c7608f6caff65b47f5a33a4b2a486174c7b597d2a8210",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\tokenizer_manifest.json": "b98d98bdb58c7c7fe4e1fa2d6e7759449e84ab02a504777fa8a8738c94a30268",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\vocab.json": "9f5cf82719d7e2edc94b95937c1c699a25db6566e12c03958785f2aec5aee7b6",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\training_contract.json": "81e3b2c7f994770d2448c9f02984664abe22250ec9b30de09fd6a271071ae33b",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\config.json": "8f7bc16b24d7db1fa827980400ca2c6c8fa215097f2dbfde1e804a08e5d7e664",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\kit_manifest.json": "f2b2f0c726d1026a286fdfd670b3797dc36842ba53e430666af1e0192e59ce04",
+    "artifacts\\checkpoints\\digit-subtraction-2000-selected-2000\\evidence\\audit\\summary\\metadata.json": "fd462eb037978de7a71fba5ba6ad2d2a2c9a5ed94cc0a455e70b42dfb543643c",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\audit.json": "1afe1f6649c5235b077886b09fbdcd045c47ebfd1838bb39d644ef2098b4e022",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\digit_repair_report.json": "d04125bc47143739edefe782713bde9e5cfb218397120215268b0af8b5e57b5b",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\environment.json": "b99d039629de89bc0a068c78f39301238e41c9ff9c231b88e9ed28b6b69b02b0",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\gate-baseline.jsonl": "21395e9cf67bb4780f5f78d94df5004b9fcefff223f165d5e6e5d2f03d53b4bb",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\gate-selected.jsonl": "7fd66182e2f45a9baf0d7c640768b7318a52396ac81fb6f57d8846c0d1f3a031",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\offset-baseline.jsonl": "6b05458f85c1d62d51597d2367d5bb1ea49647a0c3f58f505b95e665cfa684cf",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\offset-selected.jsonl": "f90d2a4f322ceba83761b068c44aa07637a6f2027624bc160b63f6e18f49cab9",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\merges.json": "7a631cf8143b67db9c4246ed83a54d680f5300e55236851a1429d46551d0d8ed",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\tokenizer_config.json": "fae3d75d7ddb0fda306c7608f6caff65b47f5a33a4b2a486174c7b597d2a8210",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\tokenizer_manifest.json": "b98d98bdb58c7c7fe4e1fa2d6e7759449e84ab02a504777fa8a8738c94a30268",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\tokenizer\\vocab.json": "9f5cf82719d7e2edc94b95937c1c699a25db6566e12c03958785f2aec5aee7b6",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\artifacts\\training_contract.json": "abb8917ad126a954765928077fef5387dd94a7af0eaad31ea5b9c772cf3118ba",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\config.json": "b034334d0155ea598e4d3833b236525faff6e315167b96285ac4f628f8ef483f",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\kit_manifest.json": "f2b2f0c726d1026a286fdfd670b3797dc36842ba53e430666af1e0192e59ce04",
+    "artifacts\\checkpoints\\digit-subtraction-control-2000-selected-2000\\evidence\\audit\\summary\\metadata.json": "cd590d85f207bc918c9cf4cd3ae2c1a95d7909bcb443c94adf78171bc3b24fdf",
+    "artifacts\\digit-subtraction-v1\\data\\gate.jsonl": "d9b791986007ee762c04b3c20f07207d6396279548d1d7b80a610ac92a4d27ca",
+    "artifacts\\digit-subtraction-v1\\data\\manifest.json": "040cdc0a24a26b064bef0787f6cf076c0ca2252d00702a8bf24ab13055bfda81",
+    "artifacts\\digit-subtraction-v1\\data\\offset_gate.jsonl": "2b98e179d6144760de643cce2ee4ef0f571a18b51230083b01ae35a97bc7f102"
+  },
+  "limits": [
+    "One seed; shared fact groups and offset views are not independent replications.",
+    "Equal updates are not equal target tokens or compute; no equal-compute causal claim.",
+    "Known development cohorts with documented primitive overlap; no held-out confidence efficacy."
+  ],
+  "new_training": false,
+  "paired_digit_vs_control": {
+    "gate": {
+      "both_correct": 223,
+      "both_wrong": 93,
+      "control_only_correct": 55,
+      "digit_only_correct": 109,
+      "questions": 480
+    },
+    "offset_gate": {
+      "both_correct": 57,
+      "both_wrong": 3,
+      "control_only_correct": 2,
+      "digit_only_correct": 66,
+      "questions": 128
+    }
+  },
+  "per_regime_screen_passed": {
+    "control": false,
+    "digit": false
+  },
+  "reserved_confidence_payloads_opened": false,
+  "runtime_differences": {},
+  "schema_version": 1,
+  "scope": "single_seed_update_matched_development_comparison",
+  "shared_settings_verified": true,
+  "source_checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+  "source_generation_matches": {
+    "gate": {
+      "exact_generated_ids": 480,
+      "questions": 480
+    },
+    "offset_gate": {
+      "exact_generated_ids": 128,
+      "questions": 128
+    }
+  },
+  "tables": {
+    "by_offset_view": {
+      "hh": {
+        "control": {
+          "accuracy": 0.4375,
+          "correct": 14,
+          "questions": 32,
+          "verified": 14,
+          "verified_accuracy": 0.4375
+        },
+        "digit": {
+          "accuracy": 0.96875,
+          "correct": 31,
+          "questions": 32,
+          "verified": 31,
+          "verified_accuracy": 0.96875
+        },
+        "source": {
+          "accuracy": 0.5,
+          "correct": 16,
+          "questions": 32,
+          "verified": 16,
+          "verified_accuracy": 0.5
+        }
+      },
+      "hn": {
+        "control": {
+          "accuracy": 0.40625,
+          "correct": 13,
+          "questions": 32,
+          "verified": 13,
+          "verified_accuracy": 0.40625
+        },
+        "digit": {
+          "accuracy": 0.9375,
+          "correct": 30,
+          "questions": 32,
+          "verified": 30,
+          "verified_accuracy": 0.9375
+        },
+        "source": {
+          "accuracy": 0.34375,
+          "correct": 11,
+          "questions": 32,
+          "verified": 11,
+          "verified_accuracy": 0.34375
+        }
+      },
+      "nh": {
+        "control": {
+          "accuracy": 0.21875,
+          "correct": 7,
+          "questions": 32,
+          "verified": 7,
+          "verified_accuracy": 0.21875
+        },
+        "digit": {
+          "accuracy": 0.96875,
+          "correct": 31,
+          "questions": 32,
+          "verified": 30,
+          "verified_accuracy": 0.9375
+        },
+        "source": {
+          "accuracy": 0.25,
+          "correct": 8,
+          "questions": 32,
+          "verified": 8,
+          "verified_accuracy": 0.25
+        }
+      },
+      "nn": {
+        "control": {
+          "accuracy": 0.78125,
+          "correct": 25,
+          "questions": 32,
+          "verified": 25,
+          "verified_accuracy": 0.78125
+        },
+        "digit": {
+          "accuracy": 0.96875,
+          "correct": 31,
+          "questions": 32,
+          "verified": 31,
+          "verified_accuracy": 0.96875
+        },
+        "source": {
+          "accuracy": 0.8125,
+          "correct": 26,
+          "questions": 32,
+          "verified": 26,
+          "verified_accuracy": 0.8125
+        }
+      }
+    },
+    "by_operator": {
+      "+": {
+        "control": {
+          "accuracy": 0.7458333333333333,
+          "correct": 179,
+          "questions": 240,
+          "verified": 178,
+          "verified_accuracy": 0.7416666666666667
+        },
+        "digit": {
+          "accuracy": 0.7041666666666667,
+          "correct": 169,
+          "questions": 240,
+          "verified": 169,
+          "verified_accuracy": 0.7041666666666667
+        },
+        "source": {
+          "accuracy": 0.75,
+          "correct": 180,
+          "questions": 240,
+          "verified": 180,
+          "verified_accuracy": 0.75
+        }
+      },
+      "-": {
+        "control": {
+          "accuracy": 0.4125,
+          "correct": 99,
+          "questions": 240,
+          "verified": 98,
+          "verified_accuracy": 0.4083333333333333
+        },
+        "digit": {
+          "accuracy": 0.6791666666666667,
+          "correct": 163,
+          "questions": 240,
+          "verified": 158,
+          "verified_accuracy": 0.6583333333333333
+        },
+        "source": {
+          "accuracy": 0.4083333333333333,
+          "correct": 98,
+          "questions": 240,
+          "verified": 97,
+          "verified_accuracy": 0.4041666666666667
+        }
+      }
+    },
+    "by_regime": {
+      "medium-medium-add": {
+        "control": {
+          "accuracy": 1.0,
+          "correct": 40,
+          "questions": 40,
+          "verified": 40,
+          "verified_accuracy": 1.0
+        },
+        "digit": {
+          "accuracy": 0.95,
+          "correct": 38,
+          "questions": 40,
+          "verified": 38,
+          "verified_accuracy": 0.95
+        },
+        "source": {
+          "accuracy": 0.975,
+          "correct": 39,
+          "questions": 40,
+          "verified": 39,
+          "verified_accuracy": 0.975
+        }
+      },
+      "medium-medium-sub": {
+        "control": {
+          "accuracy": 0.575,
+          "correct": 23,
+          "questions": 40,
+          "verified": 22,
+          "verified_accuracy": 0.55
+        },
+        "digit": {
+          "accuracy": 0.65,
+          "correct": 26,
+          "questions": 40,
+          "verified": 23,
+          "verified_accuracy": 0.575
+        },
+        "source": {
+          "accuracy": 0.8,
+          "correct": 32,
+          "questions": 40,
+          "verified": 32,
+          "verified_accuracy": 0.8
+        }
+      },
+      "medium-three-add": {
+        "control": {
+          "accuracy": 0.575,
+          "correct": 23,
+          "questions": 40,
+          "verified": 23,
+          "verified_accuracy": 0.575
+        },
+        "digit": {
+          "accuracy": 0.275,
+          "correct": 11,
+          "questions": 40,
+          "verified": 11,
+          "verified_accuracy": 0.275
+        },
+        "source": {
+          "accuracy": 0.65,
+          "correct": 26,
+          "questions": 40,
+          "verified": 26,
+          "verified_accuracy": 0.65
+        }
+      },
+      "medium-three-sub": {
+        "control": {
+          "accuracy": 0.125,
+          "correct": 5,
+          "questions": 40,
+          "verified": 5,
+          "verified_accuracy": 0.125
+        },
+        "digit": {
+          "accuracy": 0.575,
+          "correct": 23,
+          "questions": 40,
+          "verified": 23,
+          "verified_accuracy": 0.575
+        },
+        "source": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "questions": 40,
+          "verified": 0,
+          "verified_accuracy": 0.0
+        }
+      },
+      "small-medium-add": {
+        "control": {
+          "accuracy": 0.8,
+          "correct": 32,
+          "questions": 40,
+          "verified": 32,
+          "verified_accuracy": 0.8
+        },
+        "digit": {
+          "accuracy": 0.95,
+          "correct": 38,
+          "questions": 40,
+          "verified": 38,
+          "verified_accuracy": 0.95
+        },
+        "source": {
+          "accuracy": 0.8,
+          "correct": 32,
+          "questions": 40,
+          "verified": 32,
+          "verified_accuracy": 0.8
+        }
+      },
+      "small-medium-sub": {
+        "control": {
+          "accuracy": 0.475,
+          "correct": 19,
+          "questions": 40,
+          "verified": 19,
+          "verified_accuracy": 0.475
+        },
+        "digit": {
+          "accuracy": 0.8,
+          "correct": 32,
+          "questions": 40,
+          "verified": 32,
+          "verified_accuracy": 0.8
+        },
+        "source": {
+          "accuracy": 0.475,
+          "correct": 19,
+          "questions": 40,
+          "verified": 18,
+          "verified_accuracy": 0.45
+        }
+      },
+      "small-small-add": {
+        "control": {
+          "accuracy": 0.725,
+          "correct": 29,
+          "questions": 40,
+          "verified": 28,
+          "verified_accuracy": 0.7
+        },
+        "digit": {
+          "accuracy": 0.55,
+          "correct": 22,
+          "questions": 40,
+          "verified": 22,
+          "verified_accuracy": 0.55
+        },
+        "source": {
+          "accuracy": 0.65,
+          "correct": 26,
+          "questions": 40,
+          "verified": 26,
+          "verified_accuracy": 0.65
+        }
+      },
+      "small-small-sub": {
+        "control": {
+          "accuracy": 0.525,
+          "correct": 21,
+          "questions": 40,
+          "verified": 21,
+          "verified_accuracy": 0.525
+        },
+        "digit": {
+          "accuracy": 0.625,
+          "correct": 25,
+          "questions": 40,
+          "verified": 25,
+          "verified_accuracy": 0.625
+        },
+        "source": {
+          "accuracy": 0.55,
+          "correct": 22,
+          "questions": 40,
+          "verified": 22,
+          "verified_accuracy": 0.55
+        }
+      },
+      "small-three-add": {
+        "control": {
+          "accuracy": 0.65,
+          "correct": 26,
+          "questions": 40,
+          "verified": 26,
+          "verified_accuracy": 0.65
+        },
+        "digit": {
+          "accuracy": 0.65,
+          "correct": 26,
+          "questions": 40,
+          "verified": 26,
+          "verified_accuracy": 0.65
+        },
+        "source": {
+          "accuracy": 0.675,
+          "correct": 27,
+          "questions": 40,
+          "verified": 27,
+          "verified_accuracy": 0.675
+        }
+      },
+      "small-three-sub": {
+        "control": {
+          "accuracy": 0.5,
+          "correct": 20,
+          "questions": 40,
+          "verified": 20,
+          "verified_accuracy": 0.5
+        },
+        "digit": {
+          "accuracy": 0.625,
+          "correct": 25,
+          "questions": 40,
+          "verified": 25,
+          "verified_accuracy": 0.625
+        },
+        "source": {
+          "accuracy": 0.6,
+          "correct": 24,
+          "questions": 40,
+          "verified": 24,
+          "verified_accuracy": 0.6
+        }
+      },
+      "three-three-add": {
+        "control": {
+          "accuracy": 0.725,
+          "correct": 29,
+          "questions": 40,
+          "verified": 29,
+          "verified_accuracy": 0.725
+        },
+        "digit": {
+          "accuracy": 0.85,
+          "correct": 34,
+          "questions": 40,
+          "verified": 34,
+          "verified_accuracy": 0.85
+        },
+        "source": {
+          "accuracy": 0.75,
+          "correct": 30,
+          "questions": 40,
+          "verified": 30,
+          "verified_accuracy": 0.75
+        }
+      },
+      "three-three-sub": {
+        "control": {
+          "accuracy": 0.275,
+          "correct": 11,
+          "questions": 40,
+          "verified": 11,
+          "verified_accuracy": 0.275
+        },
+        "digit": {
+          "accuracy": 0.8,
+          "correct": 32,
+          "questions": 40,
+          "verified": 30,
+          "verified_accuracy": 0.75
+        },
+        "source": {
+          "accuracy": 0.025,
+          "correct": 1,
+          "questions": 40,
+          "verified": 1,
+          "verified_accuracy": 0.025
+        }
+      }
+    },
+    "by_template": {
+      "compute": {
+        "control": {
+          "accuracy": 0.59375,
+          "correct": 57,
+          "questions": 96,
+          "verified": 57,
+          "verified_accuracy": 0.59375
+        },
+        "digit": {
+          "accuracy": 0.7916666666666666,
+          "correct": 76,
+          "questions": 96,
+          "verified": 76,
+          "verified_accuracy": 0.7916666666666666
+        },
+        "source": {
+          "accuracy": 0.6041666666666666,
+          "correct": 58,
+          "questions": 96,
+          "verified": 58,
+          "verified_accuracy": 0.6041666666666666
+        }
+      },
+      "instruction": {
+        "control": {
+          "accuracy": 0.6145833333333334,
+          "correct": 59,
+          "questions": 96,
+          "verified": 59,
+          "verified_accuracy": 0.6145833333333334
+        },
+        "digit": {
+          "accuracy": 0.8020833333333334,
+          "correct": 77,
+          "questions": 96,
+          "verified": 77,
+          "verified_accuracy": 0.8020833333333334
+        },
+        "source": {
+          "accuracy": 0.6041666666666666,
+          "correct": 58,
+          "questions": 96,
+          "verified": 58,
+          "verified_accuracy": 0.6041666666666666
+        }
+      },
+      "r1": {
+        "control": {
+          "accuracy": 0.6354166666666666,
+          "correct": 61,
+          "questions": 96,
+          "verified": 61,
+          "verified_accuracy": 0.6354166666666666
+        },
+        "digit": {
+          "accuracy": 0.78125,
+          "correct": 75,
+          "questions": 96,
+          "verified": 75,
+          "verified_accuracy": 0.78125
+        },
+        "source": {
+          "accuracy": 0.6354166666666666,
+          "correct": 61,
+          "questions": 96,
+          "verified": 61,
+          "verified_accuracy": 0.6354166666666666
+        }
+      },
+      "symbolic": {
+        "control": {
+          "accuracy": 0.6145833333333334,
+          "correct": 59,
+          "questions": 96,
+          "verified": 59,
+          "verified_accuracy": 0.6145833333333334
+        },
+        "digit": {
+          "accuracy": 0.7604166666666666,
+          "correct": 73,
+          "questions": 96,
+          "verified": 73,
+          "verified_accuracy": 0.7604166666666666
+        },
+        "source": {
+          "accuracy": 0.6458333333333334,
+          "correct": 62,
+          "questions": 96,
+          "verified": 62,
+          "verified_accuracy": 0.6458333333333334
+        }
+      },
+      "unseen_wording": {
+        "control": {
+          "accuracy": 0.4375,
+          "correct": 42,
+          "questions": 96,
+          "verified": 40,
+          "verified_accuracy": 0.4166666666666667
+        },
+        "digit": {
+          "accuracy": 0.3229166666666667,
+          "correct": 31,
+          "questions": 96,
+          "verified": 26,
+          "verified_accuracy": 0.2708333333333333
+        },
+        "source": {
+          "accuracy": 0.40625,
+          "correct": 39,
+          "questions": 96,
+          "verified": 38,
+          "verified_accuracy": 0.3958333333333333
+        }
+      }
+    },
+    "gate": {
+      "control": {
+        "accuracy": 0.5791666666666667,
+        "correct": 278,
+        "questions": 480,
+        "verified": 276,
+        "verified_accuracy": 0.575
+      },
+      "digit": {
+        "accuracy": 0.6916666666666667,
+        "correct": 332,
+        "questions": 480,
+        "verified": 327,
+        "verified_accuracy": 0.68125
+      },
+      "source": {
+        "accuracy": 0.5791666666666667,
+        "correct": 278,
+        "questions": 480,
+        "verified": 277,
+        "verified_accuracy": 0.5770833333333333
+      }
+    },
+    "offset_gate": {
+      "control": {
+        "accuracy": 0.4609375,
+        "correct": 59,
+        "questions": 128,
+        "verified": 59,
+        "verified_accuracy": 0.4609375
+      },
+      "digit": {
+        "accuracy": 0.9609375,
+        "correct": 123,
+        "questions": 128,
+        "verified": 122,
+        "verified_accuracy": 0.953125
+      },
+      "source": {
+        "accuracy": 0.4765625,
+        "correct": 61,
+        "questions": 128,
+        "verified": 61,
+        "verified_accuracy": 0.4765625
+      }
+    }
+  },
+  "timezone": "Asia/Bangkok",
+  "training_costs": {
+    "control": {
+      "precision": "float16",
+      "run_elapsed_seconds": 1106.594192,
+      "selected_step": 2000,
+      "target_tokens": 1708235,
+      "updates": 2000
+    },
+    "digit": {
+      "precision": "float16",
+      "run_elapsed_seconds": 1493.699335,
+      "selected_step": 2000,
+      "target_tokens": 4533104,
+      "updates": 2000
+    }
+  }
+}

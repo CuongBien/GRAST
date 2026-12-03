@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "category": "digit_subtraction_gain",
+      "control_correct": false,
+      "control_output": "R1 = 197 - 45 = 142.</think><final>142</final><eos>",
+      "digit_correct": true,
+      "digit_output": "S = +; H = 197; L = 45.\nB1 = 0; U = 7 - 5 - 0 = 2.\nB2 = 0; T = 9 - 4 - 0 = 5.\nC = 1 - 0 - 0 = 1.\nDigits = 1 5 2; V = 152.\nR1 = 197 - 45 = 152.</think><final>152</final><eos>",
+      "prompt": "R1 is the difference of 197 and 45. What is R1? Give only the numeric answer.",
+      "question_id": "repair-acab6995c0a4a7b9aa8cf2adb76a38e1edcc3a4d17e29c7424142af1ee5f8799",
+      "reference": "152"
+    },
+    {
+      "category": "digit_three_digit_gain",
+      "control_correct": false,
+      "control_output": "R1 = 180 - 159 = 31.</think><final>31</final><eos>",
+      "digit_correct": true,
+      "digit_output": "S = +; H = 180; L = 159.\nB1 = 1; U = 10 - 9 - 0 = 1.\nB2 = 0; T = 8 - 5 - 1 = 2.\nC = 1 - 1 - 0 = 0.\nDigits = 0 2 1; V = 21.\nR1 = 180 - 159 = 21.</think><final>21</final><eos>",
+      "prompt": "R1 is the difference of 180 and 159. What is R1? Give only the numeric answer.",
+      "question_id": "repair-754c5dbd0b2f5a8b30f1bcf9c393d0526b472533afc4c2b5444a499265e692b4",
+      "reference": "21"
+    },
+    {
+      "category": "control_addition_retention",
+      "control_correct": true,
+      "control_output": "R1 = 75 + 168 = 243.</think><final>243</final><eos>",
+      "digit_correct": false,
+      "digit_output": "R1 = 75 + 168 = 233.</think><final>233</final><eos>",
+      "prompt": "R1 is the sum of 75 and 168. What is R1? Give only the numeric answer.",
+      "question_id": "repair-2a72265dd0148d1ae78b132380c8e1382f1fd889e16e02b03f31a9881bc3fb8d",
+      "reference": "243"
+    },
+    {
+      "category": "control_unseen_wording",
+      "control_correct": true,
+      "control_output": "R1 = 30 + 30 = 60.</think><final>60</final><eos>",
+      "digit_correct": false,
+      "digit_output": "R1 = 3 + 30 = 43.</think><final>43</final><eos>",
+      "prompt": "Find the sum: the first number is 30 and the second number is 30.",
+      "question_id": "repair-6198445def7455516383370117db54accce5d84eb28ca2a268ee37d892b8c158",
+      "reference": "60"
+    }
+  ],
+  "scope": "curated_development_examples_not_policy_inputs"
+}
