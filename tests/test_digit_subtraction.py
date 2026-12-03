@@ -163,7 +163,7 @@ def test_resume_is_exact_and_no_gate_before_fixed_budget(digit_inputs):
     assert report["status"] == "controlled_stop" and not report["gate_evaluated"]
     assert not (stopped / "artifacts/gate_report.json").exists()
     resumed = runner.run(**digit_inputs, resume=stopped / "checkpoints/latest.pt")
-    _same(
+    assert _same(
         torch.load(full / "checkpoints/latest.pt", weights_only=True),
         torch.load(resumed / "checkpoints/latest.pt", weights_only=True),
     )

@@ -18,7 +18,9 @@ def cell(kind, source):
     }
 
 
-def build(platform, kit_sha, manifest_sha):
+def build(platform, kit_sha, manifest_sha, arm="digit"):
+    if platform not in ("colab", "kaggle") or arm not in ("digit", "control"):
+        raise ValueError("Expected Colab/Kaggle and digit/control")
     intro = """
 # GRAST digit subtraction - fixed 2,000-update development experiment
 
@@ -66,6 +68,42 @@ def sha(path):
             h.update(block)
     return h.hexdigest()
 """.replace("__KIT_SHA__", kit_sha).replace("__MANIFEST_SHA__", manifest_sha)
+    if arm == "control":
+        intro = """
+# GRAST matched control - fixed 2,000 updates, FP16
+
+Run this notebook separately from the completed digit arm. Reuse the SAME
+`grast-digit-subtraction-v1.zip` or existing private Kaggle input. Its source is
+arithmetic-repair selected-2000 (SHA starts `821e4547`), not the new digit model.
+Do not upload digit-selected weights as the source or resume a digit checkpoint.
+
+This control keeps one-line reasoning for whole problems. It shares the same
+6,144 whole questions, 400 unique atomic digit cells, 8,192 virtual training slots,
+seed 42, optimizer schedule, selection and final gates with the digit arm.
+Atomic slots occupy 25%; equal updates do not imply equal target tokens or compute.
+
+Prefer one Tesla T4 and keep FP16, matching the completed digit run. Both arms
+evaluate with greedy FP32. Any hardware/runtime differences must be recorded.
+Outputs are separated under `control/`; logs always stream to this notebook.
+
+Start with `SMOKE_ONLY=True`, `RESUME=''`. After the two-update check, set
+`SMOKE_ONLY=False`, paste this CONTROL run's printed `checkpoints/latest.pt` into
+`RESUME`, and rerun the training cell. Keep the original 2,000-update schedule.
+Do not rerun setup when resuming: it resets these settings.
+
+Selection uses 96 known development questions; gates run only after the full
+budget and never choose the checkpoint or extend training. Those gates have
+already been observed for the digit arm. No reserved confidence evaluation or
+threshold fitting is performed. Read `docs/digit_subtraction_control.md`.
+"""
+        setup = (
+            setup.replace("ARM = 'digit'", "ARM = 'control'")
+            .replace("# 'digit' or optional 'control'", "# fixed matched-control arm")
+            .replace(
+                "PRECISION = None                  # auto BF16 on Ampere+, FP16 on T4",
+                "PRECISION = 'float16'             # match the completed digit arm",
+            )
+        )
     if platform == "colab":
         acquire = """
 from google.colab import drive, files
@@ -198,6 +236,11 @@ print('Full checkpoint:', RUN_PATH / 'checkpoints/latest.pt', flush=True)
 print('For the full run: set SMOKE_ONLY=False and RESUME to that path; rerun this cell.',
       flush=True)
 """
+    if arm == "control":
+        train = (
+            "if ARM != 'control' or PRECISION != 'float16':\n"
+            "    raise ValueError('Matched control requires ARM=control and FP16.')\n"
+        ) + train
     export = """
 EXPORT = OUTPUT_ROOT.parent / 'export'
 EXPORT.mkdir(exist_ok=True)
@@ -251,8 +294,9 @@ if report['status'] != 'completed':
         "nbformat_minor": 5,
     }
     for i, c in enumerate(notebook["cells"]):
-        c["id"] = f"digit-{platform}-{i}"
-    path = ROOT / "notebooks" / f"digit_subtraction_{platform}.ipynb"
+        c["id"] = f"digit-{platform}-{i}" if arm == "digit" else f"control-{platform}-{i}"
+    stem = "digit_subtraction" if arm == "digit" else "digit_subtraction_control"
+    path = ROOT / "notebooks" / f"{stem}_{platform}.ipynb"
     path.write_text(json.dumps(notebook, indent=2) + "\n", encoding="utf-8", newline="\n")
     subprocess.run([sys.executable, "-m", "ruff", "format", "--no-cache", str(path)], check=True)
     subprocess.run(
@@ -266,6 +310,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--kit-sha", required=True)
     parser.add_argument("--manifest-sha", required=True)
+    parser.add_argument("--arm", choices=("digit", "control"), default="digit")
     args = parser.parse_args()
     for p in ("colab", "kaggle"):
-        print(build(p, args.kit_sha, args.manifest_sha))
+        print(build(p, args.kit_sha, args.manifest_sha, args.arm))

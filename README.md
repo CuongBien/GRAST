@@ -119,6 +119,8 @@ with a fixed 2,000-update Colab/Kaggle handoff. Its
 on the old development gate and 123/128 on fresh structured subtraction probes.
 Addition retention and unseen-wording transfer remain weaknesses; the per-regime
 screen still fails. These results do not replace the frozen confidence bank.
+The [matched-control handoff](docs/digit_subtraction_control.md) supplies dedicated
+Colab/Kaggle notebooks that reuse the original kit with one-line supervision and FP16.
 
 For the original bounded RNG/environment acceptance:
 

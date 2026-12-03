@@ -1,0 +1,115 @@
+{
+  "actual_cloud_run": false,
+  "baseline_commit": "306fd28",
+  "branch": "feat/digit-subtraction-control",
+  "dataset_fingerprint": "b5b41cadea6e70d302eea2e1b5ff5bad215335f240e97e453ea1b72d78522491",
+  "date": "2026-12-04",
+  "full_control_training": false,
+  "github_push_or_merge": false,
+  "implementation_package_fingerprint": "b52e3cea9629525a7914f6bcac07a5d4131a2470e7f9e4bb195c34267ed61b54",
+  "kit_reused_unchanged": {
+    "bytes": 188742331,
+    "contains_weights": true,
+    "dataset_fingerprint": "b5b41cadea6e70d302eea2e1b5ff5bad215335f240e97e453ea1b72d78522491",
+    "path": "dist\\grast-digit-subtraction-v1.zip",
+    "publication": "local_training_handoff_only",
+    "sha256": "0a359b82941ada8873203c9c20d8045c0907b1a2de26a248a6d8fd55780c1b92",
+    "source_commit": "bca3e7989449352329c234a0ad54744900738311"
+  },
+  "limitations": [
+    "Tiny notebook integration checks used four updates and existing local dependencies.",
+    "No complete cloud control result or control-versus-digit efficacy estimate yet."
+  ],
+  "main_commit": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "matched_control_was_specified_before_digit_results": true,
+  "matched_training": {
+    "arm": "control",
+    "atomic_slot_fraction": 0.25,
+    "equal_updates_not_equal_token_compute_budget": true,
+    "offset_gate_questions": 128,
+    "old_gate_questions": 480,
+    "precision": "float16",
+    "same_source_questions_seed_schedule_selection_and_gates": true,
+    "seed": 42,
+    "selection_questions": 96,
+    "successful_updates": 2000,
+    "unique_atomic_cells": 400,
+    "virtual_rows": 8192,
+    "whole_examples": 6144,
+    "whole_subtraction_supervision": "one_line"
+  },
+  "notebook_interfaces": {
+    "actual_cloud_run": false,
+    "equality_checks_explicitly_asserted_after_run": true,
+    "installed_package": "D:\\GRAST\\artifacts\\digit-subtraction-v1\\wheel-install\\llm_scratch\\__init__.py",
+    "limitation": "Existing local dependencies; acquisition/install/download cells inspected only.",
+    "notebooks": {
+      "colab": {
+        "cloud_acquire_install_download_cells_not_executed": true,
+        "code_cells_compiled": 7,
+        "model": "D:\\GRAST\\artifacts\\digit-subtraction-v1\\control-handoff-20261204\\notebook-interface\\colab\\control\\export\\digit-control-selected_model.pt",
+        "outputs_cleared": true,
+        "summary": "D:\\GRAST\\artifacts\\digit-subtraction-v1\\control-handoff-20261204\\notebook-interface\\colab\\control\\export\\digit-control-summary.zip",
+        "tiny_budget": 4,
+        "tiny_local_cuda_smoke_resume_export": true
+      },
+      "kaggle": {
+        "cloud_acquire_install_download_cells_not_executed": true,
+        "code_cells_compiled": 7,
+        "model": "D:\\GRAST\\artifacts\\digit-subtraction-v1\\control-handoff-20261204\\notebook-interface\\kaggle\\control\\export\\digit-control-selected_model.pt",
+        "outputs_cleared": true,
+        "summary": "D:\\GRAST\\artifacts\\digit-subtraction-v1\\control-handoff-20261204\\notebook-interface\\kaggle\\control\\export\\digit-control-summary.zip",
+        "tiny_budget": 4,
+        "tiny_local_cuda_smoke_resume_export": true
+      }
+    },
+    "tiny_control_cuda_fp16_continuous_vs_resumed_exact": true
+  },
+  "notebook_pins": {
+    "kit_sha256": "0a359b82941ada8873203c9c20d8045c0907b1a2de26a248a6d8fd55780c1b92",
+    "manifest_sha256": "f2b2f0c726d1026a286fdfd670b3797dc36842ba53e430666af1e0192e59ce04"
+  },
+  "notebooks": {
+    "notebooks\\digit_subtraction_control_colab.ipynb": "1895f814150b5106a137edb76d529a7261b113de9144c4440b192f1797755747",
+    "notebooks\\digit_subtraction_control_kaggle.ipynb": "ace559d77900f3d13868c745728afe3be75d6a0b4b817e1cdada5baf0a03f573"
+  },
+  "original_protocol": "experiments/digit_subtraction_protocol_20261202.json",
+  "original_protocol_sha256": "fe0029cfe298fca043d814c50983b5bec5ea90303735a09e91ef4db6d9a0e1a4",
+  "production_smoke": {
+    "amp_skips": 0,
+    "attempts": 2,
+    "console_sha256": "b07b63c60c0f5b824b8cd79000369a13cff586e3ccd11a1e3ade563d51f447e1",
+    "full_checkpoint_saved": true,
+    "gate_evaluated": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "initial_selection_correct": 55,
+    "initial_selection_questions": 96,
+    "installed_original_wheel_used": true,
+    "parameters": 46148096,
+    "precision": "float16",
+    "report_sha256": "8981c8f0148e3636193e622ffca5986db33eeafaaca0a653c60d98a3a81fe4c4",
+    "run_directory": "artifacts\\digit-subtraction-v1\\control-handoff-20261204\\production-smoke\\20261203T180634270397Z-digit-subtraction-v1-seed42-62761be1",
+    "updates": 2
+  },
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "source_checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+  "status": "control_training_handoff_verified_cloud_run_pending",
+  "tests": {
+    "corrected_arithmetic_and_digit_resume_comparisons_passed": true,
+    "earlier_full_regression_suite_not_rerun": true,
+    "final_notebook_checks": {
+      "log_sha256": "c91ef28a99de736def8608efb03d3fadf0b4f1ad5108acdf946361dc8faa188a",
+      "passed": 4,
+      "seconds": 1.68
+    },
+    "focused_passed": 23,
+    "log_sha256": "fcfed3defd8a995f28ac574a0519fc432afa9cda0c528ab1b722e87e29718ff0",
+    "original_digit_notebooks_rebuilt_byte_exact": true,
+    "seconds": 23.81,
+    "two_prior_resume_tests_now_assert_comparator_result": true,
+    "wrong_arm_or_precision_rejected": true
+  },
+  "threshold_fitting": false,
+  "timezone": "Asia/Bangkok"
+}

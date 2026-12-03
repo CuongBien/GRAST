@@ -194,7 +194,7 @@ def test_checkpoint_resume_matches_continuous_and_gate_waits_for_budget(repair_i
     resumed = runner.run(**repair_inputs, resume=stopped / "checkpoints/latest.pt")
     a = torch.load(full / "checkpoints/latest.pt", weights_only=True)
     b = torch.load(resumed / "checkpoints/latest.pt", weights_only=True)
-    _same(a, b)
+    assert _same(a, b)
     report = json.loads((resumed / "artifacts/repair_report.json").read_text())
     assert report["status"] == "completed" and report["gate_evaluated"]
     generated = json.loads((resumed / "artifacts/generated_selection.json").read_text())
