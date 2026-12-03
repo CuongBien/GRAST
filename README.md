@@ -114,7 +114,11 @@ exact train fit and failures on new common-offset/tens-position probes; no extra
 training is included in that diagnostic phase.
 The next [digit-subtraction experiment](docs/digit_subtraction.md) prepares explicit
 column supervision, atomic borrow tasks and an identical-question one-line control,
-with a fixed 2,000-update Colab/Kaggle handoff. Its training effect is not yet known.
+with a fixed 2,000-update Colab/Kaggle handoff. Its
+[completed result review](docs/digit_subtraction_completed.md) records 332/480
+on the old development gate and 123/128 on fresh structured subtraction probes.
+Addition retention and unseen-wording transfer remain weaknesses; the per-regime
+screen still fails. These results do not replace the frozen confidence bank.
 
 For the original bounded RNG/environment acceptance:
 

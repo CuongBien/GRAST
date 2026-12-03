@@ -1,5 +1,9 @@
 # Digit subtraction v1: training handoff
 
+The user has completed the digit arm; see the
+[completed result review](digit_subtraction_completed.md). The protocol below
+preserves the original handoff and does not incorporate the gate outcomes.
+
 This is the next development experiment after the [subtraction diagnosis](subtraction_diagnosis.md).
 The repaired model memorized the sampled training equations but failed many new
 three-digit subtraction problems. Operand copying and units were mostly correct;
