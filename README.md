@@ -125,6 +125,9 @@ Its [completed comparison](docs/digit_subtraction_matched_control.md) records
 278/480 old-gate and 59/128 offset answers for control. Digit performs better on
 structured subtraction with 2.65 times the target tokens; both arms still fail
 the full regime screen.
+The next [balanced arithmetic handoff](docs/balanced_arithmetic.md) adds column
+addition, balances target tokens across operations and separates fresh evaluation
+facts and new held-out wording forms. Its training effect is not yet known.
 
 For the original bounded RNG/environment acceptance:
 
