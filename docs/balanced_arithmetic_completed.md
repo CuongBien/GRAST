@@ -212,3 +212,8 @@ observed held-out forms would make them training forms; a new claim of generaliz
 would need new facts/forms and a separately frozen protocol. No additional training,
 confidence calibration, reserved-cohort evaluation, paper/bank rewrite, cloud job,
 GitHub push or merge is performed during this review.
+
+The subsequent [controlled prompt-binding diagnosis](prompt_binding_diagnosis.md)
+tests equivalent questions on this unchanged checkpoint and prepares explicit
+operator/operand-role target examples. Its development findings are separate from
+the frozen gate results above.

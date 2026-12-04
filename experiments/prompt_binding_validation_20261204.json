@@ -1,0 +1,53 @@
+{
+  "branch": "feat/prompt-binding-diagnosis",
+  "cached_controls": 96,
+  "cached_replay_exact": 8,
+  "checkpoint_sha256": "89694332684f5d273e1a64346f1e732aff1554d13749b59e7731d466f96c7add",
+  "console_sha256": "e93410f685d12c4b2369eda069b34fec57a340efad15f3e75fb8092843cd8c6a",
+  "curated_cases": {
+    "path": "experiments/prompt_binding_cases_20261204.json",
+    "sha256": "7fb70ac9b2412d6a5b0f421de3a5a05fdd73e55221a1c8195e593462a98a9702"
+  },
+  "date": "2026-12-04",
+  "draft_target_examples": {
+    "diagnostic_gate_groups_used": false,
+    "examples": 48,
+    "interpretation_is_model_generated_target": true,
+    "labels_prompt_masked": true,
+    "maximum_frame_tokens": 229,
+    "parent_training_groups": 6,
+    "path": "experiments/operator_binding_target_draft_20261204.json",
+    "sha256": "f64fce62f0fd5a8031edafe80813c799f65c6013535ee008730eef9e3111e0a9",
+    "status": "examples_not_full_training_protocol"
+  },
+  "github_push_or_merge": false,
+  "implementation_package_fingerprint": "1f8aa4040ab4ebc87819abcccebb2b21ebc19a6d831ee0b8acd6e891aad31b02",
+  "main_commit": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "new_completions": 296,
+  "new_generated_tokens": 46954,
+  "new_training": false,
+  "plan_fingerprint": "fd88d64aa33df4f235e1552fe6d1847c2beeed2a13fd5d71e0766828369bb4c1",
+  "plan_regenerated_byte_exact": true,
+  "predictions_rescored": 384,
+  "protocol_commit": "75fb682534968fc90155cd986869768f067c6325",
+  "question_only_schema_and_prefix_hashes_verified": true,
+  "reserved_confidence_payloads_opened": false,
+  "result": {
+    "path": "experiments/prompt_binding_diagnosis_20261204.json",
+    "sha256": "f04326a3069377c2a2315880077c7ea8e46cefe815259c70e648c7b40e6ed153"
+  },
+  "schema_version": 1,
+  "status": "bounded_prompt_diagnosis_verified",
+  "tests": {
+    "full_training_suite_rerun": false,
+    "log_sha256": "b12d33d3c84d324ea2cb8cc7128ee11dad846389031c1d8d1a36841811b2a723",
+    "passed": 10,
+    "seconds": 2.16
+  },
+  "threshold_fitting": false,
+  "timezone": "Asia/Bangkok",
+  "verification_regenerated_byte_exact": true,
+  "weights_unchanged": true,
+  "wp11_freeze_tag_commit": "06f06404734af09411f45d4d6f69ae7cb49ac92a",
+  "wp11_freeze_tag_object": "5eb1f54adf2d052a30a3033e2b99d19c14775c66"
+}

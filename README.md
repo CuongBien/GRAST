@@ -131,6 +131,9 @@ facts and new held-out wording forms. The
 [completed review](docs/balanced_arithmetic_completed.md) records 126/384 -> 210/384
 on that new gate, but only 39/192 correct on its held-out forms. The selected
 checkpoint is step 800 under the frozen weakest-group rank; the joint screen fails.
+The [controlled prompt-binding diagnosis](docs/prompt_binding_diagnosis.md) then
+isolates operator-wording sensitivity and subtraction operand reversal when labeled
+fields move. It prepares an interpretation-target draft; no new training is included.
 
 For the original bounded RNG/environment acceptance:
 

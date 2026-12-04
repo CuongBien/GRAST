@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-04",
+  "diagnostic_gate_groups_used_for_training_examples": false,
+  "examples": [
+    {
+      "field_order": "lr",
+      "frame_tokens": 225,
+      "logical_operands": [
+        39,
+        88
+      ],
+      "model_target_final": "127",
+      "model_target_reasoning": "Op = +; A = 39; B = 88.\nS = +; H = 39; L = 88.\nC1 = 1; U = 9 + 8 + 0 = 17; D1 = 7.\nC2 = 1; T = 3 + 8 + 1 = 12; D2 = 2.\nC = 0 + 0 + 1 = 1.\nDigits = 1 2 7; V = 127.\nR1 = 39 + 88 = 127.",
+      "operator": "+",
+      "prompt": "Left operand: 39; right operand: 88; operation: addition. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 225,
+      "logical_operands": [
+        39,
+        88
+      ],
+      "model_target_final": "127",
+      "model_target_reasoning": "Op = +; A = 39; B = 88.\nS = +; H = 39; L = 88.\nC1 = 1; U = 9 + 8 + 0 = 17; D1 = 7.\nC2 = 1; T = 3 + 8 + 1 = 12; D2 = 2.\nC = 0 + 0 + 1 = 1.\nDigits = 1 2 7; V = 127.\nR1 = 39 + 88 = 127.",
+      "operator": "+",
+      "prompt": "right operand: 88; Left operand: 39; operation: addition. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 208,
+      "logical_operands": [
+        39,
+        88
+      ],
+      "model_target_final": "-49",
+      "model_target_reasoning": "Op = -; A = 39; B = 88.\nS = -; H = 88; L = 39.\nB1 = 1; U = 18 - 9 - 0 = 9.\nB2 = 0; T = 8 - 3 - 1 = 4.\nC = 0 - 0 - 0 = 0.\nDigits = 0 4 9; V = 49.\nR1 = 39 - 88 = -49.",
+      "operator": "-",
+      "prompt": "Left operand: 39; right operand: 88; operation: subtraction. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 208,
+      "logical_operands": [
+        39,
+        88
+      ],
+      "model_target_final": "-49",
+      "model_target_reasoning": "Op = -; A = 39; B = 88.\nS = -; H = 88; L = 39.\nB1 = 1; U = 18 - 9 - 0 = 9.\nB2 = 0; T = 8 - 3 - 1 = 4.\nC = 0 - 0 - 0 = 0.\nDigits = 0 4 9; V = 49.\nR1 = 39 - 88 = -49.",
+      "operator": "-",
+      "prompt": "right operand: 88; Left operand: 39; operation: subtraction. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 225,
+      "logical_operands": [
+        88,
+        39
+      ],
+      "model_target_final": "127",
+      "model_target_reasoning": "Op = +; A = 88; B = 39.\nS = +; H = 88; L = 39.\nC1 = 1; U = 8 + 9 + 0 = 17; D1 = 7.\nC2 = 1; T = 8 + 3 + 1 = 12; D2 = 2.\nC = 0 + 0 + 1 = 1.\nDigits = 1 2 7; V = 127.\nR1 = 88 + 39 = 127.",
+      "operator": "+",
+      "prompt": "Left operand: 88; right operand: 39; operation: addition. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 225,
+      "logical_operands": [
+        88,
+        39
+      ],
+      "model_target_final": "127",
+      "model_target_reasoning": "Op = +; A = 88; B = 39.\nS = +; H = 88; L = 39.\nC1 = 1; U = 8 + 9 + 0 = 17; D1 = 7.\nC2 = 1; T = 8 + 3 + 1 = 12; D2 = 2.\nC = 0 + 0 + 1 = 1.\nDigits = 1 2 7; V = 127.\nR1 = 88 + 39 = 127.",
+      "operator": "+",
+      "prompt": "right operand: 39; Left operand: 88; operation: addition. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 206,
+      "logical_operands": [
+        88,
+        39
+      ],
+      "model_target_final": "49",
+      "model_target_reasoning": "Op = -; A = 88; B = 39.\nS = +; H = 88; L = 39.\nB1 = 1; U = 18 - 9 - 0 = 9.\nB2 = 0; T = 8 - 3 - 1 = 4.\nC = 0 - 0 - 0 = 0.\nDigits = 0 4 9; V = 49.\nR1 = 88 - 39 = 49.",
+      "operator": "-",
+      "prompt": "Left operand: 88; right operand: 39; operation: subtraction. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 206,
+      "logical_operands": [
+        88,
+        39
+      ],
+      "model_target_final": "49",
+      "model_target_reasoning": "Op = -; A = 88; B = 39.\nS = +; H = 88; L = 39.\nB1 = 1; U = 18 - 9 - 0 = 9.\nB2 = 0; T = 8 - 3 - 1 = 4.\nC = 0 - 0 - 0 = 0.\nDigits = 0 4 9; V = 49.\nR1 = 88 - 39 = 49.",
+      "operator": "-",
+      "prompt": "right operand: 39; Left operand: 88; operation: subtraction. What is the result?",
+      "source_group": "pair-ec180052b64a04697aed62ba03775b7b3f1a39750e64f5897d913800e65cf15e",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 229,
+      "logical_operands": [
+        88,
+        197
+      ],
+      "model_target_final": "285",
+      "model_target_reasoning": "Op = +; A = 88; B = 197.\nS = +; H = 88; L = 197.\nC1 = 1; U = 8 + 7 + 0 = 15; D1 = 5.\nC2 = 1; T = 8 + 9 + 1 = 18; D2 = 8.\nC = 0 + 1 + 1 = 2.\nDigits = 2 8 5; V = 285.\nR1 = 88 + 197 = 285.",
+      "operator": "+",
+      "prompt": "Left operand: 88; right operand: 197; operation: addition. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 229,
+      "logical_operands": [
+        88,
+        197
+      ],
+      "model_target_final": "285",
+      "model_target_reasoning": "Op = +; A = 88; B = 197.\nS = +; H = 88; L = 197.\nC1 = 1; U = 8 + 7 + 0 = 15; D1 = 5.\nC2 = 1; T = 8 + 9 + 1 = 18; D2 = 8.\nC = 0 + 1 + 1 = 2.\nDigits = 2 8 5; V = 285.\nR1 = 88 + 197 = 285.",
+      "operator": "+",
+      "prompt": "right operand: 197; Left operand: 88; operation: addition. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 212,
+      "logical_operands": [
+        88,
+        197
+      ],
+      "model_target_final": "-109",
+      "model_target_reasoning": "Op = -; A = 88; B = 197.\nS = -; H = 197; L = 88.\nB1 = 1; U = 17 - 8 - 0 = 9.\nB2 = 0; T = 9 - 8 - 1 = 0.\nC = 1 - 0 - 0 = 1.\nDigits = 1 0 9; V = 109.\nR1 = 88 - 197 = -109.",
+      "operator": "-",
+      "prompt": "Left operand: 88; right operand: 197; operation: subtraction. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 212,
+      "logical_operands": [
+        88,
+        197
+      ],
+      "model_target_final": "-109",
+      "model_target_reasoning": "Op = -; A = 88; B = 197.\nS = -; H = 197; L = 88.\nB1 = 1; U = 17 - 8 - 0 = 9.\nB2 = 0; T = 9 - 8 - 1 = 0.\nC = 1 - 0 - 0 = 1.\nDigits = 1 0 9; V = 109.\nR1 = 88 - 197 = -109.",
+      "operator": "-",
+      "prompt": "right operand: 197; Left operand: 88; operation: subtraction. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 229,
+      "logical_operands": [
+        197,
+        88
+      ],
+      "model_target_final": "285",
+      "model_target_reasoning": "Op = +; A = 197; B = 88.\nS = +; H = 197; L = 88.\nC1 = 1; U = 7 + 8 + 0 = 15; D1 = 5.\nC2 = 1; T = 9 + 8 + 1 = 18; D2 = 8.\nC = 1 + 0 + 1 = 2.\nDigits = 2 8 5; V = 285.\nR1 = 197 + 88 = 285.",
+      "operator": "+",
+      "prompt": "Left operand: 197; right operand: 88; operation: addition. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 229,
+      "logical_operands": [
+        197,
+        88
+      ],
+      "model_target_final": "285",
+      "model_target_reasoning": "Op = +; A = 197; B = 88.\nS = +; H = 197; L = 88.\nC1 = 1; U = 7 + 8 + 0 = 15; D1 = 5.\nC2 = 1; T = 9 + 8 + 1 = 18; D2 = 8.\nC = 1 + 0 + 1 = 2.\nDigits = 2 8 5; V = 285.\nR1 = 197 + 88 = 285.",
+      "operator": "+",
+      "prompt": "right operand: 88; Left operand: 197; operation: addition. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 210,
+      "logical_operands": [
+        197,
+        88
+      ],
+      "model_target_final": "109",
+      "model_target_reasoning": "Op = -; A = 197; B = 88.\nS = +; H = 197; L = 88.\nB1 = 1; U = 17 - 8 - 0 = 9.\nB2 = 0; T = 9 - 8 - 1 = 0.\nC = 1 - 0 - 0 = 1.\nDigits = 1 0 9; V = 109.\nR1 = 197 - 88 = 109.",
+      "operator": "-",
+      "prompt": "Left operand: 197; right operand: 88; operation: subtraction. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 210,
+      "logical_operands": [
+        197,
+        88
+      ],
+      "model_target_final": "109",
+      "model_target_reasoning": "Op = -; A = 197; B = 88.\nS = +; H = 197; L = 88.\nB1 = 1; U = 17 - 8 - 0 = 9.\nB2 = 0; T = 9 - 8 - 1 = 0.\nC = 1 - 0 - 0 = 1.\nDigits = 1 0 9; V = 109.\nR1 = 197 - 88 = 109.",
+      "operator": "-",
+      "prompt": "right operand: 88; Left operand: 197; operation: subtraction. What is the result?",
+      "source_group": "pair-1f9cde9262f1afac01968a4f53dababd1a26570c121c4593262f1a8214848bc9",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 217,
+      "logical_operands": [
+        3,
+        79
+      ],
+      "model_target_final": "82",
+      "model_target_reasoning": "Op = +; A = 3; B = 79.\nS = +; H = 3; L = 79.\nC1 = 1; U = 3 + 9 + 0 = 12; D1 = 2.\nC2 = 0; T = 0 + 7 + 1 = 8; D2 = 8.\nC = 0 + 0 + 0 = 0.\nDigits = 0 8 2; V = 82.\nR1 = 3 + 79 = 82.",
+      "operator": "+",
+      "prompt": "Left operand: 3; right operand: 79; operation: addition. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 217,
+      "logical_operands": [
+        3,
+        79
+      ],
+      "model_target_final": "82",
+      "model_target_reasoning": "Op = +; A = 3; B = 79.\nS = +; H = 3; L = 79.\nC1 = 1; U = 3 + 9 + 0 = 12; D1 = 2.\nC2 = 0; T = 0 + 7 + 1 = 8; D2 = 8.\nC = 0 + 0 + 0 = 0.\nDigits = 0 8 2; V = 82.\nR1 = 3 + 79 = 82.",
+      "operator": "+",
+      "prompt": "right operand: 79; Left operand: 3; operation: addition. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 203,
+      "logical_operands": [
+        3,
+        79
+      ],
+      "model_target_final": "-76",
+      "model_target_reasoning": "Op = -; A = 3; B = 79.\nS = -; H = 79; L = 3.\nB1 = 0; U = 9 - 3 - 0 = 6.\nB2 = 0; T = 7 - 0 - 0 = 7.\nC = 0 - 0 - 0 = 0.\nDigits = 0 7 6; V = 76.\nR1 = 3 - 79 = -76.",
+      "operator": "-",
+      "prompt": "Left operand: 3; right operand: 79; operation: subtraction. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 203,
+      "logical_operands": [
+        3,
+        79
+      ],
+      "model_target_final": "-76",
+      "model_target_reasoning": "Op = -; A = 3; B = 79.\nS = -; H = 79; L = 3.\nB1 = 0; U = 9 - 3 - 0 = 6.\nB2 = 0; T = 7 - 0 - 0 = 7.\nC = 0 - 0 - 0 = 0.\nDigits = 0 7 6; V = 76.\nR1 = 3 - 79 = -76.",
+      "operator": "-",
+      "prompt": "right operand: 79; Left operand: 3; operation: subtraction. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 217,
+      "logical_operands": [
+        79,
+        3
+      ],
+      "model_target_final": "82",
+      "model_target_reasoning": "Op = +; A = 79; B = 3.\nS = +; H = 79; L = 3.\nC1 = 1; U = 9 + 3 + 0 = 12; D1 = 2.\nC2 = 0; T = 7 + 0 + 1 = 8; D2 = 8.\nC = 0 + 0 + 0 = 0.\nDigits = 0 8 2; V = 82.\nR1 = 79 + 3 = 82.",
+      "operator": "+",
+      "prompt": "Left operand: 79; right operand: 3; operation: addition. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 217,
+      "logical_operands": [
+        79,
+        3
+      ],
+      "model_target_final": "82",
+      "model_target_reasoning": "Op = +; A = 79; B = 3.\nS = +; H = 79; L = 3.\nC1 = 1; U = 9 + 3 + 0 = 12; D1 = 2.\nC2 = 0; T = 7 + 0 + 1 = 8; D2 = 8.\nC = 0 + 0 + 0 = 0.\nDigits = 0 8 2; V = 82.\nR1 = 79 + 3 = 82.",
+      "operator": "+",
+      "prompt": "right operand: 3; Left operand: 79; operation: addition. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 201,
+      "logical_operands": [
+        79,
+        3
+      ],
+      "model_target_final": "76",
+      "model_target_reasoning": "Op = -; A = 79; B = 3.\nS = +; H = 79; L = 3.\nB1 = 0; U = 9 - 3 - 0 = 6.\nB2 = 0; T = 7 - 0 - 0 = 7.\nC = 0 - 0 - 0 = 0.\nDigits = 0 7 6; V = 76.\nR1 = 79 - 3 = 76.",
+      "operator": "-",
+      "prompt": "Left operand: 79; right operand: 3; operation: subtraction. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 201,
+      "logical_operands": [
+        79,
+        3
+      ],
+      "model_target_final": "76",
+      "model_target_reasoning": "Op = -; A = 79; B = 3.\nS = +; H = 79; L = 3.\nB1 = 0; U = 9 - 3 - 0 = 6.\nB2 = 0; T = 7 - 0 - 0 = 7.\nC = 0 - 0 - 0 = 0.\nDigits = 0 7 6; V = 76.\nR1 = 79 - 3 = 76.",
+      "operator": "-",
+      "prompt": "right operand: 3; Left operand: 79; operation: subtraction. What is the result?",
+      "source_group": "pair-caeaf3f6ad9fdb88b8c8ced17de43b0557ec1323735e7bd0ed6484dcdb988ca3",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 220,
+      "logical_operands": [
+        17,
+        21
+      ],
+      "model_target_final": "38",
+      "model_target_reasoning": "Op = +; A = 17; B = 21.\nS = +; H = 17; L = 21.\nC1 = 0; U = 7 + 1 + 0 = 8; D1 = 8.\nC2 = 0; T = 1 + 2 + 0 = 3; D2 = 3.\nC = 0 + 0 + 0 = 0.\nDigits = 0 3 8; V = 38.\nR1 = 17 + 21 = 38.",
+      "operator": "+",
+      "prompt": "Left operand: 17; right operand: 21; operation: addition. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 220,
+      "logical_operands": [
+        17,
+        21
+      ],
+      "model_target_final": "38",
+      "model_target_reasoning": "Op = +; A = 17; B = 21.\nS = +; H = 17; L = 21.\nC1 = 0; U = 7 + 1 + 0 = 8; D1 = 8.\nC2 = 0; T = 1 + 2 + 0 = 3; D2 = 3.\nC = 0 + 0 + 0 = 0.\nDigits = 0 3 8; V = 38.\nR1 = 17 + 21 = 38.",
+      "operator": "+",
+      "prompt": "right operand: 21; Left operand: 17; operation: addition. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 205,
+      "logical_operands": [
+        17,
+        21
+      ],
+      "model_target_final": "-4",
+      "model_target_reasoning": "Op = -; A = 17; B = 21.\nS = -; H = 21; L = 17.\nB1 = 1; U = 11 - 7 - 0 = 4.\nB2 = 0; T = 2 - 1 - 1 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 4; V = 4.\nR1 = 17 - 21 = -4.",
+      "operator": "-",
+      "prompt": "Left operand: 17; right operand: 21; operation: subtraction. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 205,
+      "logical_operands": [
+        17,
+        21
+      ],
+      "model_target_final": "-4",
+      "model_target_reasoning": "Op = -; A = 17; B = 21.\nS = -; H = 21; L = 17.\nB1 = 1; U = 11 - 7 - 0 = 4.\nB2 = 0; T = 2 - 1 - 1 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 4; V = 4.\nR1 = 17 - 21 = -4.",
+      "operator": "-",
+      "prompt": "right operand: 21; Left operand: 17; operation: subtraction. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 220,
+      "logical_operands": [
+        21,
+        17
+      ],
+      "model_target_final": "38",
+      "model_target_reasoning": "Op = +; A = 21; B = 17.\nS = +; H = 21; L = 17.\nC1 = 0; U = 1 + 7 + 0 = 8; D1 = 8.\nC2 = 0; T = 2 + 1 + 0 = 3; D2 = 3.\nC = 0 + 0 + 0 = 0.\nDigits = 0 3 8; V = 38.\nR1 = 21 + 17 = 38.",
+      "operator": "+",
+      "prompt": "Left operand: 21; right operand: 17; operation: addition. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 220,
+      "logical_operands": [
+        21,
+        17
+      ],
+      "model_target_final": "38",
+      "model_target_reasoning": "Op = +; A = 21; B = 17.\nS = +; H = 21; L = 17.\nC1 = 0; U = 1 + 7 + 0 = 8; D1 = 8.\nC2 = 0; T = 2 + 1 + 0 = 3; D2 = 3.\nC = 0 + 0 + 0 = 0.\nDigits = 0 3 8; V = 38.\nR1 = 21 + 17 = 38.",
+      "operator": "+",
+      "prompt": "right operand: 17; Left operand: 21; operation: addition. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 203,
+      "logical_operands": [
+        21,
+        17
+      ],
+      "model_target_final": "4",
+      "model_target_reasoning": "Op = -; A = 21; B = 17.\nS = +; H = 21; L = 17.\nB1 = 1; U = 11 - 7 - 0 = 4.\nB2 = 0; T = 2 - 1 - 1 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 4; V = 4.\nR1 = 21 - 17 = 4.",
+      "operator": "-",
+      "prompt": "Left operand: 21; right operand: 17; operation: subtraction. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 203,
+      "logical_operands": [
+        21,
+        17
+      ],
+      "model_target_final": "4",
+      "model_target_reasoning": "Op = -; A = 21; B = 17.\nS = +; H = 21; L = 17.\nB1 = 1; U = 11 - 7 - 0 = 4.\nB2 = 0; T = 2 - 1 - 1 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 4; V = 4.\nR1 = 21 - 17 = 4.",
+      "operator": "-",
+      "prompt": "right operand: 17; Left operand: 21; operation: subtraction. What is the result?",
+      "source_group": "pair-8c94b315117d28059d5420509b09b3d8b42ba0419b95c2ce2d251bcd44e4c5d1",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 227,
+      "logical_operands": [
+        19,
+        150
+      ],
+      "model_target_final": "169",
+      "model_target_reasoning": "Op = +; A = 19; B = 150.\nS = +; H = 19; L = 150.\nC1 = 0; U = 9 + 0 + 0 = 9; D1 = 9.\nC2 = 0; T = 1 + 5 + 0 = 6; D2 = 6.\nC = 0 + 1 + 0 = 1.\nDigits = 1 6 9; V = 169.\nR1 = 19 + 150 = 169.",
+      "operator": "+",
+      "prompt": "Left operand: 19; right operand: 150; operation: addition. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 227,
+      "logical_operands": [
+        19,
+        150
+      ],
+      "model_target_final": "169",
+      "model_target_reasoning": "Op = +; A = 19; B = 150.\nS = +; H = 19; L = 150.\nC1 = 0; U = 9 + 0 + 0 = 9; D1 = 9.\nC2 = 0; T = 1 + 5 + 0 = 6; D2 = 6.\nC = 0 + 1 + 0 = 1.\nDigits = 1 6 9; V = 169.\nR1 = 19 + 150 = 169.",
+      "operator": "+",
+      "prompt": "right operand: 150; Left operand: 19; operation: addition. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 214,
+      "logical_operands": [
+        19,
+        150
+      ],
+      "model_target_final": "-131",
+      "model_target_reasoning": "Op = -; A = 19; B = 150.\nS = -; H = 150; L = 19.\nB1 = 1; U = 10 - 9 - 0 = 1.\nB2 = 0; T = 5 - 1 - 1 = 3.\nC = 1 - 0 - 0 = 1.\nDigits = 1 3 1; V = 131.\nR1 = 19 - 150 = -131.",
+      "operator": "-",
+      "prompt": "Left operand: 19; right operand: 150; operation: subtraction. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 214,
+      "logical_operands": [
+        19,
+        150
+      ],
+      "model_target_final": "-131",
+      "model_target_reasoning": "Op = -; A = 19; B = 150.\nS = -; H = 150; L = 19.\nB1 = 1; U = 10 - 9 - 0 = 1.\nB2 = 0; T = 5 - 1 - 1 = 3.\nC = 1 - 0 - 0 = 1.\nDigits = 1 3 1; V = 131.\nR1 = 19 - 150 = -131.",
+      "operator": "-",
+      "prompt": "right operand: 150; Left operand: 19; operation: subtraction. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 227,
+      "logical_operands": [
+        150,
+        19
+      ],
+      "model_target_final": "169",
+      "model_target_reasoning": "Op = +; A = 150; B = 19.\nS = +; H = 150; L = 19.\nC1 = 0; U = 0 + 9 + 0 = 9; D1 = 9.\nC2 = 0; T = 5 + 1 + 0 = 6; D2 = 6.\nC = 1 + 0 + 0 = 1.\nDigits = 1 6 9; V = 169.\nR1 = 150 + 19 = 169.",
+      "operator": "+",
+      "prompt": "Left operand: 150; right operand: 19; operation: addition. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 227,
+      "logical_operands": [
+        150,
+        19
+      ],
+      "model_target_final": "169",
+      "model_target_reasoning": "Op = +; A = 150; B = 19.\nS = +; H = 150; L = 19.\nC1 = 0; U = 0 + 9 + 0 = 9; D1 = 9.\nC2 = 0; T = 5 + 1 + 0 = 6; D2 = 6.\nC = 1 + 0 + 0 = 1.\nDigits = 1 6 9; V = 169.\nR1 = 150 + 19 = 169.",
+      "operator": "+",
+      "prompt": "right operand: 19; Left operand: 150; operation: addition. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 212,
+      "logical_operands": [
+        150,
+        19
+      ],
+      "model_target_final": "131",
+      "model_target_reasoning": "Op = -; A = 150; B = 19.\nS = +; H = 150; L = 19.\nB1 = 1; U = 10 - 9 - 0 = 1.\nB2 = 0; T = 5 - 1 - 1 = 3.\nC = 1 - 0 - 0 = 1.\nDigits = 1 3 1; V = 131.\nR1 = 150 - 19 = 131.",
+      "operator": "-",
+      "prompt": "Left operand: 150; right operand: 19; operation: subtraction. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 212,
+      "logical_operands": [
+        150,
+        19
+      ],
+      "model_target_final": "131",
+      "model_target_reasoning": "Op = -; A = 150; B = 19.\nS = +; H = 150; L = 19.\nB1 = 1; U = 10 - 9 - 0 = 1.\nB2 = 0; T = 5 - 1 - 1 = 3.\nC = 1 - 0 - 0 = 1.\nDigits = 1 3 1; V = 131.\nR1 = 150 - 19 = 131.",
+      "operator": "-",
+      "prompt": "right operand: 19; Left operand: 150; operation: subtraction. What is the result?",
+      "source_group": "pair-d9933206aa9cc03105e8ba8f2f1e5bc74cc03090a5a1e46e8384d9ab6e7db5ca",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 227,
+      "logical_operands": [
+        101,
+        125
+      ],
+      "model_target_final": "226",
+      "model_target_reasoning": "Op = +; A = 101; B = 125.\nS = +; H = 101; L = 125.\nC1 = 0; U = 1 + 5 + 0 = 6; D1 = 6.\nC2 = 0; T = 0 + 2 + 0 = 2; D2 = 2.\nC = 1 + 1 + 0 = 2.\nDigits = 2 2 6; V = 226.\nR1 = 101 + 125 = 226.",
+      "operator": "+",
+      "prompt": "Left operand: 101; right operand: 125; operation: addition. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 227,
+      "logical_operands": [
+        101,
+        125
+      ],
+      "model_target_final": "226",
+      "model_target_reasoning": "Op = +; A = 101; B = 125.\nS = +; H = 101; L = 125.\nC1 = 0; U = 1 + 5 + 0 = 6; D1 = 6.\nC2 = 0; T = 0 + 2 + 0 = 2; D2 = 2.\nC = 1 + 1 + 0 = 2.\nDigits = 2 2 6; V = 226.\nR1 = 101 + 125 = 226.",
+      "operator": "+",
+      "prompt": "right operand: 125; Left operand: 101; operation: addition. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 211,
+      "logical_operands": [
+        101,
+        125
+      ],
+      "model_target_final": "-24",
+      "model_target_reasoning": "Op = -; A = 101; B = 125.\nS = -; H = 125; L = 101.\nB1 = 0; U = 5 - 1 - 0 = 4.\nB2 = 0; T = 2 - 0 - 0 = 2.\nC = 1 - 1 - 0 = 0.\nDigits = 0 2 4; V = 24.\nR1 = 101 - 125 = -24.",
+      "operator": "-",
+      "prompt": "Left operand: 101; right operand: 125; operation: subtraction. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 211,
+      "logical_operands": [
+        101,
+        125
+      ],
+      "model_target_final": "-24",
+      "model_target_reasoning": "Op = -; A = 101; B = 125.\nS = -; H = 125; L = 101.\nB1 = 0; U = 5 - 1 - 0 = 4.\nB2 = 0; T = 2 - 0 - 0 = 2.\nC = 1 - 1 - 0 = 0.\nDigits = 0 2 4; V = 24.\nR1 = 101 - 125 = -24.",
+      "operator": "-",
+      "prompt": "right operand: 125; Left operand: 101; operation: subtraction. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 227,
+      "logical_operands": [
+        125,
+        101
+      ],
+      "model_target_final": "226",
+      "model_target_reasoning": "Op = +; A = 125; B = 101.\nS = +; H = 125; L = 101.\nC1 = 0; U = 5 + 1 + 0 = 6; D1 = 6.\nC2 = 0; T = 2 + 0 + 0 = 2; D2 = 2.\nC = 1 + 1 + 0 = 2.\nDigits = 2 2 6; V = 226.\nR1 = 125 + 101 = 226.",
+      "operator": "+",
+      "prompt": "Left operand: 125; right operand: 101; operation: addition. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 227,
+      "logical_operands": [
+        125,
+        101
+      ],
+      "model_target_final": "226",
+      "model_target_reasoning": "Op = +; A = 125; B = 101.\nS = +; H = 125; L = 101.\nC1 = 0; U = 5 + 1 + 0 = 6; D1 = 6.\nC2 = 0; T = 2 + 0 + 0 = 2; D2 = 2.\nC = 1 + 1 + 0 = 2.\nDigits = 2 2 6; V = 226.\nR1 = 125 + 101 = 226.",
+      "operator": "+",
+      "prompt": "right operand: 101; Left operand: 125; operation: addition. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "lr",
+      "frame_tokens": 209,
+      "logical_operands": [
+        125,
+        101
+      ],
+      "model_target_final": "24",
+      "model_target_reasoning": "Op = -; A = 125; B = 101.\nS = +; H = 125; L = 101.\nB1 = 0; U = 5 - 1 - 0 = 4.\nB2 = 0; T = 2 - 0 - 0 = 2.\nC = 1 - 1 - 0 = 0.\nDigits = 0 2 4; V = 24.\nR1 = 125 - 101 = 24.",
+      "operator": "-",
+      "prompt": "Left operand: 125; right operand: 101; operation: subtraction. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    },
+    {
+      "field_order": "rl",
+      "frame_tokens": 209,
+      "logical_operands": [
+        125,
+        101
+      ],
+      "model_target_final": "24",
+      "model_target_reasoning": "Op = -; A = 125; B = 101.\nS = +; H = 125; L = 101.\nB1 = 0; U = 5 - 1 - 0 = 4.\nB2 = 0; T = 2 - 0 - 0 = 2.\nC = 1 - 1 - 0 = 0.\nDigits = 0 2 4; V = 24.\nR1 = 125 - 101 = 24.",
+      "operator": "-",
+      "prompt": "right operand: 101; Left operand: 125; operation: subtraction. What is the result?",
+      "source_group": "pair-ba78b8f15a4770e7fa51a10e975d8097b03f194e3bc255148ad0248d83c7408b",
+      "source_partition": "parent_train"
+    }
+  ],
+  "interpretation_is_generated_target_not_inference_hint": true,
+  "max_sample_frame_tokens": 229,
+  "required_before_training": [
+    "Build and audit the full corpus and isolation manifest.",
+    "Freeze selection, new evaluation scope and budget before model generation.",
+    "Keep raw-question inference; do not prefill the correct operator or operands."
+  ],
+  "schema_version": 1,
+  "source_checkpoint_sha256": "89694332684f5d273e1a64346f1e732aff1554d13749b59e7731d466f96c7add",
+  "source_groups": 6,
+  "status": "target_contract_examples_not_a_training_protocol",
+  "training_executed": false
+}
