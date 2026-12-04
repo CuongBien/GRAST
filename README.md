@@ -127,7 +127,10 @@ structured subtraction with 2.65 times the target tokens; both arms still fail
 the full regime screen.
 The next [balanced arithmetic handoff](docs/balanced_arithmetic.md) adds column
 addition, balances target tokens across operations and separates fresh evaluation
-facts and new held-out wording forms. Its training effect is not yet known.
+facts and new held-out wording forms. The
+[completed review](docs/balanced_arithmetic_completed.md) records 126/384 -> 210/384
+on that new gate, but only 39/192 correct on its held-out forms. The selected
+checkpoint is step 800 under the frozen weakest-group rank; the joint screen fails.
 
 For the original bounded RNG/environment acceptance:
 

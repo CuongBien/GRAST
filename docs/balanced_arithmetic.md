@@ -1,5 +1,9 @@
 # Balanced arithmetic v1: training handoff
 
+The user has completed the run. See the
+[completed result review](balanced_arithmetic_completed.md). This original handoff
+and its frozen protocol remain unchanged by the gate outcomes.
+
 This combined repair experiment follows the
 [digit/control comparison](digit_subtraction_matched_control.md). It targets addition
 retention and wording transfer while retaining column subtraction. Its effectiveness
