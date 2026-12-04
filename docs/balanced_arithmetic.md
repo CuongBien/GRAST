@@ -69,6 +69,8 @@ all current atomic/intermediate whole-pair groups. Partitions are disjoint by th
 unordered pair, across operators, operand order and wording. Both operators can
 reuse a pair inside one partition. Subtraction directions are balanced within
 each fresh band/partition. No old gate is regenerated or used to choose weights.
+Fresh whole evaluation excludes equal operands, so zero-difference subtraction
+performance is not measured here.
 
 The small-small fresh pool has only **19 available non-equal pairs** after these
 exclusions; four are selected for selection and eight for the gate. Its scope is
@@ -147,6 +149,16 @@ Final dataset fingerprint:
 `35600531794d4b34b9cb9fb8573e7bbd73f9dfc33f6821f031c0360592e134c8`.
 Local test/smoke, bundle and notebook verification are recorded in
 `experiments/balanced_arithmetic_validation_20261204.json`.
+
+All **1,131 tests pass**. The real model completed two local FP16 updates with
+zero AMP skips and a complete checkpoint. Data regeneration is byte-identical.
+Both notebooks' smoke/resume/export cells pass with a tiny model on local CUDA
+FP16; resumed checkpoints match a continuous run exactly. The installed wheel
+verifies all 13 kit payloads. These reuse local dependencies and do not constitute
+an actual Colab/Kaggle run or a completed capability experiment.
+
+The kit is 188,841,658 bytes. SHA256:
+`0562e9ec8ff5952ddce631bf790b3b2a9d1a1caa62fe1510e5d6d8170bfd2a40`.
 
 The current package contains new experiment modules and has a new implementation
 fingerprint. Historical strict package-frozen audits must run from their original

@@ -1,0 +1,128 @@
+{
+  "actual_cloud_run": false,
+  "branch": "feat/balanced-arithmetic-curriculum",
+  "data": {
+    "byte_exact": true,
+    "files": 6,
+    "old_history_payloads_modified": false
+  },
+  "dataset_fingerprint": "35600531794d4b34b9cb9fb8573e7bbd73f9dfc33f6821f031c0360592e134c8",
+  "date": "2026-12-04",
+  "full_2000_update_training": false,
+  "github_push_or_merge": false,
+  "historical_source_and_archives_preserved": true,
+  "implementation_commit": "3b1402afb1297f1c638ccfa5bbc5a7cf7a29414b",
+  "implementation_package_fingerprint": "1f8aa4040ab4ebc87819abcccebb2b21ebc19a6d831ee0b8acd6e891aad31b02",
+  "installed_wheel": {
+    "implementation_sha256": "1f8aa4040ab4ebc87819abcccebb2b21ebc19a6d831ee0b8acd6e891aad31b02",
+    "kit": "D:\\GRAST\\artifacts\\balanced-arithmetic-v1\\verified-kit",
+    "module": "D:\\GRAST\\artifacts\\balanced-arithmetic-v1\\wheel-install\\llm_scratch\\__init__.py",
+    "payloads_verified": 13,
+    "source_commit": "3b1402afb1297f1c638ccfa5bbc5a7cf7a29414b",
+    "wheel_matches_kit": true
+  },
+  "kit": {
+    "bytes": 188841658,
+    "contains_weights": true,
+    "dataset_fingerprint": "35600531794d4b34b9cb9fb8573e7bbd73f9dfc33f6821f031c0360592e134c8",
+    "path": "dist\\grast-balanced-arithmetic-v1.zip",
+    "publication": "local_training_handoff_only",
+    "sha256": "0562e9ec8ff5952ddce631bf790b3b2a9d1a1caa62fe1510e5d6d8170bfd2a40",
+    "source_commit": "3b1402afb1297f1c638ccfa5bbc5a7cf7a29414b"
+  },
+  "limitations": [
+    "Existing local dependencies reused; cloud acquisition/install/download cells not run.",
+    "Known indexed fact groups excluded; earlier language/intermediate exposure uncertified.",
+    "Combined repair with changed learning rate/targets/prompts, not a single-factor or equal-compute ablation."
+  ],
+  "main_commit": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "notebook_interfaces": {
+    "actual_cloud_run": false,
+    "installed_package": "D:\\GRAST\\artifacts\\balanced-arithmetic-v1\\wheel-install\\llm_scratch\\__init__.py",
+    "limitation": "Existing local dependencies; cloud acquisition/install/download cells not executed.",
+    "notebooks": {
+      "colab": {
+        "code_cells_compiled": 7,
+        "exports_created": true,
+        "full_budget_has_gate": true,
+        "outputs_cleared": true,
+        "smoke_has_no_gate": true,
+        "tiny_budget": 4,
+        "tiny_cuda_fp16_continuous_vs_smoke_resume_exact": true
+      },
+      "kaggle": {
+        "code_cells_compiled": 7,
+        "exports_created": true,
+        "full_budget_has_gate": true,
+        "outputs_cleared": true,
+        "smoke_has_no_gate": true,
+        "tiny_budget": 4,
+        "tiny_cuda_fp16_continuous_vs_smoke_resume_exact": true
+      }
+    }
+  },
+  "notebook_pins": {
+    "kit_sha256": "0562e9ec8ff5952ddce631bf790b3b2a9d1a1caa62fe1510e5d6d8170bfd2a40",
+    "manifest_sha256": "80e3c6c573c32acb12400bdbd1c65646cff2cedfd4255ca409a93ddeb715eb63"
+  },
+  "notebooks": {
+    "notebooks\\balanced_arithmetic_colab.ipynb": "e4fff1dd4cac3e5b3d8b5fc5e08a6348c97acdbd8939b2e383b9efc4662c7c7d",
+    "notebooks\\balanced_arithmetic_kaggle.ipynb": "b70d3bc5b2d7d97776fe0c797ad46b16f61894ff49f27e5b989f0e9956bfbd32"
+  },
+  "production_gates_evaluated": false,
+  "production_smoke": {
+    "amp_skips": 0,
+    "attempts": 2,
+    "code_identity_verified_by_package_fingerprint": true,
+    "console_sha256": "b59a352674427e0b4c89badd30d47dc4d485d3c87c7df96ddbb6b15ffa307f36",
+    "cuda": "12.8",
+    "full_checkpoint_saved": true,
+    "gate_evaluated": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "initial_selection_correct": 46,
+    "initial_selection_not_comparable_to_old_cohort": true,
+    "initial_selection_only": true,
+    "initial_selection_questions": 96,
+    "losses": [
+      1.9311494979639285,
+      1.7929230389943627
+    ],
+    "not_an_improvement_claim": true,
+    "optimized_target_tokens": 8231,
+    "optimized_tokens_by_operator": {
+      "+": 5181,
+      "-": 3050
+    },
+    "parameters": 46148096,
+    "precision": "float16",
+    "report_sha256": "da390e1423c3888bdc808b7030e4f1b0a44a9c09e529e9fe87ff0010db699e0e",
+    "run_directory": "artifacts\\balanced-arithmetic-v1\\production-smoke\\20261204T074035719927Z-balanced-arithmetic-v1-seed42-6c4a1f70",
+    "source_code_committed_before_smoke": false,
+    "torch": "2.9.1+cu128",
+    "updates": 2
+  },
+  "protocol_sha256": "b289b388fc7470ee545b4825ba2672af7cb0675280408463e2f87343d2334953",
+  "protocol_written_before_production_model_evaluation": true,
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "source_checkpoint_sha256": "cce2f17510b7712c24f69d75769c5849d91bd0c75fcb15b0eecc9dfe451d9e47",
+  "status": "local_handoff_verified_full_training_pending",
+  "tests": {
+    "corrupt_bundle_and_unsafe_paths_rejected": true,
+    "focused_new_tests": {
+      "passed": 6,
+      "seconds": 29.16
+    },
+    "full_suite": {
+      "log_sha256": "864dbcf1790942bfa707431f94e09072653d15abd511f76c1831e03d6d0ae898",
+      "passed": 1131,
+      "seconds": 439.9
+    },
+    "ruff_check": "passed",
+    "ruff_format_check": "passed",
+    "tiny_cpu_exact_resume_asserted": true
+  },
+  "threshold_fitting": false,
+  "timezone": "Asia/Bangkok",
+  "wp11_freeze_tag_commit": "5eb1f54adf2d052a30a3033e2b99d19c14775c66"
+}
