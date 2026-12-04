@@ -1,0 +1,156 @@
+{
+  "actual_cloud_run": false,
+  "branch": "feat/operator-binding-repair",
+  "calibration_or_threshold_fitting": false,
+  "data_reproducibility": {
+    "byte_exact": true,
+    "count": 6,
+    "files": {
+      "digit_cells.jsonl": "2fe65f56555a4f4f3a03ce3a1c9e6b634c9d2a2591d769202aa723a1771b9151",
+      "gate.jsonl": "91076a7b7ac16494bc3e7ced46b613a415ea89451766e980d267324e25841fc4",
+      "manifest.json": "a15f469fbf3384264bec7a34852cc92f346297b814ca853ab8bda82f1120dc5d",
+      "offset_gate.jsonl": "835d36cafe1ac76f576dd2add286040d796fb990466d1ce5076f682e03313124",
+      "selection.jsonl": "3893cf9342f76f2facb6e9d0d3ed511afad76e0f63cc27bac63d60a156628101",
+      "train.jsonl": "ef79fd349bad96df8805e5b4e534259c30c98e791aa77be97e40388c7e2bdacb"
+    }
+  },
+  "dataset_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+  "date": "2026-12-05",
+  "full_2000_update_training": false,
+  "github_push_or_merge": false,
+  "implementation_commit": "7562e51f6e912fc0f74df832dccc772ff5f8c386",
+  "implementation_package_fingerprint": "8cf0a44fef5c9e0f667febfef92f3923f3133a5282dce856e1f6c045604d707d",
+  "installed_wheel": {
+    "dataset_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+    "implementation_sha256": "8cf0a44fef5c9e0f667febfef92f3923f3133a5282dce856e1f6c045604d707d",
+    "installed_package": "D:\\GRAST\\artifacts\\operator-binding-v1\\wheel-installed-final\\llm_scratch\\__init__.py",
+    "kit": "artifacts\\operator-binding-v1\\verified-kit",
+    "payloads_verified": 13,
+    "source_commit": "7562e51f6e912fc0f74df832dccc772ff5f8c386",
+    "wheel_matches_kit": true
+  },
+  "kit": {
+    "bytes": 197680595,
+    "contains_weights": true,
+    "dataset_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+    "path": "dist\\grast-operator-binding-v1.zip",
+    "publication": "local_training_handoff_only",
+    "sha256": "1b6ee8fd45e7f4b881eb1ad0ad90473029e3540ebc79c28c93709f7820abe6ab",
+    "source_commit": "7562e51f6e912fc0f74df832dccc772ff5f8c386"
+  },
+  "limitations": [
+    "Existing local dependencies reused; actual cloud acquisition/install/download steps not executed.",
+    "Small fresh development fact pools; correlated forms/operations/views are not independent replications.",
+    "Combined repair, not a single-factor or equal-compute ablation.",
+    "Only two production-model updates; no new capability improvement claimed."
+  ],
+  "main_commit": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "notebook_interfaces": {
+    "actual_cloud_run": false,
+    "installed_package_path": "D:\\GRAST\\artifacts\\operator-binding-v1\\wheel-installed-final",
+    "limitation": "Local CUDA and existing dependencies; acquisition/install/download cells not run.",
+    "notebooks": {
+      "colab": {
+        "code_cells_compiled": 7,
+        "exported_model_sha256": "2454e406279d12fe77b2c4c42363e095a1f1b0f4db2e5361141fb905911710f5",
+        "exports_created": true,
+        "full_budget_has_gate": true,
+        "outputs_cleared": true,
+        "smoke_has_no_gate": true,
+        "summary_sha256": "1c89c21f583317656931af53eb1c6fc6c96e1d273a547b84c6f5d716a4a0db6c",
+        "tiny_budget": 4,
+        "tiny_cuda_fp16_continuous_vs_smoke_resume_exact": true
+      },
+      "kaggle": {
+        "code_cells_compiled": 7,
+        "exported_model_sha256": "2454e406279d12fe77b2c4c42363e095a1f1b0f4db2e5361141fb905911710f5",
+        "exports_created": true,
+        "full_budget_has_gate": true,
+        "outputs_cleared": true,
+        "smoke_has_no_gate": true,
+        "summary_sha256": "1b26fce154cd5148114bc535adf2d574b656fd5fb313694ae8719907ce2ca91d",
+        "tiny_budget": 4,
+        "tiny_cuda_fp16_continuous_vs_smoke_resume_exact": true
+      }
+    }
+  },
+  "notebook_pins": {
+    "kit_sha256": "1b6ee8fd45e7f4b881eb1ad0ad90473029e3540ebc79c28c93709f7820abe6ab",
+    "manifest_sha256": "d583d30f423ce0173a091b53dc390e903d66348b70fc44764526335809abe07f"
+  },
+  "notebooks": {
+    "notebooks/operator_binding_colab.ipynb": "d0a129564de148cd9b37efc2a4e3dfdf38b31c1d9de4be7ccd02eacc86dde881",
+    "notebooks/operator_binding_kaggle.ipynb": "2ff086a7113f79c828dea2d595c44a003c89b856c3a9664dd81f8c4c93d853fb"
+  },
+  "preserved_history": {
+    "balanced_kit": {
+      "path": "dist/grast-balanced-arithmetic-v1.zip",
+      "sha256": "0562e9ec8ff5952ddce631bf790b3b2a9d1a1caa62fe1510e5d6d8170bfd2a40"
+    },
+    "digit_kit": {
+      "path": "dist/grast-digit-subtraction-v1.zip",
+      "sha256": "0a359b82941ada8873203c9c20d8045c0907b1a2de26a248a6d8fd55780c1b92"
+    },
+    "source": {
+      "path": "artifacts/checkpoints/balanced-arithmetic-2000-selected-800/selected_model.pt",
+      "sha256": "89694332684f5d273e1a64346f1e732aff1554d13749b59e7731d466f96c7add"
+    },
+    "wp11_handoff": {
+      "path": "dist/grast-wp11-local-handoff-20261201.zip",
+      "sha256": "51fb4fb99ecf338e328626e0a6e28983353f224df59f690b2935c7dc18d9d1bf"
+    }
+  },
+  "production_gates_evaluated": false,
+  "production_smoke": {
+    "amp_skips": 0,
+    "attempts": 2,
+    "console_sha256": "329d5542d270e5e1a1ce7e66ff067e17c70ebc72839676d6aea1bae99b006aad",
+    "cuda": "12.8",
+    "full_checkpoint_loaded_and_state_checked": true,
+    "gate_evaluated": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "initial_selection_correct": 50,
+    "initial_selection_not_comparable_to_old_cohort": true,
+    "initial_selection_only": true,
+    "initial_selection_questions": 144,
+    "losses": [
+      1.0355826465109053,
+      1.075387225530513
+    ],
+    "not_an_improvement_claim": true,
+    "optimized_target_tokens": 9435,
+    "optimized_tokens_by_operator": {
+      "+": 4554,
+      "-": 4881
+    },
+    "optimizer_scheduler_scaler_rng_cursor_present": true,
+    "parameters": 46148096,
+    "precision": "float16",
+    "question_only_native_prompt_hashes_checked": 144,
+    "report_sha256": "4897ade4079689560543df1c789b8b6e720245949ffc71facbb5c3c7059df651",
+    "run_directory": "artifacts/operator-binding-v1/production-smoke/20261204T174348786510Z-operator-binding-v1-seed42-44c1207e",
+    "torch": "2.9.1+cu128",
+    "updates": 2
+  },
+  "protocol_and_source_committed_before_production_evaluation": true,
+  "protocol_sha256": "2b7480e2e780ec2049770d2f00fb8d24026cc3baeb864e6694a9f7faed121071",
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "source_checkpoint_sha256": "89694332684f5d273e1a64346f1e732aff1554d13749b59e7731d466f96c7add",
+  "status": "local_handoff_verified_full_training_pending",
+  "tests": {
+    "focused_new_tests": {
+      "log_sha256": "3cf871a8e5968fe058a9654ce1ab0b6692bb830a4059a11620d192cbd1991ad3",
+      "passed": 9,
+      "seconds": 48.29
+    },
+    "full_suite": {
+      "log_sha256": "7d0c9485973a32e5ffbd21d3404ee5a9664a6e42b72995be93666a4e90491883",
+      "passed": 1173,
+      "seconds": 492.55
+    },
+    "ruff_and_formatting": true
+  },
+  "timezone": "Asia/Bangkok",
+  "wp11_freeze_commit": "06f06404734af09411f45d4d6f69ae7cb49ac92a"
+}

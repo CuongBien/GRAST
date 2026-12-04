@@ -134,6 +134,9 @@ checkpoint is step 800 under the frozen weakest-group rank; the joint screen fai
 The [controlled prompt-binding diagnosis](docs/prompt_binding_diagnosis.md) then
 isolates operator-wording sensitivity and subtraction operand reversal when labeled
 fields move. It prepares an interpretation-target draft; no new training is included.
+The [operator/role binding handoff](docs/operator_binding.md) builds on that finding:
+paired operator/role training, model-generated interpretation, and isolated fresh
+development cohorts, with dedicated Colab/Kaggle notebooks.
 
 For the original bounded RNG/environment acceptance:
 
