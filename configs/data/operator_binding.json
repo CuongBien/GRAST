@@ -1,0 +1,11 @@
+{
+  "block_size": 256,
+  "gate_facts": 4,
+  "offset_per_cell": 4,
+  "parent_fingerprint": "35600531794d4b34b9cb9fb8573e7bbd73f9dfc33f6821f031c0360592e134c8",
+  "schema_version": 1,
+  "seed": 20261208,
+  "selection_facts": 2,
+  "source_checkpoint_sha256": "89694332684f5d273e1a64346f1e732aff1554d13749b59e7731d466f96c7add",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3"
+}

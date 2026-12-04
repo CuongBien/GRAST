@@ -1,0 +1,152 @@
+{
+  "actual_cloud_run": false,
+  "baseline_commit": "daa92d7",
+  "branch": "feat/operator-binding-repair",
+  "budget": {
+    "batch_size": 8,
+    "block_cap": 256,
+    "checkpoint_every_attempts": 200,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 3e-05,
+    "maximum_prepared_frame_tokens": 245,
+    "milestones": [
+      1000,
+      2000
+    ],
+    "no_automatic_extension": true,
+    "precision": "float16",
+    "seed": 42,
+    "successful_updates": 2000,
+    "validate_every_updates": 400,
+    "warmup_updates": 100
+  },
+  "dataset_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+  "date": "2026-12-05",
+  "evaluation": {
+    "all_observed_diagnostic_forms_now_trained": true,
+    "arithmetic_verified": "Correct final plus exact correct one-line or column body; optional interpretation prefix stripped and scored separately",
+    "equal_operands_not_in_fresh_evaluation": true,
+    "facts_per_operand_band": 4,
+    "fresh_pool_available": {
+      "medium-medium": 316,
+      "medium-three": 6396,
+      "small-medium": 1656,
+      "small-small": 7,
+      "small-three": 2677,
+      "three-three": 4590
+    },
+    "gate_only_after_budget_and_selection_frozen": true,
+    "gate_selects_checkpoint": false,
+    "generation": "greedy FP32; batch 8; max 256 new tokens; seed 42",
+    "heldout_forms": [
+      "heldout_roles_lr",
+      "heldout_roles_rl"
+    ],
+    "interpretation_metrics": [
+      "prefix coverage",
+      "Op/A/B jointly correct",
+      "joint interpretation and arithmetic verification"
+    ],
+    "main_fact_groups": 24,
+    "main_questions": 864,
+    "no_gold_operator_or_operands_prefilled": true,
+    "offset_groups": 64,
+    "offset_questions": 128,
+    "paired_views_and_wordings_share_facts_not_independent_replications": true,
+    "primary": "Correct final plus valid native output format, same rule for source and selected",
+    "question_only_inference": true,
+    "scope": "Fresh indexed facts, controlled development wording families; earlier language/intermediate exposure uncertified",
+    "screen": "Each regime and each heldout form: final>=0.50 and arithmetic verified>=0.40",
+    "small_small_remaining_after_selection_and_gate": 1,
+    "source_without_prefix_not_penalized_in_primary_or_arithmetic_metrics": true,
+    "subtraction_directions_balanced": true,
+    "trained_forms": [
+      "r1",
+      "symbolic",
+      "first_second",
+      "ordered_pair",
+      "fields_noun_first_lr",
+      "fields_noun_first_rl",
+      "fields_noun_last_lr",
+      "fields_noun_last_rl",
+      "fields_symbol_first_lr",
+      "fields_symbol_first_rl",
+      "fields_symbol_last_lr",
+      "fields_symbol_last_rl",
+      "fields_word_first_lr",
+      "fields_word_first_rl",
+      "fields_word_last_lr",
+      "fields_word_last_rl"
+    ]
+  },
+  "implementation_package_fingerprint": "8cf0a44fef5c9e0f667febfef92f3923f3133a5282dce856e1f6c045604d707d",
+  "inputs": {
+    "configs\\data\\operator_binding.json": "f310f2f3bc84ea8c433b4999939892eeb6768bfbb454456f821e887f1efa5821",
+    "configs\\training\\operator_binding.toml": "2bec0566b753ac5dde5f81ae44cd0be7339bb653a021895176d8106a2962296f"
+  },
+  "logs": "Every update, operator target tokens, validation, generation progress and checkpoint are streamed and checkpointed",
+  "model_parameters": 46148096,
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "scope": "Combined capability repair; not a single-factor or equal-compute ablation",
+  "selection": {
+    "fact_groups": 12,
+    "facts_per_operand_band": 2,
+    "forms": [
+      "r1",
+      "first_second",
+      "fields_noun_last_lr",
+      "fields_noun_last_rl",
+      "fields_symbol_first_lr",
+      "fields_word_first_rl"
+    ],
+    "not_ranked_by_new_interpretation_syntax": true,
+    "questions": 144,
+    "rank": [
+      "minimum final accuracy across regimes and selection templates",
+      "macro final accuracy",
+      "macro arithmetic-verified accuracy",
+      "earliest tie"
+    ]
+  },
+  "source": "balanced selected-800; weights only, fresh optimizer/scheduler/scaler/RNG/cursor",
+  "source_checkpoint_sha256": "89694332684f5d273e1a64346f1e732aff1554d13749b59e7731d466f96c7add",
+  "status": "frozen_before_production_evaluation_and_cloud_training",
+  "threshold_or_calibration_fitting": false,
+  "timezone": "Asia/Bangkok",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "training": {
+    "both_logical_operand_orders": true,
+    "both_operations_for_every_training_group": true,
+    "fact_source": "Union of original parent training groups only; no gate facts added",
+    "interpretation_is_generated_target_not_inference_prefill": true,
+    "interpretation_prefix": "Op = <operator>; A = <logical left>; B = <logical right>.",
+    "label_preserving_physical_field_permutations": true,
+    "operator_target_token_share": {
+      "+": 0.5280722826646538,
+      "-": 0.4719277173353462
+    },
+    "question_forms": [
+      "r1",
+      "symbolic",
+      "first_second",
+      "ordered_pair",
+      "fields_noun_first_lr",
+      "fields_noun_first_rl",
+      "fields_noun_last_lr",
+      "fields_noun_last_rl",
+      "fields_symbol_first_lr",
+      "fields_symbol_first_rl",
+      "fields_symbol_last_lr",
+      "fields_symbol_last_rl",
+      "fields_word_first_lr",
+      "fields_word_first_rl",
+      "fields_word_last_lr",
+      "fields_word_last_rl"
+    ],
+    "unique_atomic_cells": 800,
+    "virtual_rows": 122283,
+    "whole_examples": 91712,
+    "whole_fact_groups": 1445
+  }
+}
