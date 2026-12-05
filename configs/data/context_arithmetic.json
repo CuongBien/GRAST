@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "seed": 20261210,
+  "block_size": 384,
+  "parent_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+  "base_fingerprint": "35600531794d4b34b9cb9fb8573e7bbd73f9dfc33f6821f031c0360592e134c8",
+  "source_checkpoint_sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "stress_features": [
+    "magnitude_unit_conflict",
+    "incoming_tens_borrow",
+    "new_tens_borrow",
+    "units_carry_without_tens",
+    "mixed_width_hundreds"
+  ]
+}

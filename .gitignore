@@ -41,6 +41,7 @@ Thumbs.db
 /artifacts/prompt-binding-diagnosis/
 /artifacts/operator-binding-v1/
 /artifacts/binding-mechanism-diagnosis/
+/artifacts/context-arithmetic-v1/
 /artifacts/t-ds-*/
 /artifacts/t-ar-*/
 /artifacts/reproduction/

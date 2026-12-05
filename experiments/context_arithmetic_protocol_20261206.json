@@ -1,0 +1,189 @@
+{
+  "actual_cloud_run": false,
+  "baseline_commit": "b1d6b03",
+  "branch": "feat/context-arithmetic-curriculum",
+  "budget": {
+    "batch_size": 8,
+    "block_cap": 384,
+    "checkpoint_every_attempts": 200,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 3e-05,
+    "maximum_prepared_frame_tokens": 331,
+    "milestones": [
+      1000,
+      2000
+    ],
+    "no_automatic_extension": true,
+    "precision": "float16",
+    "seed": 42,
+    "successful_updates": 2000,
+    "validate_every_updates": 400,
+    "warmup_updates": 100
+  },
+  "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+  "date": "2026-12-06",
+  "evaluation": {
+    "all_forms_promoted_to_training": true,
+    "canonical_new_and_legacy_coverage_reported_separately": true,
+    "canonical_verified": "Accept old correct one-line/column body or new correct contextual body; optional interpretation prefix scored separately",
+    "forms": [
+      "r1",
+      "symbolic",
+      "fields_noun_first_lr",
+      "fields_noun_first_rl",
+      "lower_fields_noun_first_lr",
+      "lower_fields_noun_first_rl",
+      "sentence_hand_lower_lr",
+      "sentence_hand_lower_rl",
+      "hand_lower_first_lr",
+      "hand_lower_first_rl",
+      "sentence_operand_lower_lr",
+      "sentence_operand_lower_rl"
+    ],
+    "gate_only_after_fixed_budget_and_selection_frozen": true,
+    "gate_selects_checkpoint": false,
+    "generation": {
+      "batch_size": 8,
+      "max_new_tokens": 384,
+      "precision": "float32",
+      "seed": 42
+    },
+    "main_groups": 24,
+    "main_questions": 576,
+    "offset_groups": 64,
+    "offset_questions": 128,
+    "old_864_question_results_not_directly_comparable": true,
+    "paired_forms_and_views_share_facts_not_independent_replications": true,
+    "parent_dataset_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+    "primary": "Correct normalized final plus valid native format, same rule for source and selected",
+    "scope": "Explicitly reused observed development fact groups from operator-binding-v1; no new heldout/fresh claim",
+    "screen": "Every regime AND every main-gate form: final>=0.50 and canonical verified>=0.40",
+    "selection_gate_offset_disjoint_by_unordered_pair": true
+  },
+  "implementation_package_fingerprint": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+  "inputs": {
+    "configs\\data\\context_arithmetic.json": "a2b185a97657e7f163fc7f29fb0fdd7ddb96f5a3637050e55ca2659801ef935f",
+    "configs\\training\\context_arithmetic.toml": "1a616f27d1b0771839f52a2252141fbdb8fff0ddc7b8275aa65563b97e1764ca"
+  },
+  "logs": "Always stream every update, target tokens by operator, curriculum slot exposure, validation, decode progress and checkpoint",
+  "model_parameters": 46148096,
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "scope": "Combined context-state and wording repair; not a single-factor or equal-compute ablation",
+  "selection": {
+    "forms": [
+      "r1",
+      "symbolic",
+      "fields_noun_first_lr",
+      "fields_noun_first_rl",
+      "lower_fields_noun_first_lr",
+      "lower_fields_noun_first_rl",
+      "sentence_hand_lower_lr",
+      "sentence_hand_lower_rl"
+    ],
+    "groups": 12,
+    "new_trace_syntax_not_required_for_primary": true,
+    "questions": 192,
+    "rank": [
+      "minimum final accuracy across regimes and selection forms",
+      "macro final accuracy",
+      "macro canonical verified accuracy",
+      "earliest tie"
+    ],
+    "source_step_zero_eligible": true
+  },
+  "source": "operator-binding selected-1600; weights only; fresh optimizer/scheduler/scaler/RNG/cursor",
+  "source_checkpoint_sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b",
+  "status": "frozen_before_production_model_evaluation_and_cloud_training",
+  "threshold_or_calibration_fitting": false,
+  "timezone": "Asia/Bangkok",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "training": {
+    "all_form_pool": [
+      "r1",
+      "symbolic",
+      "first_second",
+      "ordered_pair",
+      "fields_noun_first_lr",
+      "fields_noun_first_rl",
+      "fields_noun_last_lr",
+      "fields_noun_last_rl",
+      "fields_symbol_first_lr",
+      "fields_symbol_first_rl",
+      "fields_symbol_last_lr",
+      "fields_symbol_last_rl",
+      "fields_word_first_lr",
+      "fields_word_first_rl",
+      "fields_word_last_lr",
+      "fields_word_last_rl",
+      "lower_fields_noun_first_lr",
+      "lower_fields_noun_first_rl",
+      "lower_fields_noun_last_lr",
+      "lower_fields_noun_last_rl",
+      "lower_fields_symbol_first_lr",
+      "lower_fields_symbol_first_rl",
+      "lower_fields_symbol_last_lr",
+      "lower_fields_symbol_last_rl",
+      "lower_fields_word_first_lr",
+      "lower_fields_word_first_rl",
+      "lower_fields_word_last_lr",
+      "lower_fields_word_last_rl",
+      "hand_upper_first_lr",
+      "hand_upper_first_rl",
+      "hand_upper_last_lr",
+      "hand_upper_last_rl",
+      "hand_lower_first_lr",
+      "hand_lower_first_rl",
+      "hand_lower_last_lr",
+      "hand_lower_last_rl",
+      "sentence_hand_upper_lr",
+      "sentence_hand_upper_rl",
+      "sentence_hand_lower_lr",
+      "sentence_hand_lower_rl",
+      "sentence_operand_upper_lr",
+      "sentence_operand_upper_rl",
+      "sentence_operand_lower_lr",
+      "sentence_operand_lower_rl"
+    ],
+    "curriculum": {
+      "operator_target_token_share": {
+        "+": 0.5000024871016993,
+        "-": 0.49999751289830074
+      },
+      "operator_target_tokens": {
+        "+": 13067484,
+        "-": 13067354
+      },
+      "slot_counts": {
+        "atomic": 7643,
+        "balance": 17047,
+        "stress": 22928,
+        "whole": 68784
+      },
+      "stress_slots_per_feature": {
+        "incoming_tens_borrow": 4586,
+        "magnitude_unit_conflict": 4586,
+        "mixed_width_hundreds": 4585,
+        "new_tens_borrow": 4586,
+        "units_carry_without_tens": 4585
+      },
+      "stress_unique_groups": {
+        "incoming_tens_borrow": 23,
+        "magnitude_unit_conflict": 613,
+        "mixed_width_hundreds": 500,
+        "new_tens_borrow": 87,
+        "units_carry_without_tens": 369
+      },
+      "virtual_rows": 116402
+    },
+    "forms_per_logical_expression": 12,
+    "gold_generated_states_prefilled_at_inference": false,
+    "paired_operator_and_logical_order_training": true,
+    "paired_physical_orders": true,
+    "source_numeric_groups": "Original allowed training-group union only; all prior development and protected groups excluded",
+    "supervision": "Generate interpretation and digit decomposition; local totals/raw differences before outgoing carry/borrow; complete-problem stress oversampling",
+    "unique_atomic_cells": 800,
+    "whole_examples": 68784,
+    "whole_training_groups": 1445
+  }
+}
