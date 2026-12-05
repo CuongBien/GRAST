@@ -1,5 +1,10 @@
 # Operator/role binding v1: training handoff
 
+The user has completed the run. See the
+[completed result review](operator_binding_completed.md). This original handoff
+and frozen protocol retain their pretraining design; local verification below
+describes preparation, not the completed cloud result.
+
 This stage follows the [controlled prompt diagnosis](prompt_binding_diagnosis.md).
 The selected-800 source can calculate subtraction on familiar questions, but can
 change operations or reverse logical operands under equivalent field layouts.

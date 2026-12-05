@@ -137,6 +137,10 @@ fields move. It prepares an interpretation-target draft; no new training is incl
 The [operator/role binding handoff](docs/operator_binding.md) builds on that finding:
 paired operator/role training, model-generated interpretation, and isolated fresh
 development cohorts, with dedicated Colab/Kaggle notebooks.
+Its [completed result review](docs/operator_binding_completed.md) verifies
+226/864 -> 733/864 on its new gate and 103/128 -> 119/128 on paired arithmetic.
+Trained-form role binding is repaired, while new right-first role wording and
+several recurring arithmetic patterns remain weak; the joint screen still fails.
 
 For the original bounded RNG/environment acceptance:
 

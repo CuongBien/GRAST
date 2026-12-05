@@ -1,0 +1,11 @@
+{
+  "checkpoint": {
+    "path": "../../artifacts/checkpoints/operator-binding-2000-selected-1600/selected_model.pt",
+    "sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b"
+  },
+  "schema_version": 1,
+  "tokenizer": {
+    "fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+    "path": "../../artifacts/checkpoints/operator-binding-2000-selected-1600/tokenizer"
+  }
+}

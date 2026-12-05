@@ -1,0 +1,2404 @@
+{
+  "analyses": {
+    "gate": {
+      "baseline": {
+        "by_template_and_operator": {
+          "fields_noun_first_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "operands_changed": 10,
+                "operator_changed": 6,
+                "unparsed_R1": 8
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 9,
+                "operator_changed": 6,
+                "unparsed_R1": 8
+              },
+              "correct": 1,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 1,
+              "operator_preserved": 10,
+              "opposite_column_style": 15,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "arithmetic_error": 1,
+                "operands_changed": 6,
+                "operator_changed": 1,
+                "unparsed_R1": 16
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 6,
+                "operator_changed": 1,
+                "unparsed_R1": 16
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 1,
+              "operator_preserved": 7,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            }
+          },
+          "fields_noun_first_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 1,
+                "arithmetic_error": 1,
+                "operands_changed": 8,
+                "operator_changed": 8,
+                "unparsed_R1": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 6,
+                "operator_changed": 8,
+                "unparsed_R1": 6
+              },
+              "correct": 3,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 2,
+              "operator_preserved": 10,
+              "opposite_column_style": 15,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 11,
+                "unparsed_R1": 13
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 11,
+                "unparsed_R1": 13
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 11,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            }
+          },
+          "fields_noun_last_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "operator_changed": 24
+              },
+              "categories_wrong_finals_only": {
+                "operator_changed": 24
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 20,
+              "operator_preserved": 0,
+              "opposite_column_style": 24,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 9,
+                "arithmetic_error": 12,
+                "operands_changed": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 12,
+                "operands_changed": 3
+              },
+              "correct": 9,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 21,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 9
+            }
+          },
+          "fields_noun_last_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "operator_changed": 24
+              },
+              "categories_wrong_finals_only": {
+                "operator_changed": 24
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 0,
+              "opposite_column_style": 24,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 24
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 24
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 24,
+              "verified": 0
+            }
+          },
+          "fields_symbol_first_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "operands_changed": 18,
+                "unparsed_R1": 6
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 17,
+                "unparsed_R1": 6
+              },
+              "correct": 1,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 18,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 12,
+                "unparsed_R1": 12
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 11,
+                "unparsed_R1": 12
+              },
+              "correct": 1,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 12,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            }
+          },
+          "fields_symbol_first_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "arithmetic_error": 1,
+                "operands_changed": 17,
+                "unparsed_R1": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 14,
+                "unparsed_R1": 6
+              },
+              "correct": 3,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 1,
+              "operator_preserved": 18,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 10,
+                "unparsed_R1": 14
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 10,
+                "unparsed_R1": 14
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 10,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 1,
+              "verified": 0
+            }
+          },
+          "fields_symbol_last_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 1,
+                "operands_changed": 3,
+                "operator_changed": 20
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 3,
+                "operator_changed": 20
+              },
+              "correct": 1,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 17,
+              "operator_preserved": 4,
+              "opposite_column_style": 20,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 1
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 7,
+                "arithmetic_error": 13,
+                "operands_changed": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 13,
+                "operands_changed": 4
+              },
+              "correct": 7,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 20,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 7
+            }
+          },
+          "fields_symbol_last_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 2,
+                "arithmetic_error": 1,
+                "operands_changed": 2,
+                "operator_changed": 19
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 1,
+                "operator_changed": 19
+              },
+              "correct": 3,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 22,
+              "operator_preserved": 5,
+              "opposite_column_style": 19,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 24
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 24
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 24,
+              "verified": 0
+            }
+          },
+          "fields_word_first_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "operands_changed": 22,
+                "unparsed_R1": 2
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 18,
+                "unparsed_R1": 2
+              },
+              "correct": 4,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 22,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 23,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 22,
+                "unparsed_R1": 1
+              },
+              "correct": 1,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 23,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            }
+          },
+          "fields_word_first_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 2,
+                "arithmetic_error": 2,
+                "operands_changed": 20
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2,
+                "operands_changed": 10
+              },
+              "correct": 12,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 4,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 21,
+                "unparsed_R1": 3
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 21,
+                "unparsed_R1": 3
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 21,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            }
+          },
+          "fields_word_last_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 6,
+                "arithmetic_error": 4,
+                "operands_changed": 12,
+                "operator_changed": 1,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 4,
+                "operands_changed": 11,
+                "operator_changed": 1,
+                "unparsed_R1": 1
+              },
+              "correct": 7,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 11,
+              "operator_preserved": 22,
+              "opposite_column_style": 2,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 6
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 9,
+                "arithmetic_error": 11,
+                "operands_changed": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 11,
+                "operands_changed": 4
+              },
+              "correct": 9,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 20,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 9
+            }
+          },
+          "fields_word_last_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 11,
+                "arithmetic_error": 7,
+                "operands_changed": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 7,
+                "operands_changed": 6
+              },
+              "correct": 11,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 18,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 24
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 24
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 24,
+              "verified": 0
+            }
+          },
+          "first_second": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 18,
+                "arithmetic_error": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 6
+              },
+              "correct": 18,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 18
+            }
+          },
+          "heldout_roles_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 9,
+                "arithmetic_error": 1,
+                "operands_changed": 12,
+                "unparsed_R1": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 11,
+                "unparsed_R1": 2
+              },
+              "correct": 10,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 10,
+              "operator_preserved": 22,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 8
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 4,
+                "arithmetic_error": 13,
+                "operands_changed": 1,
+                "operator_changed": 4,
+                "unparsed_R1": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 13,
+                "operands_changed": 1,
+                "operator_changed": 4,
+                "unparsed_R1": 2
+              },
+              "correct": 4,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 20,
+              "operator_preserved": 18,
+              "opposite_column_style": 3,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 3
+            }
+          },
+          "heldout_roles_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 8,
+                "arithmetic_error": 2,
+                "operands_changed": 13,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2,
+                "operands_changed": 12,
+                "unparsed_R1": 1
+              },
+              "correct": 9,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 10,
+              "operator_preserved": 23,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 20,
+                "operator_changed": 3,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 20,
+                "operator_changed": 3,
+                "unparsed_R1": 1
+              },
+              "correct": 0,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 0,
+              "operator_preserved": 20,
+              "opposite_column_style": 2,
+              "questions": 24,
+              "subtraction_R1_reversed": 19,
+              "verified": 0
+            }
+          },
+          "ordered_pair": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 3,
+                "arithmetic_error": 1,
+                "operands_changed": 15,
+                "unparsed_R1": 5
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 9,
+                "unparsed_R1": 5
+              },
+              "correct": 9,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 4,
+              "operator_preserved": 19,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 3
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 1,
+                "arithmetic_error": 1,
+                "operands_changed": 6,
+                "operator_changed": 5,
+                "unparsed_R1": 11
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 6,
+                "operator_changed": 5,
+                "unparsed_R1": 8
+              },
+              "correct": 4,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 3,
+              "operator_preserved": 8,
+              "opposite_column_style": 4,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 1
+            }
+          },
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 20,
+                "arithmetic_error": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 4
+              },
+              "correct": 20,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 20
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 18,
+                "arithmetic_error": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 6
+              },
+              "correct": 18,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 18
+            }
+          },
+          "symbolic": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 20
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 19,
+                "arithmetic_error": 5
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 5
+              },
+              "correct": 19,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 19
+            }
+          }
+        },
+        "field_order_pairs": {
+          "+": {
+            "both_finals_correct": 9,
+            "both_interpretations_correct": 0,
+            "lr_correct_rl_wrong": 5,
+            "lr_wrong_rl_correct": 23,
+            "paired_context_trials": 144,
+            "same_extracted_final": 14
+          },
+          "-": {
+            "both_finals_correct": 0,
+            "both_interpretations_correct": 0,
+            "lr_correct_rl_wrong": 27,
+            "lr_wrong_rl_correct": 0,
+            "paired_context_trials": 144,
+            "same_extracted_final": 3
+          }
+        },
+        "new_role_forms": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 21,
+            "arithmetic_error": 16,
+            "operands_changed": 46,
+            "operator_changed": 7,
+            "unparsed_R1": 6
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 16,
+            "operands_changed": 44,
+            "operator_changed": 7,
+            "unparsed_R1": 6
+          },
+          "correct": 23,
+          "interpretation_correct": 0,
+          "interpretation_operator_correct": 0,
+          "interpretation_ordered_roles_correct": 0,
+          "interpretation_present": 0,
+          "interpretation_roles_reversed": 0,
+          "operand_values_preserved": 40,
+          "operator_preserved": 83,
+          "opposite_column_style": 5,
+          "questions": 96,
+          "subtraction_R1_reversed": 19,
+          "verified": 11
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 190,
+            "arithmetic_error": 98,
+            "operands_changed": 351,
+            "operator_changed": 115,
+            "unparsed_R1": 110
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 98,
+            "operands_changed": 318,
+            "operator_changed": 115,
+            "unparsed_R1": 107
+          },
+          "correct": 226,
+          "interpretation_correct": 0,
+          "interpretation_operator_correct": 0,
+          "interpretation_ordered_roles_correct": 0,
+          "interpretation_present": 0,
+          "interpretation_roles_reversed": 0,
+          "operand_values_preserved": 373,
+          "operator_preserved": 639,
+          "opposite_column_style": 128,
+          "questions": 864,
+          "subtraction_R1_reversed": 92,
+          "verified": 163
+        },
+        "persistent_trained_expression_errors": [
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              9,
+              113
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-102": 1,
+              "-107": 1,
+              "-14": 6,
+              "0": 2,
+              "104": 2,
+              "112": 1,
+              "<unparsed>": 2
+            },
+            "wrong_finals": 15
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              43,
+              96
+            ],
+            "operator": "+",
+            "wrong_final_distribution": {
+              "-34": 2,
+              "-46": 1,
+              "-52": 1,
+              "140": 1,
+              "149": 3,
+              "150": 1,
+              "151": 1,
+              "42": 1,
+              "52": 2,
+              "53": 2
+            },
+            "wrong_finals": 15
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              46,
+              42
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-38": 2,
+              "-4": 1,
+              "-48": 3,
+              "-72": 1,
+              "38": 2,
+              "42": 1,
+              "5": 5
+            },
+            "wrong_finals": 15
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              83,
+              180
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-107": 6,
+              "-2": 1,
+              "-65": 1,
+              "0": 2,
+              "107": 3,
+              "197": 1,
+              "2": 1,
+              "74": 1
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              100,
+              5
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-100": 1,
+              "-105": 3,
+              "-145": 1,
+              "-149": 1,
+              "-45": 1,
+              "0": 1,
+              "100": 2,
+              "105": 3,
+              "109": 3
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              105,
+              126
+            ],
+            "operator": "+",
+            "wrong_final_distribution": {
+              "-104": 2,
+              "201": 1,
+              "21": 1,
+              "22": 1,
+              "221": 6,
+              "252": 2,
+              "<unparsed>": 1
+            },
+            "wrong_finals": 14
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              131,
+              41
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-100": 4,
+              "0": 2,
+              "10": 1,
+              "100": 3,
+              "137": 1,
+              "16": 2,
+              "30": 3
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 0,
+            "forms": 16,
+            "operands": [
+              199,
+              13
+            ],
+            "operator": "+",
+            "wrong_final_distribution": {
+              "-186": 1,
+              "-190": 1,
+              "-34": 1,
+              "112": 1,
+              "198": 1,
+              "21": 1,
+              "312": 5,
+              "398": 1,
+              "44": 2
+            },
+            "wrong_finals": 14
+          }
+        ],
+        "trained_forms": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 169,
+            "arithmetic_error": 82,
+            "operands_changed": 305,
+            "operator_changed": 108,
+            "unparsed_R1": 104
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 82,
+            "operands_changed": 274,
+            "operator_changed": 108,
+            "unparsed_R1": 101
+          },
+          "correct": 203,
+          "interpretation_correct": 0,
+          "interpretation_operator_correct": 0,
+          "interpretation_ordered_roles_correct": 0,
+          "interpretation_present": 0,
+          "interpretation_roles_reversed": 0,
+          "operand_values_preserved": 333,
+          "operator_preserved": 556,
+          "opposite_column_style": 123,
+          "questions": 768,
+          "subtraction_R1_reversed": 73,
+          "verified": 152
+        }
+      },
+      "selected": {
+        "by_template_and_operator": {
+          "fields_noun_first_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_noun_first_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_noun_last_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_noun_last_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 20,
+                "arithmetic_error": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 4
+              },
+              "correct": 20,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 20
+            }
+          },
+          "fields_symbol_first_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_symbol_first_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_symbol_last_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_symbol_last_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 20,
+                "arithmetic_error": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 4
+              },
+              "correct": 20,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 20
+            }
+          },
+          "fields_word_first_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_word_first_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_word_last_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "fields_word_last_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "first_second": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "heldout_roles_lr": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 17,
+                "arithmetic_error": 2,
+                "operands_changed": 4,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2,
+                "operands_changed": 3,
+                "unparsed_R1": 1
+              },
+              "correct": 18,
+              "interpretation_correct": 10,
+              "interpretation_operator_correct": 11,
+              "interpretation_ordered_roles_correct": 10,
+              "interpretation_present": 11,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 19,
+              "operator_preserved": 23,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 9
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 15,
+                "arithmetic_error": 3,
+                "operands_changed": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3,
+                "operands_changed": 6
+              },
+              "correct": 15,
+              "interpretation_correct": 18,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 18,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 18,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 15
+            }
+          },
+          "heldout_roles_rl": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 13,
+                "arithmetic_error": 2,
+                "operands_changed": 7,
+                "operator_changed": 1,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2,
+                "operands_changed": 7,
+                "operator_changed": 1,
+                "unparsed_R1": 1
+              },
+              "correct": 13,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 12,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 12,
+              "interpretation_roles_reversed": 9,
+              "operand_values_preserved": 15,
+              "operator_preserved": 22,
+              "opposite_column_style": 1,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "operands_changed": 23,
+                "operator_changed": 1
+              },
+              "categories_wrong_finals_only": {
+                "operands_changed": 22,
+                "operator_changed": 1
+              },
+              "correct": 1,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 23,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 11,
+              "operand_values_preserved": 0,
+              "operator_preserved": 23,
+              "opposite_column_style": 1,
+              "questions": 24,
+              "subtraction_R1_reversed": 10,
+              "verified": 0
+            }
+          },
+          "ordered_pair": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          },
+          "symbolic": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 22,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 21,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 21,
+              "interpretation_correct": 24,
+              "interpretation_operator_correct": 24,
+              "interpretation_ordered_roles_correct": 24,
+              "interpretation_present": 24,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 24,
+              "operator_preserved": 24,
+              "opposite_column_style": 0,
+              "questions": 24,
+              "subtraction_R1_reversed": 0,
+              "verified": 21
+            }
+          }
+        },
+        "field_order_pairs": {
+          "+": {
+            "both_finals_correct": 132,
+            "both_interpretations_correct": 144,
+            "lr_correct_rl_wrong": 0,
+            "lr_wrong_rl_correct": 0,
+            "paired_context_trials": 144,
+            "same_extracted_final": 144
+          },
+          "-": {
+            "both_finals_correct": 124,
+            "both_interpretations_correct": 144,
+            "lr_correct_rl_wrong": 2,
+            "lr_wrong_rl_correct": 0,
+            "paired_context_trials": 144,
+            "same_extracted_final": 142
+          }
+        },
+        "new_role_forms": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 45,
+            "arithmetic_error": 7,
+            "operands_changed": 40,
+            "operator_changed": 2,
+            "unparsed_R1": 2
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 7,
+            "operands_changed": 38,
+            "operator_changed": 2,
+            "unparsed_R1": 2
+          },
+          "correct": 47,
+          "interpretation_correct": 28,
+          "interpretation_operator_correct": 70,
+          "interpretation_ordered_roles_correct": 28,
+          "interpretation_present": 71,
+          "interpretation_roles_reversed": 20,
+          "operand_values_preserved": 52,
+          "operator_preserved": 92,
+          "opposite_column_style": 2,
+          "questions": 96,
+          "subtraction_R1_reversed": 10,
+          "verified": 24
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 731,
+            "arithmetic_error": 89,
+            "operands_changed": 40,
+            "operator_changed": 2,
+            "unparsed_R1": 2
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 89,
+            "operands_changed": 38,
+            "operator_changed": 2,
+            "unparsed_R1": 2
+          },
+          "correct": 733,
+          "interpretation_correct": 796,
+          "interpretation_operator_correct": 838,
+          "interpretation_ordered_roles_correct": 796,
+          "interpretation_present": 839,
+          "interpretation_roles_reversed": 20,
+          "operand_values_preserved": 820,
+          "operator_preserved": 860,
+          "opposite_column_style": 2,
+          "questions": 864,
+          "subtraction_R1_reversed": 10,
+          "verified": 710
+        },
+        "persistent_trained_expression_errors": [
+          {
+            "correct_interpretations": 16,
+            "forms": 16,
+            "operands": [
+              30,
+              29
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-9": 16
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 16,
+            "forms": 16,
+            "operands": [
+              83,
+              180
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "-107": 16
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 16,
+            "forms": 16,
+            "operands": [
+              131,
+              41
+            ],
+            "operator": "-",
+            "wrong_final_distribution": {
+              "100": 16
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 16,
+            "forms": 16,
+            "operands": [
+              152,
+              38
+            ],
+            "operator": "+",
+            "wrong_final_distribution": {
+              "200": 16
+            },
+            "wrong_finals": 16
+          },
+          {
+            "correct_interpretations": 16,
+            "forms": 16,
+            "operands": [
+              199,
+              13
+            ],
+            "operator": "+",
+            "wrong_final_distribution": {
+              "312": 16
+            },
+            "wrong_finals": 16
+          }
+        ],
+        "trained_forms": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 686,
+            "arithmetic_error": 82
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 82
+          },
+          "correct": 686,
+          "interpretation_correct": 768,
+          "interpretation_operator_correct": 768,
+          "interpretation_ordered_roles_correct": 768,
+          "interpretation_present": 768,
+          "interpretation_roles_reversed": 0,
+          "operand_values_preserved": 768,
+          "operator_preserved": 768,
+          "opposite_column_style": 0,
+          "questions": 768,
+          "subtraction_R1_reversed": 0,
+          "verified": 686
+        }
+      }
+    },
+    "offset": {
+      "baseline": {
+        "by_template_and_operator": {
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 45,
+                "arithmetic_error": 19
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 19
+              },
+              "correct": 45,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "subtraction_R1_reversed": 0,
+              "verified": 45
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 58,
+                "arithmetic_error": 6
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 6
+              },
+              "correct": 58,
+              "interpretation_correct": 0,
+              "interpretation_operator_correct": 0,
+              "interpretation_ordered_roles_correct": 0,
+              "interpretation_present": 0,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "subtraction_R1_reversed": 0,
+              "verified": 58
+            }
+          }
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 103,
+            "arithmetic_error": 25
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 25
+          },
+          "correct": 103,
+          "interpretation_correct": 0,
+          "interpretation_operator_correct": 0,
+          "interpretation_ordered_roles_correct": 0,
+          "interpretation_present": 0,
+          "interpretation_roles_reversed": 0,
+          "operand_values_preserved": 128,
+          "operator_preserved": 128,
+          "opposite_column_style": 0,
+          "questions": 128,
+          "subtraction_R1_reversed": 0,
+          "verified": 103
+        }
+      },
+      "selected": {
+        "by_template_and_operator": {
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 59,
+                "arithmetic_error": 5
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 5
+              },
+              "correct": 59,
+              "interpretation_correct": 64,
+              "interpretation_operator_correct": 64,
+              "interpretation_ordered_roles_correct": 64,
+              "interpretation_present": 64,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "subtraction_R1_reversed": 0,
+              "verified": 59
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 60,
+                "arithmetic_error": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 4
+              },
+              "correct": 60,
+              "interpretation_correct": 64,
+              "interpretation_operator_correct": 64,
+              "interpretation_ordered_roles_correct": 64,
+              "interpretation_present": 64,
+              "interpretation_roles_reversed": 0,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "subtraction_R1_reversed": 0,
+              "verified": 60
+            }
+          }
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 119,
+            "arithmetic_error": 9
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 9
+          },
+          "correct": 119,
+          "interpretation_correct": 128,
+          "interpretation_operator_correct": 128,
+          "interpretation_ordered_roles_correct": 128,
+          "interpretation_present": 128,
+          "interpretation_roles_reversed": 0,
+          "operand_values_preserved": 128,
+          "operator_preserved": 128,
+          "opposite_column_style": 0,
+          "questions": 128,
+          "subtraction_R1_reversed": 0,
+          "verified": 119
+        }
+      }
+    }
+  },
+  "audit_sha256": "1e356fbadfe2107a339f8af2446fbd4adb0b786cd429c00c7801afb356fdd241",
+  "curated_cases": [
+    {
+      "group": "pair-36b9c3293dea78cd676e9c7fdf0932480936ff042f13515faa5c08a11e26902e",
+      "kind": "trained_addition_arithmetic_failure",
+      "logical_operands": [
+        199,
+        13
+      ],
+      "operator": "+",
+      "question": "R1 is the sum of 199 and 13. What is R1? Give only the numeric answer.",
+      "question_id": "operator-binding-7ed724b71e078eb280f7805ca0c710ae172c41afccec07147043ab80912ad7b2",
+      "reference": "212",
+      "selected": {
+        "correct": false,
+        "generated_text": "Op = +; A = 199; B = 13.\nS = +; H = 199; L = 13.\nC1 = 1; U = 9 + 3 + 0 = 12; D1 = 2.\nC2 = 1; T = 9 + 1 + 1 = 11; D2 = 1.\nC = 1 + 1 + 1 = 3.\nDigits = 3 1 2; V = 312.\nR1 = 199 + 13 = 312.</think><final>312</final><eos>",
+        "interpretation_correct": true,
+        "predicted_answer": "312",
+        "verified": false
+      },
+      "source": {
+        "correct": false,
+        "generated_text": "S = +; H = 199; L = 13.\nC1 = 1; U = 9 + 3 + 0 = 12; D1 = 2.\nC2 = 1; T = 9 + 1 + 1 = 11; D2 = 1.\nC = 1 + 1 + 1 = 3.\nDigits = 3 1 2; V = 312.\nR1 = 199 + 13 = 312.</think><final>312</final><eos>",
+        "predicted_answer": "312",
+        "verified": false
+      }
+    },
+    {
+      "group": "pair-8195aa19b2860c12ecd1600d71b1464c7d78613b4732e54d1d8289d94d7e5956",
+      "kind": "trained_subtraction_arithmetic_failure",
+      "logical_operands": [
+        30,
+        29
+      ],
+      "operator": "-",
+      "question": "R1 is the difference of 30 and 29. What is R1? Give only the numeric answer.",
+      "question_id": "operator-binding-bef04125eb99847f84da304276366e363f208541b0c0b0c6e623f7e9aa9228d5",
+      "reference": "1",
+      "selected": {
+        "correct": false,
+        "generated_text": "Op = -; A = 30; B = 29.\nS = -; H = 29; L = 30.\nB1 = 0; U = 9 - 0 - 0 = 9.\nB2 = 0; T = 2 - 3 - 0 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 9; V = 9.\nR1 = 30 - 29 = -9.</think><final>-9</final><eos>",
+        "interpretation_correct": true,
+        "predicted_answer": "-9",
+        "verified": false
+      },
+      "source": {
+        "correct": true,
+        "generated_text": "S = +; H = 30; L = 29.\nB1 = 1; U = 10 - 9 - 0 = 1.\nB2 = 0; T = 3 - 2 - 1 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 1; V = 1.\nR1 = 30 - 29 = 1.</think><final>1</final><eos>",
+        "predicted_answer": "1",
+        "verified": true
+      }
+    },
+    {
+      "group": "pair-c174714356abb277f1eba62b7ac13e1046fdab07035ad52aedc285fe1ff0f58e",
+      "kind": "new_role_right_first_subtraction_reversal",
+      "logical_operands": [
+        131,
+        41
+      ],
+      "operator": "-",
+      "question": "For subtraction, the right-hand value is 41 and the left-hand value is 131. Apply it to left then right.",
+      "question_id": "operator-binding-a84bcc8ce4df605d03d95e5d2df0dada8ac6c438263d5f0ba4f1f21d9494d293",
+      "reference": "90",
+      "selected": {
+        "correct": false,
+        "generated_text": "Op = -; A = 41; B = 131.\nS = -; H = 131; L = 41.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 3 - 4 - 0 = 0.\nC = 1 - 0 - 0 = 1.\nDigits = 1 0 0; V = 100.\nR1 = 41 - 131 = -100.</think><final>-100</final><eos>",
+        "interpretation_correct": false,
+        "predicted_answer": "-100",
+        "verified": false
+      },
+      "source": {
+        "correct": false,
+        "generated_text": "S = +; H = 41; L = 131.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 4 - 3 - 0 = 1.\nC = 0 - 0 - 0 = 0.\nDigits = 0 1 0; V = 10.\nR1 = 41 - 131 = -10.</think><final>-10</final><eos>",
+        "predicted_answer": "-10",
+        "verified": false
+      }
+    },
+    {
+      "group": "pair-7140bc8da143d6421da681b4d46e2ed2a6e1edc94bcbab6d582816fc5c5def54",
+      "kind": "correct_final_with_unverified_trace",
+      "logical_operands": [
+        100,
+        5
+      ],
+      "operator": "+",
+      "question": "For addition, the left-hand value is 100 and the right-hand value is 5. Apply it to left then right.",
+      "question_id": "operator-binding-12c5445dba5f7c451cb96e2714e8537a1560f40dc6c4670c4123e200538afb3f",
+      "reference": "105",
+      "selected": {
+        "correct": true,
+        "generated_text": " = +; A = 100; B = 5.\nS = +; H = 100; L = 5.\nC1 = 0; U = 0 + 5 + 0 = 5; D1 = 5.\nC2 = 0; T = 0 + 0 + 0 = 0; D2 = 0.\nC = 1 + 0 + 0 = 1.\nDigits = 1 0 5; V = 105.\nR1 = 100 + 5 = 105.</think><final>105</final><eos>",
+        "interpretation_correct": false,
+        "predicted_answer": "105",
+        "verified": false
+      },
+      "source": {
+        "correct": false,
+        "generated_text": "S = +; H = 100; L = 3.\nC1 = 0; U = 0 + 3 + 0 = 3; D1 = 3.\nC2 = 0; T = 0 + 0 + 0 = 0; D2 = 0.\nC = 1 + 0 + 0 = 1.\nDigits = 1 0 3; V = 103.\nR1 = 100 + 4 = 104.</think><final>104</final><eos>",
+        "predicted_answer": "104",
+        "verified": false
+      }
+    },
+    {
+      "group": "pair-d3d59b02dd11418e35875ed963369718fbc8885426e87cf15505871fdb428b52",
+      "kind": "regressed_from_source",
+      "logical_operands": [
+        152,
+        38
+      ],
+      "operator": "+",
+      "question": "Please report the sum for this ordered pair: (152, 38).",
+      "question_id": "operator-binding-da4f40b83e16469c9469b70af875132ea98a6b005537bde1d848de2f41d34b36",
+      "reference": "190",
+      "selected": {
+        "correct": false,
+        "generated_text": "Op = +; A = 152; B = 38.\nS = +; H = 152; L = 38.\nC1 = 1; U = 2 + 8 + 0 = 10; D1 = 0.\nC2 = 1; T = 5 + 3 + 1 = 10; D2 = 0.\nC = 1 + 0 + 1 = 2.\nDigits = 2 0 0; V = 200.\nR1 = 152 + 38 = 200.</think><final>200</final><eos>",
+        "interpretation_correct": true,
+        "predicted_answer": "200",
+        "verified": false
+      },
+      "source": {
+        "correct": true,
+        "generated_text": "S = +; H = 152; L = 38.\nC1 = 1; U = 2 + 8 + 0 = 10; D1 = 0.\nC2 = 0; T = 5 + 3 + 1 = 9; D2 = 9.\nC = 1 + 0 + 0 = 1.\nDigits = 1 9 0; V = 190.\nR1 = 0 + 38 = 190.</think><final>190</final><eos>",
+        "predicted_answer": "190",
+        "verified": false
+      }
+    },
+    {
+      "group": "pair-83dadd73e5651f49bba31d1a0893297d093f07e7efa25c6a70a41097d1dcfeef",
+      "kind": "trained_field_role_repair",
+      "logical_operands": [
+        29,
+        95
+      ],
+      "operator": "-",
+      "question": "right operand: 95; Left operand: 29; operation: subtraction. What is the result?",
+      "question_id": "operator-binding-7f41919cf1e0c6b3cc51f78b1391df9a217377a8f9cd828a662daca6a1090fcc",
+      "reference": "-66",
+      "selected": {
+        "correct": true,
+        "generated_text": "Op = -; A = 29; B = 95.\nS = -; H = 95; L = 29.\nB1 = 1; U = 15 - 9 - 0 = 6.\nB2 = 0; T = 9 - 2 - 1 = 6.\nC = 0 - 0 - 0 = 0.\nDigits = 0 6 6; V = 66.\nR1 = 29 - 95 = -66.</think><final>-66</final><eos>",
+        "interpretation_correct": true,
+        "predicted_answer": "-66",
+        "verified": true
+      },
+      "source": {
+        "correct": false,
+        "generated_text": "S = +; H = 95; L = 2.\nB1 = 1; U = 15 - 2 - 0 = 3.\nB2 = 0; T = 9 - 0 - 1 = 8.\nC = 0 - 0 - 0 = 0.\nDigits = 0 8 3; V = 83.\nR1 = 95 - 29 = 73.</think><final>73</final><eos>",
+        "predicted_answer": "73",
+        "verified": false
+      }
+    }
+  ],
+  "dataset_fingerprint": "bec7633435a40abb7d2adb31bdc95179ba7a07a9d45e8b5b8f5b94870a1fad71",
+  "date": "2026-12-05",
+  "limits": [
+    "Posthoc visible traces, not proof of internal algorithm or causal mechanism.",
+    "Trained wording transfer differs from new role-family transfer.",
+    "Forms and views share fact groups; context trials are correlated.",
+    "Absence of the new prefix does not penalize source primary/arithmetical correctness."
+  ],
+  "schema_version": 1,
+  "selected_model_sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b",
+  "status": "audited_visible_output_analysis"
+}
