@@ -195,3 +195,7 @@ Receipts: `experiments/operator_binding_completed_20261205.json`,
 `experiments/operator_binding_result_validation_20261205.json`.
 No new training, old-bank rewrite, reserved payload, cloud job, GitHub push or merge
 is performed during this review.
+
+The subsequent [bounded mechanism diagnosis](binding_mechanism_diagnosis.md) tests
+standalone primitives and controlled role-language changes on this unchanged
+checkpoint, with oracle-conditioned measurements reported separately.

@@ -33,6 +33,10 @@ def test_cached_wordings_match_exact_raw_inputs(op):
 
 
 def test_lexical_factor_keeps_case_and_syntax_constant_within_family():
+    for order in ("lr", "rl"):
+        assert diagnosis.render(71, 81, "-", "trained_case_" + order).replace(
+            "Left operand", "left operand"
+        ) == diagnosis.render(71, 81, "-", "fields_operand_" + order)
     for family in ("sentence", "fields"):
         for order in ("lr", "rl"):
             hand = diagnosis.render(71, 81, "-", f"{family}_hand_{order}")

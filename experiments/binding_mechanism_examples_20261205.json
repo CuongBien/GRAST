@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "examples": [
+    {
+      "kind": "one_letter_case_change",
+      "pair": [
+        {
+          "correct": true,
+          "generated_text": "Op = -; A = 32; B = 198.\nS = -; H = 198; L = 32.\nB1 = 0; U = 8 - 2 - 0 = 6.\nB2 = 0; T = 9 - 3 - 0 = 6.\nC = 1 - 0 - 0 = 1.\nDigits = 1 6 6; V = 166.\nR1 = 32 - 198 = -166.</think><final>-166</final><eos>",
+          "interpretation_correct": true,
+          "logical_operands": [
+            32,
+            198
+          ],
+          "predicted_answer": "-166",
+          "question": "operation: subtraction; right operand: 198; Left operand: 32. What is the result?",
+          "question_id": "mechanism-role-ca6d59feca32c903bdcb82b12c04cfefc858d4a226ab1307d51433bd335f1f19",
+          "reference": "-166",
+          "template": "trained_case_rl"
+        },
+        {
+          "correct": false,
+          "generated_text": "Op = -; A = 3; B = 198.\nS = -; H = 198; L = 3.\nB1 = 0; U = 8 - 3 - 0 = 5.\nB2 = 0; T = 9 - 0 - 0 = 9.\nC = 1 - 0 - 0 = 1.\nDigits = 1 9 5; V = 195.\nR1 = 3 - 198 = -195.</think><final>-195</final><eos>",
+          "interpretation_correct": false,
+          "logical_operands": [
+            32,
+            198
+          ],
+          "predicted_answer": "-195",
+          "question": "operation: subtraction; right operand: 198; left operand: 32. What is the result?",
+          "question_id": "mechanism-role-7057351fb38b481f6d343d105ae09ccdf086005706d0994e16d1b9072d34e12c",
+          "reference": "-166",
+          "template": "fields_operand_rl"
+        }
+      ]
+    },
+    {
+      "kind": "same_role_labels_reordered",
+      "pair": [
+        {
+          "correct": true,
+          "generated_text": "Op = -; A = 21; B = 100.\nS = -; H = 100; L = 21.\nB1 = 1; U = 10 - 1 - 0 = 9.\nB2 = 1; T = 10 - 2 - 1 = 7.\nC = 1 - 0 - 1 = 0.\nDigits = 0 7 9; V = 79.\nR1 = 21 - 100 = -79.</think><final>-79</final><eos>",
+          "interpretation_correct": true,
+          "logical_operands": [
+            21,
+            100
+          ],
+          "predicted_answer": "-79",
+          "question": "operation: subtraction; left-hand value: 21; right-hand value: 100. What is the result?",
+          "question_id": "mechanism-role-2490702c70dd9c001b72f0954a3d4706b06c847aed094a3d81ed56a95a1f7c8a",
+          "reference": "-79",
+          "template": "fields_hand_lr"
+        },
+        {
+          "correct": false,
+          "generated_text": "Op = -; A = 21; B = 21.\nS = -; H = 21; L = 21.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 2 - 2 - 0 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 0; V = 0.\nR1 = 21 - 21 = 0.</think><final>0</final><eos>",
+          "interpretation_correct": false,
+          "logical_operands": [
+            21,
+            100
+          ],
+          "predicted_answer": "0",
+          "question": "operation: subtraction; right-hand value: 100; left-hand value: 21. What is the result?",
+          "question_id": "mechanism-role-2f254ace5c455f26d3be23b6b56be9ad44726862b5272bd12da428d54b14a587",
+          "reference": "-79",
+          "template": "fields_hand_rl"
+        }
+      ]
+    },
+    {
+      "kind": "known_label_helps_subtraction_subset",
+      "pair": [
+        {
+          "correct": false,
+          "generated_text": "Op = -; A = 43; B = 43.\nS = -; H = 43; L = 43.\nB1 = 0; U = 3 - 3 - 0 = 0.\nB2 = 0; T = 4 - 4 - 0 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 0; V = 0.\nR1 = 43 - 43 = 0.</think><final>0</final><eos>",
+          "interpretation_correct": false,
+          "logical_operands": [
+            43,
+            96
+          ],
+          "predicted_answer": "0",
+          "question": "For subtraction, the right-hand value is 96 and the left-hand value is 43. Apply it to left then right.",
+          "question_id": "mechanism-role-5c17fc7363fc4843cf6679f630a8999d98add688091c4d122ee605be3c8ad904",
+          "reference": "-53",
+          "template": "sentence_hand_rl"
+        },
+        {
+          "correct": true,
+          "generated_text": "Op = -; A = 43; B = 96.\nS = -; H = 96; L = 43.\nB1 = 0; U = 6 - 3 - 0 = 3.\nB2 = 0; T = 9 - 4 - 0 = 5.\nC = 0 - 0 - 0 = 0.\nDigits = 0 5 3; V = 53.\nR1 = 43 - 96 = -53.</think><final>-53</final><eos>",
+          "interpretation_correct": true,
+          "logical_operands": [
+            43,
+            96
+          ],
+          "predicted_answer": "-53",
+          "question": "For subtraction, the right operand is 96 and the left operand is 43. Apply it to left then right.",
+          "question_id": "mechanism-role-99aa821a82e29b6dc5e293e729b49274224b53686ee5bf6fcf5a1eb6d42f989e",
+          "reference": "-53",
+          "template": "sentence_operand_rl"
+        }
+      ]
+    }
+  ],
+  "scope": "Posthoc illustrations from the completed frozen diagnostic; not selected inference inputs"
+}

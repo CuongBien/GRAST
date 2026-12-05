@@ -141,6 +141,10 @@ Its [completed result review](docs/operator_binding_completed.md) verifies
 226/864 -> 733/864 on its new gate and 103/128 -> 119/128 on paired arithmetic.
 Trained-form role binding is repaired, while new right-first role wording and
 several recurring arithmetic patterns remain weak; the joint screen still fails.
+The subsequent [arithmetic-context and role-language diagnosis](docs/binding_mechanism_diagnosis.md)
+finds correct standalone primitives, wrong whole-context state choices, and strong
+capitalization/order sensitivity. It changes no weights and separates conditional
+gold-prefix measurements from raw inference.
 
 For the original bounded RNG/environment acceptance:
 
