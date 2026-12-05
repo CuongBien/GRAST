@@ -1,0 +1,231 @@
+{
+  "actual_cloud_run": false,
+  "branch": "feat/context-arithmetic-curriculum",
+  "data_coverage": {
+    "all_five_declared_stress_features_present": true,
+    "all_prompt_labels_masked": true,
+    "form_counts": {
+      "fields_noun_first_lr": 948,
+      "fields_noun_first_rl": 948,
+      "fields_noun_last_lr": 914,
+      "fields_noun_last_rl": 914,
+      "fields_symbol_first_lr": 906,
+      "fields_symbol_first_rl": 906,
+      "fields_symbol_last_lr": 1020,
+      "fields_symbol_last_rl": 1020,
+      "fields_word_first_lr": 922,
+      "fields_word_first_rl": 922,
+      "fields_word_last_lr": 1022,
+      "fields_word_last_rl": 1022,
+      "first_second": 5732,
+      "hand_lower_first_lr": 1470,
+      "hand_lower_first_rl": 1470,
+      "hand_lower_last_lr": 1448,
+      "hand_lower_last_rl": 1448,
+      "hand_upper_first_lr": 1412,
+      "hand_upper_first_rl": 1412,
+      "hand_upper_last_lr": 1402,
+      "hand_upper_last_rl": 1402,
+      "lower_fields_noun_first_lr": 948,
+      "lower_fields_noun_first_rl": 948,
+      "lower_fields_noun_last_lr": 914,
+      "lower_fields_noun_last_rl": 914,
+      "lower_fields_symbol_first_lr": 906,
+      "lower_fields_symbol_first_rl": 906,
+      "lower_fields_symbol_last_lr": 1020,
+      "lower_fields_symbol_last_rl": 1020,
+      "lower_fields_word_first_lr": 922,
+      "lower_fields_word_first_rl": 922,
+      "lower_fields_word_last_lr": 1022,
+      "lower_fields_word_last_rl": 1022,
+      "ordered_pair": 5732,
+      "r1": 5732,
+      "sentence_hand_lower_lr": 1468,
+      "sentence_hand_lower_rl": 1468,
+      "sentence_hand_upper_lr": 1524,
+      "sentence_hand_upper_rl": 1524,
+      "sentence_operand_lower_lr": 1256,
+      "sentence_operand_lower_rl": 1256,
+      "sentence_operand_upper_lr": 1484,
+      "sentence_operand_upper_rl": 1484,
+      "symbolic": 5732
+    },
+    "observed_failure_groups_excluded": true,
+    "unique_question_ids": 68784,
+    "whole_groups": 1445,
+    "whole_records": 68784
+  },
+  "data_reproducibility": {
+    "byte_exact": true,
+    "count": 6,
+    "files": {
+      "digit_cells.jsonl": "6a3872c887076a1ffbd5406b411c5e3961ad268ee50aed565365386d1f65d0df",
+      "gate.jsonl": "002b6bec385d34d83414dfa2cc375b001e5e5087e3f029de5db6d6b684892ef3",
+      "manifest.json": "9baf943bc90c451db538ddc19ccfa2c6a0ac7acf55477cc73f193abbc42acaef",
+      "offset_gate.jsonl": "668a3b12585447a21eab7d9853f5978cb6b63c0c98671dfba22700011565c5ab",
+      "selection.jsonl": "227bf8e37e12c947600d8249fb3e60938a23b8e724b36b495e0924f2e07bcbed",
+      "train.jsonl": "ab5a5fa0b7456ce6d816eb3cdf03f5ff2de083e1a22267e67791c8a1f18186d3"
+    }
+  },
+  "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+  "date": "2026-12-06",
+  "evaluation_scope": "Reused observed development numeric groups; all gate forms promoted; not new fresh/heldout evidence",
+  "full_2000_update_training": false,
+  "github_push_or_merge": false,
+  "implementation_commit": "b2a8f48ecbbc8bb974a3db8445d3d11488f37124",
+  "implementation_package_fingerprint": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+  "installed_wheel": {
+    "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+    "implementation_sha256": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+    "installed_package": "D:\\GRAST\\artifacts\\context-arithmetic-v1\\wheel-installed\\llm_scratch\\__init__.py",
+    "kit": "artifacts\\context-arithmetic-v1\\verified-kit",
+    "payloads_verified": 13,
+    "source_commit": "b2a8f48ecbbc8bb974a3db8445d3d11488f37124",
+    "wheel_matches_kit": true
+  },
+  "kit": {
+    "bytes": 197870739,
+    "contains_weights": true,
+    "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+    "path": "dist\\grast-context-arithmetic-v1.zip",
+    "publication": "local_training_handoff_only",
+    "sha256": "f88859311a6998a75f8cc48df26245f025c38a2179b63b966e26a815b9e15561",
+    "source_commit": "b2a8f48ecbbc8bb974a3db8445d3d11488f37124"
+  },
+  "limitations": [
+    "Local dependencies reused; actual cloud acquisition/install/download not executed.",
+    "Combined longer-target repair; not a single-factor or equal-compute ablation.",
+    "Observed development panels are reused; results must not be called new heldout scores.",
+    "Only two production-model updates, no capability improvement claim."
+  ],
+  "main_commit": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "notebook_interfaces": {
+    "actual_cloud_run": false,
+    "installed_package_path": "D:\\GRAST\\artifacts\\context-arithmetic-v1\\wheel-installed",
+    "limitation": "Local CUDA and existing dependencies; acquisition/install/download cells not run.",
+    "notebooks": {
+      "colab": {
+        "code_cells_compiled": 7,
+        "exported_model_sha256": "53f613c33eb2b7de0ce1ec2ae2234d9c7973c5d8f1c1c3f13ed8423936c5ef39",
+        "exports_created": true,
+        "full_budget_has_gate": true,
+        "outputs_cleared": true,
+        "smoke_has_no_gate": true,
+        "summary_sha256": "0c8373f6674f257801987f7c540aaeea4d8e493afd6ea44e88c372dcf29b3fa7",
+        "tiny_budget": 4,
+        "tiny_cuda_fp16_continuous_vs_smoke_resume_exact": true
+      },
+      "kaggle": {
+        "code_cells_compiled": 7,
+        "exported_model_sha256": "53f613c33eb2b7de0ce1ec2ae2234d9c7973c5d8f1c1c3f13ed8423936c5ef39",
+        "exports_created": true,
+        "full_budget_has_gate": true,
+        "outputs_cleared": true,
+        "smoke_has_no_gate": true,
+        "summary_sha256": "dbaa45de3eb039a9cdbc820135b9a906705190dae2587b141dd625ce946795fc",
+        "tiny_budget": 4,
+        "tiny_cuda_fp16_continuous_vs_smoke_resume_exact": true
+      }
+    }
+  },
+  "notebook_pins": {
+    "kit_sha256": "f88859311a6998a75f8cc48df26245f025c38a2179b63b966e26a815b9e15561",
+    "manifest_sha256": "28ab23a7527e685a55a87d3c7e45df7821a96830f70a0e89f74d5fa1e9e84c06"
+  },
+  "notebooks": {
+    "notebooks/context_arithmetic_colab.ipynb": "acdf7c0d6f39498d05287cbd306913802ca485181e156e34643bc79d0fa980ca",
+    "notebooks/context_arithmetic_kaggle.ipynb": "5a9dd1a512f4f9e2f42ff5a29c0ce7443f75f851a90933c0abd77b31fbd3d857"
+  },
+  "preserved_history": {
+    "balanced_kit": {
+      "path": "dist/grast-balanced-arithmetic-v1.zip",
+      "sha256": "0562e9ec8ff5952ddce631bf790b3b2a9d1a1caa62fe1510e5d6d8170bfd2a40"
+    },
+    "digit_kit": {
+      "path": "dist/grast-digit-subtraction-v1.zip",
+      "sha256": "0a359b82941ada8873203c9c20d8045c0907b1a2de26a248a6d8fd55780c1b92"
+    },
+    "operator_binding_kit": {
+      "path": "dist/grast-operator-binding-v1.zip",
+      "sha256": "1b6ee8fd45e7f4b881eb1ad0ad90473029e3540ebc79c28c93709f7820abe6ab"
+    },
+    "source": {
+      "path": "artifacts/checkpoints/operator-binding-2000-selected-1600/selected_model.pt",
+      "sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b"
+    },
+    "wp11_handoff": {
+      "path": "dist/grast-wp11-local-handoff-20261201.zip",
+      "sha256": "51fb4fb99ecf338e328626e0a6e28983353f224df59f690b2935c7dc18d9d1bf"
+    }
+  },
+  "production_gates_evaluated": false,
+  "production_smoke": {
+    "amp_skips": 0,
+    "attempts": 2,
+    "console_sha256": "551f2dfba77e05d57a8f4f08a437151d1de3a017629d0f9593e1946577495829",
+    "consumed_windows_independently_reconstructed": 2,
+    "cuda": "12.8",
+    "curriculum_slots": [
+      {
+        "atomic": 2,
+        "balance": 3,
+        "stress": 7,
+        "whole": 20
+      },
+      {
+        "atomic": 4,
+        "balance": 1,
+        "stress": 8,
+        "whole": 19
+      }
+    ],
+    "full_checkpoint_loaded_and_state_checked": true,
+    "gate_evaluated": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "initial_selection_correct": 146,
+    "initial_selection_not_comparable_to_old_cohort": true,
+    "initial_selection_only": true,
+    "initial_selection_questions": 192,
+    "losses": [
+      3.1742241620626714,
+      2.928148662121575
+    ],
+    "not_an_improvement_claim": true,
+    "optimized_target_tokens": 14107,
+    "optimized_tokens_by_operator": {
+      "+": 6702,
+      "-": 7405
+    },
+    "optimizer_scheduler_scaler_rng_cursor_present": true,
+    "parameters": 46148096,
+    "precision": "float16",
+    "python_hash_seed": "42",
+    "question_only_prefixes_verified": 192,
+    "report_sha256": "cb532e200cb98b78f723051a02b6d39b476ed44f528da6f8a8a28f6e0ed2a74e",
+    "run_directory": "artifacts/context-arithmetic-v1/production-smoke/20261205T175112832900Z-context-arithmetic-v1-seed42-bae121e6",
+    "torch": "2.9.1+cu128",
+    "updates": 2
+  },
+  "protocol_and_source_committed_before_production_evaluation": true,
+  "protocol_sha256": "a7580df38855e60555fe8771ffa3b630717b3ca659792d027650a4ca0afeb79c",
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "source_checkpoint_sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b",
+  "status": "local_handoff_verified_full_training_pending",
+  "tests": {
+    "focused_new_tests": {
+      "log_sha256": "c033f646860248e858c57d49f4f0c8bc147727a02eb1e504e2aed22fadac2f91",
+      "passed": 10,
+      "seconds": 58.25
+    },
+    "full_suite": {
+      "log_sha256": "443f66860526a948d3cebfc76195b6b342d45f4f59bb3ee83be593e021fd2ff4",
+      "passed": 1204,
+      "seconds": 391.85
+    },
+    "ruff_and_formatting": true
+  },
+  "threshold_or_calibration_fitting": false,
+  "timezone": "Asia/Bangkok",
+  "wp11_freeze_commit": "06f06404734af09411f45d4d6f69ae7cb49ac92a"
+}

@@ -145,6 +145,10 @@ The subsequent [arithmetic-context and role-language diagnosis](docs/binding_mec
 finds correct standalone primitives, wrong whole-context state choices, and strong
 capitalization/order sensitivity. It changes no weights and separates conditional
 gold-prefix measurements from raw inference.
+The next [contextual arithmetic handoff](docs/context_arithmetic.md) adds decimal
+decomposition, local calculation before state emission, contextual stress sampling
+and casing/order augmentation. Its development groups are explicitly reused;
+dedicated Colab/Kaggle notebooks provide the fixed-budget training entry points.
 
 For the original bounded RNG/environment acceptance:
 
