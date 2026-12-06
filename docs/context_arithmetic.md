@@ -1,5 +1,10 @@
 # Contextual arithmetic v1: training handoff
 
+The user has completed the run. See the
+[completed result review](context_arithmetic_completed.md). This original handoff
+and frozen protocol retain their prior design; preparation checks below are
+separate from the completed cloud result.
+
 This experiment follows the [mechanism diagnosis](binding_mechanism_diagnosis.md):
 the selected model solves the probed standalone columns but makes state/extraction
 errors inside complete problems, and interpretation is sensitive to label casing

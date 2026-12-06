@@ -149,6 +149,10 @@ The next [contextual arithmetic handoff](docs/context_arithmetic.md) adds decima
 decomposition, local calculation before state emission, contextual stress sampling
 and casing/order augmentation. Its development groups are explicitly reused;
 dedicated Colab/Kaggle notebooks provide the fixed-budget training entry points.
+The [completed contextual result](docs/context_arithmetic_completed.md) verifies
+406/576 -> 533/576 and passes the main development screen at selected step 400.
+Offset accuracy declines from 119/128 to 115/128; this regression and the reused
+development scope remain explicit. Confidence-stopping efficacy is not established.
 
 For the original bounded RNG/environment acceptance:
 
