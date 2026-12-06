@@ -475,7 +475,7 @@ if __name__ == "__main__":
     for name in ("archive", "model", "output"):
         p.add_argument("--" + name, required=True, type=Path)
     p.add_argument(
-        "--prepared", type=Path, default=ROOT / "artifacts/context-arithmetic-v1/data-paired-final"
+        "--prepared", type=Path, default=ROOT / "artifacts/context-arithmetic-v1/data-frozen"
     )
     p.add_argument("--regenerate", action="store_true")
     p.add_argument("--replay-plan", type=Path)
