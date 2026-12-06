@@ -1,0 +1,43 @@
+{
+  "all_archive_predictions_rescored": true,
+  "archive_sha256": "27183845687f2edacfcfcb4b320d615da55700ac03317342f64c499cd705dcca",
+  "batch_size": 8,
+  "batches": {
+    "gate": [
+      10,
+      15,
+      20,
+      25,
+      46,
+      52,
+      64
+    ],
+    "offset_gate": [
+      5,
+      11
+    ],
+    "selection": [
+      0,
+      5,
+      8,
+      14,
+      16,
+      22
+    ]
+  },
+  "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+  "date": "2026-12-06",
+  "fingerprint": "0e07a20477354558d5ed03f3c89a1d95a8a4911be7477c805a3aa8f74dbd5321",
+  "full_regeneration": false,
+  "new_completions": 192,
+  "questions_per_checkpoint_partition": {
+    "gate": 56,
+    "offset_gate": 16,
+    "selection": 48
+  },
+  "schema_version": 1,
+  "scope": "Bounded original-batch replay on explicitly reused development cohorts",
+  "seed": 20261206,
+  "selected_model_sha256": "0bbddc083d908581b1dde6034000d518c133f4a4933d4f80f008b71d877b3e29",
+  "selection_uses_reference_metadata_not_model_correctness": true
+}
