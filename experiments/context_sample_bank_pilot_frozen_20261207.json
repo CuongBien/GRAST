@@ -1,0 +1,392 @@
+{
+  "budget": {
+    "greedy": 28,
+    "max_completions": 956,
+    "max_generated_tokens": 367104,
+    "repeat_probes": 32,
+    "sampled": 896
+  },
+  "checkpoint_sha256": "0bbddc083d908581b1dde6034000d518c133f4a4933d4f80f008b71d877b3e29",
+  "config_sha256": "fc25da8f4d5a79b1bed98f91dc4e6857fb7767b89028df9349efc0d7ac374208",
+  "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+  "fingerprint": "3a00b2d74021574693ec1c8538204db4b3632968255a2a08f4b7df4783253e90",
+  "inputs": {
+    "artifacts/checkpoints/context-arithmetic-2000-selected-400/evidence/audit/audit.json": "932e2d23b1250afbf24068ef167515905d8ff755a08cc1e5f8e9b727d7c6e721",
+    "artifacts/checkpoints/context-arithmetic-2000-selected-400/evidence/audit/summary/artifacts/offset-baseline.jsonl": "6a3e8d434d7814d77ea768799d8fde303aea8606095d6914ccc9f2770dcd307b",
+    "artifacts/checkpoints/context-arithmetic-2000-selected-400/evidence/audit/summary/artifacts/offset-selected.jsonl": "6566ddb4062600a646648145fb95cb810a7ce058bf39d4bc0b3abcb871fb8c64",
+    "artifacts/context-arithmetic-v1/data-frozen/gate.jsonl": "002b6bec385d34d83414dfa2cc375b001e5e5087e3f029de5db6d6b684892ef3",
+    "artifacts/context-arithmetic-v1/data-frozen/offset_gate.jsonl": "668a3b12585447a21eab7d9853f5978cb6b63c0c98671dfba22700011565c5ab"
+  },
+  "name": "context-selected400-sample-bank-pilot-v1",
+  "questions_sha256": "c100c8914752b617991a7764e9e3be42f4bca718c1a3ef8b5cc8651088230a58",
+  "references_sha256": "0d7c9e181447e1d0e0e29517ea22fbafd979bd6e9c064e15ac6a5c7222052f28",
+  "scope": "reused_observed_development_not_heldout",
+  "script_sha256": "18405ba84d1204c099f7d4801f68b42c4c4f8ef825b590e4ada7a1c2dce8eff9",
+  "selection": [
+    {
+      "group": "pair-67b4ee42e1065089620e058c9273573c82052f38af151b71fb3e2198610e0ef2",
+      "operands": [
+        46,
+        42
+      ],
+      "operator": "+",
+      "original_question_id": "context-5c72281b9ce23e37670cde57d1df15e22f4db397393c1751b3d199260c32f02e",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-af31cca633ba93f89c054105f92be773",
+      "regime": "medium-medium-add",
+      "template": "fields_noun_first_lr"
+    },
+    {
+      "group": "pair-67b4ee42e1065089620e058c9273573c82052f38af151b71fb3e2198610e0ef2",
+      "operands": [
+        46,
+        42
+      ],
+      "operator": "-",
+      "original_question_id": "context-83298e6db1c12c4e1092d0a17927d14062f92caafc9eb8b1e6392cb53cd1a1b3",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-b37bf6ad7af6a4cce614954504caa7f8",
+      "regime": "medium-medium-sub",
+      "template": "r1"
+    },
+    {
+      "group": "pair-eef50a2b81612bfdb38f0b3e99ce816a8bc509471df2abde21fa625497c3c4cc",
+      "operands": [
+        43,
+        96
+      ],
+      "operator": "+",
+      "original_question_id": "context-f0aeaf78f31ac908612f98cf400eeb67781aa45c2c4d60fd958d15eeacb72f5c",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-c1b99596886f633ade006b92154a3f3e",
+      "regime": "medium-medium-add",
+      "template": "lower_fields_noun_first_rl"
+    },
+    {
+      "group": "pair-eef50a2b81612bfdb38f0b3e99ce816a8bc509471df2abde21fa625497c3c4cc",
+      "operands": [
+        43,
+        96
+      ],
+      "operator": "-",
+      "original_question_id": "context-30fda559b911394ba63260434427020d622945e3589a951285041f6ae6776182",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-5a2b6dc30bc02aac6e25d4766ef3e529",
+      "regime": "medium-medium-sub",
+      "template": "hand_lower_first_rl"
+    },
+    {
+      "group": "pair-d3d59b02dd11418e35875ed963369718fbc8885426e87cf15505871fdb428b52",
+      "operands": [
+        152,
+        38
+      ],
+      "operator": "+",
+      "original_question_id": "context-c3d0f4b29d6f29281c411c99765985b303d27644574dab1f926d64342dc8f755",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-88d6a821c93c74dc8b1d8c5eb9bbe3b5",
+      "regime": "medium-three-add",
+      "template": "lower_fields_noun_first_lr"
+    },
+    {
+      "group": "pair-d3d59b02dd11418e35875ed963369718fbc8885426e87cf15505871fdb428b52",
+      "operands": [
+        152,
+        38
+      ],
+      "operator": "-",
+      "original_question_id": "context-d35e615a54e8920a13fe146c768c47841afc6e51e87f353f38be8f78a6467bf2",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-10c51ba90e56395fd0cb135d3dc54d84",
+      "regime": "medium-three-sub",
+      "template": "fields_noun_first_rl"
+    },
+    {
+      "group": "pair-4fc3986c8fc2085b77a169c755dee8c29c28c81ff204d556335d83d46d611600",
+      "operands": [
+        32,
+        198
+      ],
+      "operator": "+",
+      "original_question_id": "context-90f3977cd9560e730425dafaec08639c3520cc1bb5feb7f82f753ce7998de3a9",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-bbc69b7f749367e2327cbd944357ba72",
+      "regime": "medium-three-add",
+      "template": "sentence_hand_lower_rl"
+    },
+    {
+      "group": "pair-4fc3986c8fc2085b77a169c755dee8c29c28c81ff204d556335d83d46d611600",
+      "operands": [
+        32,
+        198
+      ],
+      "operator": "-",
+      "original_question_id": "context-56917c0902cc9ec9fc19c9c39d70de433068642a46d55229a6f6f9c2e443b24b",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-daa8fd507f4a7b42aeabf8ba0371e63e",
+      "regime": "medium-three-sub",
+      "template": "sentence_hand_lower_lr"
+    },
+    {
+      "group": "pair-148ac60c472c190bbc9add1abe75fedc153cb2de1f6941269ead4d62c72b4fbf",
+      "operands": [
+        42,
+        30
+      ],
+      "operator": "+",
+      "original_question_id": "context-7bea4335bd6ba024df9fee842916868011bbd6e11041d3e63febb1252dced930",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-b56cbb8e9d28d328a4294d76ba6bf5ba",
+      "regime": "small-medium-add",
+      "template": "sentence_operand_lower_rl"
+    },
+    {
+      "group": "pair-148ac60c472c190bbc9add1abe75fedc153cb2de1f6941269ead4d62c72b4fbf",
+      "operands": [
+        42,
+        30
+      ],
+      "operator": "-",
+      "original_question_id": "context-236400471847ff38972f95db9dbecf1cdd9fc4efd697d9fee53589ac50e9313f",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-1ca87e989fc63ce8ff4a01ce6babc613",
+      "regime": "small-medium-sub",
+      "template": "sentence_operand_lower_lr"
+    },
+    {
+      "group": "pair-83dadd73e5651f49bba31d1a0893297d093f07e7efa25c6a70a41097d1dcfeef",
+      "operands": [
+        29,
+        95
+      ],
+      "operator": "+",
+      "original_question_id": "context-5029da0e6909c341e4c323cb4e043080ba47e28bd5f228bcac2ab7bc5d514be1",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-792d3e1d0b014fe528e1ba1e1a326acf",
+      "regime": "small-medium-add",
+      "template": "symbolic"
+    },
+    {
+      "group": "pair-83dadd73e5651f49bba31d1a0893297d093f07e7efa25c6a70a41097d1dcfeef",
+      "operands": [
+        29,
+        95
+      ],
+      "operator": "-",
+      "original_question_id": "context-8e23cb9555838920cf2088c9219d2c399390e520cce20a79a69686998c0f9188",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-6f31c3c3b0cba6ca4eef8f7bece86f86",
+      "regime": "small-medium-sub",
+      "template": "hand_lower_first_lr"
+    },
+    {
+      "group": "pair-d3afbb08fb3f6c6697259a5cbece9a9738c85d194acf0e001db138c5b495af45",
+      "operands": [
+        22,
+        8
+      ],
+      "operator": "+",
+      "original_question_id": "context-cf999530cfad69c92ab57d311716f272a47de26957d08ae1190222113fa5ddc7",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-6a520170927bccd79944367bf7b249b1",
+      "regime": "small-small-add",
+      "template": "r1"
+    },
+    {
+      "group": "pair-d3afbb08fb3f6c6697259a5cbece9a9738c85d194acf0e001db138c5b495af45",
+      "operands": [
+        22,
+        8
+      ],
+      "operator": "-",
+      "original_question_id": "context-611fc443efacde73e052a118aba17140a83e30769df45574b4c8b0f31a5c2645",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-a8c622849ad7e274e6a7514ebf2c9ec3",
+      "regime": "small-small-sub",
+      "template": "fields_noun_first_lr"
+    },
+    {
+      "group": "pair-936ff6b23dc2079b8b77ed48aac1bc787abafb1b43f725d0cd5c4580cdc3d114",
+      "operands": [
+        2,
+        20
+      ],
+      "operator": "+",
+      "original_question_id": "context-a160062b58be56c27a02fda2a22cf3239aa8999aa016bb88affe2f9e6022fcbc",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-152f787362761fa03377c342dea33c39",
+      "regime": "small-small-add",
+      "template": "hand_lower_first_rl"
+    },
+    {
+      "group": "pair-936ff6b23dc2079b8b77ed48aac1bc787abafb1b43f725d0cd5c4580cdc3d114",
+      "operands": [
+        2,
+        20
+      ],
+      "operator": "-",
+      "original_question_id": "context-04ab59fb0549610918e2a020964eb811025d5db87d154bd0975c51877f7a8092",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-8ccf5c95663b9c711cdbd8022146afb7",
+      "regime": "small-small-sub",
+      "template": "lower_fields_noun_first_rl"
+    },
+    {
+      "group": "pair-7140bc8da143d6421da681b4d46e2ed2a6e1edc94bcbab6d582816fc5c5def54",
+      "operands": [
+        100,
+        5
+      ],
+      "operator": "+",
+      "original_question_id": "context-71503ec9b6c6200515b8f0757b16231fb69682cc024c4d3a7fe52afdbb547a7d",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-9eea4f0a2af227df13fbab0456a8cc8f",
+      "regime": "small-three-add",
+      "template": "fields_noun_first_rl"
+    },
+    {
+      "group": "pair-7140bc8da143d6421da681b4d46e2ed2a6e1edc94bcbab6d582816fc5c5def54",
+      "operands": [
+        100,
+        5
+      ],
+      "operator": "-",
+      "original_question_id": "context-97e11c4e0609466b9c95683ba006f031a2354d4ecc488882d822ca5efdd7f775",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-6b52fc3cb3d9fb991c387ff71bd46d25",
+      "regime": "small-three-sub",
+      "template": "lower_fields_noun_first_lr"
+    },
+    {
+      "group": "pair-17f723932dd36467714dee981069867acb90e7e8147064001c984588ca53ac58",
+      "operands": [
+        9,
+        113
+      ],
+      "operator": "+",
+      "original_question_id": "context-cf5f3030cb184eb12eb2bbcc934dfcbd8fd8fec9de050a33c449328e4c9fa317",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-787210ae4f23e17cdf63efa47271e964",
+      "regime": "small-three-add",
+      "template": "sentence_hand_lower_lr"
+    },
+    {
+      "group": "pair-17f723932dd36467714dee981069867acb90e7e8147064001c984588ca53ac58",
+      "operands": [
+        9,
+        113
+      ],
+      "operator": "-",
+      "original_question_id": "context-28807245e842f5c969dbf9a957d2009df4020d00a05387d5627f1a16bac643fa",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-cca7aea5ba7f80abf8c74bb2b6e38e56",
+      "regime": "small-three-sub",
+      "template": "sentence_hand_lower_rl"
+    },
+    {
+      "group": "pair-891cd26479036b4fa99134970199f3514cbb78831d6f21200d25587d66216df6",
+      "operands": [
+        155,
+        134
+      ],
+      "operator": "+",
+      "original_question_id": "context-73daa8494fa792d86d6d1775e55a720b9b969f7662989983223c8ee7ea484a22",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-6b95a5ee2370754c41241ed9828a8d89",
+      "regime": "three-three-add",
+      "template": "sentence_operand_lower_lr"
+    },
+    {
+      "group": "pair-891cd26479036b4fa99134970199f3514cbb78831d6f21200d25587d66216df6",
+      "operands": [
+        155,
+        134
+      ],
+      "operator": "-",
+      "original_question_id": "context-e44fef6691ad7b8af0d8ec0630571fbee0ff0794051de57a27e059e914da08fa",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-51aae1241a206f5d08fc163942f056fe",
+      "regime": "three-three-sub",
+      "template": "sentence_operand_lower_rl"
+    },
+    {
+      "group": "pair-5542f987deaf54e5d248eb991fafc66a72d6ee2420cc26a7f419243477d54215",
+      "operands": [
+        154,
+        191
+      ],
+      "operator": "+",
+      "original_question_id": "context-d8674cd078dd601ab9102b47554661099418fd55babaf4a7be4e0baf0126104f",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-0a33f3666011df24cc72f8e03f80a168",
+      "regime": "three-three-add",
+      "template": "hand_lower_first_lr"
+    },
+    {
+      "group": "pair-5542f987deaf54e5d248eb991fafc66a72d6ee2420cc26a7f419243477d54215",
+      "operands": [
+        154,
+        191
+      ],
+      "operator": "-",
+      "original_question_id": "context-42db822a8d7dadeb4926906b7b8e105c1d7bc675b41f0d083c7b7afbf885f864",
+      "panel": "metadata_core",
+      "question_id": "context-pilot-edeacbfa69f1537dbb3c6d8cbb4eedd2",
+      "regime": "three-three-sub",
+      "template": "symbolic"
+    },
+    {
+      "group": "pair-382fcd88c2f7e4f6dd43b2b3a85cc971449eb3c967fc818113ee92e989e07bc3",
+      "operands": [
+        136,
+        173
+      ],
+      "operator": "-",
+      "original_question_id": "context-547cf834060a19c3ec46bf82a65f02c8a9091fc0f471e4732552105ab6399e1e",
+      "panel": "targeted_offset_regressions",
+      "question_id": "context-pilot-cd4e95ab7cac80c14d4432d1870e42d5",
+      "regime": "three-three-sub",
+      "template": "r1"
+    },
+    {
+      "group": "pair-76d3bc2f1287179dcc80408e26c9e145bdfadd9998c71b470de64112884831a2",
+      "operands": [
+        35,
+        143
+      ],
+      "operator": "-",
+      "original_question_id": "context-2a0706a3db8fb40a4049298bf2d09eca4e58ec0ba780250037b7466599e7e011",
+      "panel": "targeted_offset_regressions",
+      "question_id": "context-pilot-6e8167e03d3c9796ece3598e65ebf829",
+      "regime": "medium-three-sub",
+      "template": "r1"
+    },
+    {
+      "group": "pair-1d86cd7657a6969a9ea961e39415d78cbcdb517e712876a912c81c2ffcb203d5",
+      "operands": [
+        184,
+        180
+      ],
+      "operator": "-",
+      "original_question_id": "context-a9960b10dc6dfd4825854667ef66bb59525db89e7d3bbb9e4cbb9fe2fc0725ae",
+      "panel": "targeted_offset_regressions",
+      "question_id": "context-pilot-356e2d2e2f9d64a535015c3954af0489",
+      "regime": "three-three-sub",
+      "template": "r1"
+    },
+    {
+      "group": "pair-c4facf772bb018470c6720b5577b37b2762534ff2ae935f4ba46bf7404ed2e06",
+      "operands": [
+        178,
+        173
+      ],
+      "operator": "-",
+      "original_question_id": "context-1517bbc2adab0ec3c18dd40326a4cbdf3ea440f201367c0b6ae68c7f616f4aae",
+      "panel": "targeted_offset_regressions",
+      "question_id": "context-pilot-386722cff73103339c37f05368a7e987",
+      "regime": "three-three-sub",
+      "template": "r1"
+    }
+  ],
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3"
+}

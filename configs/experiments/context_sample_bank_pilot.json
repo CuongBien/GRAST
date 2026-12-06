@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "name": "context-selected400-sample-bank-pilot-v1",
+  "prepared": "artifacts/context-arithmetic-v1/data-frozen",
+  "audit": "artifacts/checkpoints/context-arithmetic-2000-selected-400/evidence/audit",
+  "assets": "configs/demo/context_arithmetic_400.json",
+  "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+  "package_fingerprint": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+  "output": "artifacts/context-sample-bank-pilot/v1",
+  "selection_seed": 42,
+  "trial_seeds": [42, 43],
+  "candidates_per_question": 16,
+  "batch_size": 8,
+  "precision": "float32",
+  "generation": {
+    "max_new_tokens": 384,
+    "do_sample": true,
+    "temperature": 0.8,
+    "top_k": 40,
+    "top_p": 0.95
+  },
+  "fixed_k": [1, 2, 4, 8, 16],
+  "core_questions": 24,
+  "diagnostic_questions": 4,
+  "max_completions": 956
+}
