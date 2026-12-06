@@ -1,0 +1,1789 @@
+{
+  "analysis_sources_sha256": {
+    "scripts/analyze_context_arithmetic_result.py": "a3c7ee9313a4825a80877376ca11484ae84733bca1777026496ab5dc8177512e",
+    "scripts/analyze_context_sample_bank_pilot.py": "36a518b41bde50ed31fbbe28d4a14ba625b8c7a80da348d877365442edbffbfd",
+    "scripts/analyze_operator_binding_result.py": "658a4005e759e27b717b73288dd80edd83cb5c81a48b93741fdb4e8cb298b273"
+  },
+  "bank_fingerprint": "4554b7f498a36a9a3a7f04b65bd51f5eae036e3cfbf3bb5510e61d706fffb585",
+  "by_panel": {
+    "metadata_core": {
+      "correct_candidate_but_numeric_vote_wrong_trials": 0,
+      "k1_primary_correct_k16_primary_wrong_trials": 0,
+      "no_primary_correct_in_either_trial": 1,
+      "numeric_vote_correct_but_representative_format_invalid_trials": 0,
+      "questions": 24,
+      "wrong_numeric_vote_at_least_80pct_agreement_trials": 0
+    },
+    "targeted_offset_regressions": {
+      "correct_candidate_but_numeric_vote_wrong_trials": 4,
+      "k1_primary_correct_k16_primary_wrong_trials": 1,
+      "no_primary_correct_in_either_trial": 0,
+      "numeric_vote_correct_but_representative_format_invalid_trials": 0,
+      "questions": 4,
+      "wrong_numeric_vote_at_least_80pct_agreement_trials": 2
+    }
+  },
+  "greedy_archived_exact_generated_ids": 28,
+  "interpretation_correct_candidates": 896,
+  "questions": [
+    {
+      "expected_answer": "88",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "88",
+      "greedy_primary_correct": true,
+      "operands": [
+        46,
+        42
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "operation: addition; Left operand: 46; right operand: 42. What is the result?",
+      "question_id": "context-pilot-af31cca633ba93f89c054105f92be773",
+      "regime": "medium-medium-add",
+      "template": "fields_noun_first_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "88": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3344,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "88",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "88": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3344,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "88",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "4",
+      "greedy_joint_verified": false,
+      "greedy_predicted_answer": "-1",
+      "greedy_primary_correct": false,
+      "operands": [
+        46,
+        42
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "R1 is the difference of 46 and 42. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-b37bf6ad7af6a4cce614954504caa7f8",
+      "regime": "medium-medium-sub",
+      "template": "r1",
+      "trials": [
+        {
+          "answer_counts": {
+            "-1": 12,
+            "9": 4
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": null,
+          "first_visible_difference_counts": {
+            "Order": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3844,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 0,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 0,
+          "numeric_plurality_answer": "-1",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 0,
+          "primary_plurality_correct": false,
+          "seed": 42,
+          "winner_votes": 12
+        },
+        {
+          "answer_counts": {
+            "-1": 6,
+            "9": 10
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": null,
+          "first_visible_difference_counts": {
+            "Order": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4090,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 0,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 0,
+          "numeric_plurality_answer": "9",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 0,
+          "primary_plurality_correct": false,
+          "seed": 43,
+          "winner_votes": 10
+        }
+      ]
+    },
+    {
+      "expected_answer": "139",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "139",
+      "greedy_primary_correct": true,
+      "operands": [
+        43,
+        96
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "operation: addition; right operand: 96; left operand: 43. What is the result?",
+      "question_id": "context-pilot-c1b99596886f633ade006b92154a3f3e",
+      "regime": "medium-medium-add",
+      "template": "lower_fields_noun_first_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "139": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3408,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "139",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "139": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3408,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "139",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-53",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "-53",
+      "greedy_primary_correct": true,
+      "operands": [
+        43,
+        96
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "operation: subtraction; right-hand value: 96; left-hand value: 43. What is the result?",
+      "question_id": "context-pilot-5a2b6dc30bc02aac6e25d4766ef3e529",
+      "regime": "medium-medium-sub",
+      "template": "hand_lower_first_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "-53": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4272,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-53",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-53": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4272,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-53",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "190",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "190",
+      "greedy_primary_correct": true,
+      "operands": [
+        152,
+        38
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "operation: addition; left operand: 152; right operand: 38. What is the result?",
+      "question_id": "context-pilot-88d6a821c93c74dc8b1d8c5eb9bbe3b5",
+      "regime": "medium-three-add",
+      "template": "lower_fields_noun_first_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "190": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3440,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "190",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "190": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3440,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "190",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "114",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "114",
+      "greedy_primary_correct": true,
+      "operands": [
+        152,
+        38
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "operation: subtraction; right operand: 38; Left operand: 152. What is the result?",
+      "question_id": "context-pilot-10c51ba90e56395fd0cb135d3dc54d84",
+      "regime": "medium-three-sub",
+      "template": "fields_noun_first_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "114": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4368,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "114",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "114": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4368,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "114",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "230",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "230",
+      "greedy_primary_correct": true,
+      "operands": [
+        32,
+        198
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "For addition, the right-hand value is 198 and the left-hand value is 32. Apply it to left then right.",
+      "question_id": "context-pilot-bbc69b7f749367e2327cbd944357ba72",
+      "regime": "medium-three-add",
+      "template": "sentence_hand_lower_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "230": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3456,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "230",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "230": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3456,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "230",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-166",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "-166",
+      "greedy_primary_correct": true,
+      "operands": [
+        32,
+        198
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "For subtraction, the left-hand value is 32 and the right-hand value is 198. Apply it to left then right.",
+      "question_id": "context-pilot-daa8fd507f4a7b42aeabf8ba0371e63e",
+      "regime": "medium-three-sub",
+      "template": "sentence_hand_lower_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "-166": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4368,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-166",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-166": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4368,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-166",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "72",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "72",
+      "greedy_primary_correct": true,
+      "operands": [
+        42,
+        30
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "For addition, the right operand is 30 and the left operand is 42. Apply it to left then right.",
+      "question_id": "context-pilot-b56cbb8e9d28d328a4294d76ba6bf5ba",
+      "regime": "small-medium-add",
+      "template": "sentence_operand_lower_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "72": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3344,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "72",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "72": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3344,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "72",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "12",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "12",
+      "greedy_primary_correct": true,
+      "operands": [
+        42,
+        30
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "For subtraction, the left operand is 42 and the right operand is 30. Apply it to left then right.",
+      "question_id": "context-pilot-1ca87e989fc63ce8ff4a01ce6babc613",
+      "regime": "small-medium-sub",
+      "template": "sentence_operand_lower_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "12": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4240,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "12",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "12": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4240,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "12",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "124",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "124",
+      "greedy_primary_correct": true,
+      "operands": [
+        29,
+        95
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "What is 29 + 95?",
+      "question_id": "context-pilot-792d3e1d0b014fe528e1ba1e1a326acf",
+      "regime": "small-medium-add",
+      "template": "symbolic",
+      "trials": [
+        {
+          "answer_counts": {
+            "124": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3424,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "124",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "124": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3424,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "124",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-66",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "-66",
+      "greedy_primary_correct": true,
+      "operands": [
+        29,
+        95
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "operation: subtraction; left-hand value: 29; right-hand value: 95. What is the result?",
+      "question_id": "context-pilot-6f31c3c3b0cba6ca4eef8f7bece86f86",
+      "regime": "small-medium-sub",
+      "template": "hand_lower_first_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "-66": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4304,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-66",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-66": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4304,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-66",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "30",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "30",
+      "greedy_primary_correct": true,
+      "operands": [
+        22,
+        8
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "R1 is the sum of 22 and 8. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-6a520170927bccd79944367bf7b249b1",
+      "regime": "small-small-add",
+      "template": "r1",
+      "trials": [
+        {
+          "answer_counts": {
+            "30": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3296,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "30",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "30": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3296,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "30",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "14",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "14",
+      "greedy_primary_correct": true,
+      "operands": [
+        22,
+        8
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "operation: subtraction; Left operand: 22; right operand: 8. What is the result?",
+      "question_id": "context-pilot-a8c622849ad7e274e6a7514ebf2c9ec3",
+      "regime": "small-small-sub",
+      "template": "fields_noun_first_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "14": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4224,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "14",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "14": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4224,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "14",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "22",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "22",
+      "greedy_primary_correct": true,
+      "operands": [
+        2,
+        20
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "operation: addition; right-hand value: 20; left-hand value: 2. What is the result?",
+      "question_id": "context-pilot-152f787362761fa03377c342dea33c39",
+      "regime": "small-small-add",
+      "template": "hand_lower_first_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "22": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3296,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "22",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "22": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3296,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "22",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-18",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "-18",
+      "greedy_primary_correct": true,
+      "operands": [
+        2,
+        20
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "operation: subtraction; right operand: 20; left operand: 2. What is the result?",
+      "question_id": "context-pilot-8ccf5c95663b9c711cdbd8022146afb7",
+      "regime": "small-small-sub",
+      "template": "lower_fields_noun_first_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "-18": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4256,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-18",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-18": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4256,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-18",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "105",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "105",
+      "greedy_primary_correct": true,
+      "operands": [
+        100,
+        5
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "operation: addition; right operand: 5; Left operand: 100. What is the result?",
+      "question_id": "context-pilot-9eea4f0a2af227df13fbab0456a8cc8f",
+      "regime": "small-three-add",
+      "template": "fields_noun_first_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "105": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3296,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "105",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "105": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3296,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "105",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "95",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "95",
+      "greedy_primary_correct": true,
+      "operands": [
+        100,
+        5
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "operation: subtraction; left operand: 100; right operand: 5. What is the result?",
+      "question_id": "context-pilot-6b52fc3cb3d9fb991c387ff71bd46d25",
+      "regime": "small-three-sub",
+      "template": "lower_fields_noun_first_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "95": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4256,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "95",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "95": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4256,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "95",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "122",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "122",
+      "greedy_primary_correct": true,
+      "operands": [
+        9,
+        113
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "For addition, the left-hand value is 9 and the right-hand value is 113. Apply it to left then right.",
+      "question_id": "context-pilot-787210ae4f23e17cdf63efa47271e964",
+      "regime": "small-three-add",
+      "template": "sentence_hand_lower_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "122": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3408,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "122",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "122": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3408,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "122",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-104",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "-104",
+      "greedy_primary_correct": true,
+      "operands": [
+        9,
+        113
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "For subtraction, the right-hand value is 113 and the left-hand value is 9. Apply it to left then right.",
+      "question_id": "context-pilot-cca7aea5ba7f80abf8c74bb2b6e38e56",
+      "regime": "small-three-sub",
+      "template": "sentence_hand_lower_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "-104": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4304,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-104",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-104": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4304,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-104",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "289",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "289",
+      "greedy_primary_correct": true,
+      "operands": [
+        155,
+        134
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "For addition, the left operand is 155 and the right operand is 134. Apply it to left then right.",
+      "question_id": "context-pilot-6b95a5ee2370754c41241ed9828a8d89",
+      "regime": "three-three-add",
+      "template": "sentence_operand_lower_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "289": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3488,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "289",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "289": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3488,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "289",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "21",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "21",
+      "greedy_primary_correct": true,
+      "operands": [
+        155,
+        134
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "For subtraction, the right operand is 134 and the left operand is 155. Apply it to left then right.",
+      "question_id": "context-pilot-51aae1241a206f5d08fc163942f056fe",
+      "regime": "three-three-sub",
+      "template": "sentence_operand_lower_rl",
+      "trials": [
+        {
+          "answer_counts": {
+            "21": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4336,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "21",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "21": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4336,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "21",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "345",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "345",
+      "greedy_primary_correct": true,
+      "operands": [
+        154,
+        191
+      ],
+      "operator": "+",
+      "panel": "metadata_core",
+      "question": "operation: addition; left-hand value: 154; right-hand value: 191. What is the result?",
+      "question_id": "context-pilot-0a33f3666011df24cc72f8e03f80a168",
+      "regime": "three-three-add",
+      "template": "hand_lower_first_lr",
+      "trials": [
+        {
+          "answer_counts": {
+            "345": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3504,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "345",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "345": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 3504,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "345",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-37",
+      "greedy_joint_verified": true,
+      "greedy_predicted_answer": "-37",
+      "greedy_primary_correct": true,
+      "operands": [
+        154,
+        191
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "What is 154 - 191?",
+      "question_id": "context-pilot-edeacbfa69f1537dbb3c6d8cbb4eedd2",
+      "regime": "three-three-sub",
+      "template": "symbolic",
+      "trials": [
+        {
+          "answer_counts": {
+            "-37": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4400,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-37",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-37": 16
+          },
+          "distinct_valid_answers": 1,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "none": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4400,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 16,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 16,
+          "numeric_plurality_answer": "-37",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 16,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 16
+        }
+      ]
+    },
+    {
+      "expected_answer": "-37",
+      "greedy_joint_verified": false,
+      "greedy_predicted_answer": "-38",
+      "greedy_primary_correct": false,
+      "operands": [
+        136,
+        173
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 136 and 173. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-cd4e95ab7cac80c14d4432d1870e42d5",
+      "regime": "three-three-sub",
+      "template": "r1",
+      "trials": [
+        {
+          "answer_counts": {
+            "-37": 5,
+            "-38": 11
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4400,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 5,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 5,
+          "numeric_plurality_answer": "-38",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 5,
+          "primary_plurality_correct": false,
+          "seed": 42,
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "-37": 8,
+            "-38": 8
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "U0": 8,
+            "none": 8
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4400,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 8,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 8,
+          "numeric_plurality_answer": "-37",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 8,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 8
+        }
+      ]
+    },
+    {
+      "expected_answer": "-108",
+      "greedy_joint_verified": false,
+      "greedy_predicted_answer": "-109",
+      "greedy_primary_correct": false,
+      "operands": [
+        35,
+        143
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 35 and 143. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-6e8167e03d3c9796ece3598e65ebf829",
+      "regime": "medium-three-sub",
+      "template": "r1",
+      "trials": [
+        {
+          "answer_counts": {
+            "-108": 5,
+            "-109": 11
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": 2,
+          "first_visible_difference_counts": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4352,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 5,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 5,
+          "numeric_plurality_answer": "-109",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 5,
+          "primary_plurality_correct": false,
+          "seed": 42,
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "-108": 6,
+            "-109": 10
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": 3,
+          "first_visible_difference_counts": {
+            "U0": 10,
+            "none": 6
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4352,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 6,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 6,
+          "numeric_plurality_answer": "-109",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 6,
+          "primary_plurality_correct": false,
+          "seed": 43,
+          "winner_votes": 10
+        }
+      ]
+    },
+    {
+      "expected_answer": "4",
+      "greedy_joint_verified": false,
+      "greedy_predicted_answer": "96",
+      "greedy_primary_correct": false,
+      "operands": [
+        184,
+        180
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 184 and 180. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-356e2d2e2f9d64a535015c3954af0489",
+      "regime": "three-three-sub",
+      "template": "r1",
+      "trials": [
+        {
+          "answer_counts": {
+            "4": 1,
+            "96": 15
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": 14,
+          "first_visible_difference_counts": {
+            "Order": 15,
+            "none": 1
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4391,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 1,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 1,
+          "numeric_plurality_answer": "96",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 1,
+          "primary_plurality_correct": false,
+          "seed": 42,
+          "winner_votes": 15
+        },
+        {
+          "answer_counts": {
+            "9": 1,
+            "96": 15
+          },
+          "distinct_valid_answers": 2,
+          "first_primary_correct_index": null,
+          "first_visible_difference_counts": {
+            "Order": 16
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4397,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 0,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 0,
+          "numeric_plurality_answer": "96",
+          "numeric_plurality_correct": false,
+          "primary_correct_candidates": 0,
+          "primary_plurality_correct": false,
+          "seed": 43,
+          "winner_votes": 15
+        }
+      ]
+    },
+    {
+      "expected_answer": "5",
+      "greedy_joint_verified": false,
+      "greedy_predicted_answer": "85",
+      "greedy_primary_correct": false,
+      "operands": [
+        178,
+        173
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 178 and 173. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-386722cff73103339c37f05368a7e987",
+      "regime": "three-three-sub",
+      "template": "r1",
+      "trials": [
+        {
+          "answer_counts": {
+            "5": 9,
+            "8": 1,
+            "85": 5,
+            "9": 1
+          },
+          "distinct_valid_answers": 4,
+          "first_primary_correct_index": 0,
+          "first_visible_difference_counts": {
+            "Order": 15,
+            "none": 1
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4333,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 1,
+          "k1_primary_correct": true,
+          "numeric_correct_candidates": 9,
+          "numeric_plurality_answer": "5",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 9,
+          "primary_plurality_correct": true,
+          "seed": 42,
+          "winner_votes": 9
+        },
+        {
+          "answer_counts": {
+            "5": 9,
+            "85": 6,
+            "95": 1
+          },
+          "distinct_valid_answers": 3,
+          "first_primary_correct_index": 3,
+          "first_visible_difference_counts": {
+            "Order": 12,
+            "none": 4
+          },
+          "format_valid_candidates": 16,
+          "generated_tokens": 4337,
+          "interpretation_correct_candidates": 16,
+          "joint_verified_candidates": 4,
+          "k1_primary_correct": false,
+          "numeric_correct_candidates": 9,
+          "numeric_plurality_answer": "5",
+          "numeric_plurality_correct": true,
+          "primary_correct_candidates": 9,
+          "primary_plurality_correct": true,
+          "seed": 43,
+          "winner_votes": 9
+        }
+      ]
+    }
+  ],
+  "replay_fingerprint": "8d19e08918fe2724c6f6498de970e0038071a48863ade0abf2dcb87517a14ff1",
+  "report_sha256": "0828f05b91c463f8a9d170716d25148b141e784aea380814bda0808803849d45",
+  "scope": "descriptive_reused_development_not_calibration"
+}

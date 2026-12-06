@@ -43,6 +43,9 @@ Thumbs.db
 /artifacts/binding-mechanism-diagnosis/
 /artifacts/context-arithmetic-v1/
 /artifacts/context-sample-bank-pilot/
+/artifacts/test-context-pilot-*/
+/artifacts/arithmetic-repair-audit/
+/artifacts/subtraction-diagnosis/
 /artifacts/t-ds-*/
 /artifacts/t-ar-*/
 /artifacts/reproduction/

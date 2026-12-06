@@ -19,6 +19,11 @@ SPEC = importlib.util.spec_from_file_location(
 )
 pilot = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(pilot)
+STAGE_SPEC = importlib.util.spec_from_file_location(
+    "context_stages", ROOT / "scripts/analyze_context_arithmetic_result.py"
+)
+stages = importlib.util.module_from_spec(STAGE_SPEC)
+STAGE_SPEC.loader.exec_module(stages)
 
 
 def classify(trials):
@@ -96,6 +101,15 @@ def analyze(config, output):
                 "numeric_correct_candidates": sum(s["numeric_exact"] for s in ss),
                 "joint_verified_candidates": sum(s["joint_verified"] for s in ss),
                 "format_valid_candidates": sum(s["format_valid"] for s in ss),
+                "interpretation_correct_candidates": sum(s["interpretation_correct"] for s in ss),
+                "first_visible_difference_counts": dict(
+                    Counter(
+                        (parts["first_difference"] or "none")
+                        if parts["style"] == "context"
+                        else parts["style"]
+                        for parts in (stages.visible_stages(s, refs[qid]) for s in ss)
+                    )
+                ),
                 "first_primary_correct_index": next(
                     (i for i, s in enumerate(ss) if s["correct"]), None
                 ),
@@ -116,11 +130,30 @@ def analyze(config, output):
                 "generated_tokens": decision["observed_generated_tokens"],
             }
         )
+    audit_art = ROOT / cfg["audit"] / "summary/artifacts"
+    archived = {
+        r["question_id"]: r
+        for part in ("gate", "offset")
+        for r in pilot.rows(audit_art / f"{part}-selected.jsonl")
+    }
     evidence = {
         "scope": "descriptive_reused_development_not_calibration",
         "report_sha256": file_sha256(root / "report.json"),
         "bank_fingerprint": report["bank_fingerprint"],
         "replay_fingerprint": report["replay_fingerprint"],
+        "interpretation_correct_candidates": sum(s["interpretation_correct"] for s in scored),
+        "greedy_archived_exact_generated_ids": sum(
+            g["generated_ids"] == archived[refs[qid]["original_question_id"]]["generated_ids"]
+            for qid, g in greedy.items()
+        ),
+        "analysis_sources_sha256": {
+            name: file_sha256(ROOT / name)
+            for name in (
+                "scripts/analyze_context_sample_bank_pilot.py",
+                "scripts/analyze_context_arithmetic_result.py",
+                "scripts/analyze_operator_binding_result.py",
+            )
+        },
         "by_panel": {
             p: classify([d["trials"] for d in details.values() if d["panel"] == p])
             for p in pilot.PANELS

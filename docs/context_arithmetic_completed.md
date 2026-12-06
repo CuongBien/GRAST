@@ -1,5 +1,10 @@
 # Contextual arithmetic v1: completed result review
 
+Follow-up: the [development sample-bank pilot](context_sample_bank_pilot.md) preserves
+this checkpoint and result, adds multi-seed sampling/replay, and separates missing
+coverage from plurality-selection failures. It does not replace this audit or the
+original confidence evaluation.
+
 The selected checkpoint improves the same 576-question development panel from
 **406/576 (70.49%) to 533/576 (92.53%)**, and passes the predeclared main
 development screen. The five previously persistent arithmetic failures are now

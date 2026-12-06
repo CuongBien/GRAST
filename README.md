@@ -154,6 +154,12 @@ The [completed contextual result](docs/context_arithmetic_completed.md) verifies
 Offset accuracy declines from 119/128 to 115/128; this regression and the reused
 development scope remain explicit. Confidence-stopping efficacy is not established.
 
+The [contextual sample-bank pilot](docs/context_sample_bank_pilot.md) adds 896 ordered
+candidates and 280 fixed-K replay decisions for selected400. Its 24-question metadata
+core stays at 23/24 for greedy and every K; four separately reported regression cases
+show correct candidates that plurality can miss, including a wrong answer with 15/16
+agreement. This is development feasibility evidence; no confidence threshold is fitted.
+
 For the original bounded RNG/environment acceptance:
 
 ```text
