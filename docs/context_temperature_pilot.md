@@ -35,6 +35,9 @@ No reserved confidence question/answer payload or test set is opened.
 | Full budget | 4,992 sampled + 96 repeat probes + 52 greedy = 5,140 completions |
 | Maximum token budget | 1,973,760 generated tokens before any interrupted-attempt retries |
 
+An initial notebook Run All also executes the separate 50-completion smoke: 5,190
+nominal completions in total. A resumed notebook reuses an already completed smoke.
+
 The full matrix takes several hours depending on GPU. One GPU is used even when Kaggle
 exposes two T4s. All temperatures are regenerated under the same runtime; previous RTX
 pilot rows are not mixed into a cloud baseline. The private per-question/batch seed recipe
@@ -128,10 +131,46 @@ Build the kit and frontends from the repository with the matching local assets:
 ```powershell
 .venv/Scripts/python.exe scripts/build_context_temperature_pilot.py
 .venv/Scripts/python.exe scripts/build_context_temperature_notebooks.py
-.venv/Scripts/python.exe scripts/verify_context_temperature_notebooks.py --kit dist/context-temperature-pilot-v1/kit --output artifacts/context-temperature-pilot-v1/local-notebook-check
+.venv/Scripts/python.exe scripts/verify_context_temperature_notebooks.py --kit dist/context-temperature-pilot-v1/kit --output artifacts/context-temperature-pilot-v1/repeated-notebook-check
 ```
 
 The kit builder rejects an existing destination rather than overwriting a frozen handoff.
 The portable worker's `run --mode smoke|full`, `verify`, and `export --zip ...` commands
 are identical between local, Colab and Kaggle. The original pilot, paper and weights are
 preserved. Full findings will be audited after the results ZIP is returned.
+
+## Completed local handoff verification
+
+The final kit passes 59 focused tests (pilot, bank and replay; 17.34 seconds), plus Ruff
+lint/format checks. Tiny CPU checkpoints establish that merged shards match continuous
+generation exactly, and that duplicate/corrupt/mixed-contract shards are rejected.
+Interrupted writes are retained within the explicit output root. Paired gain/loss and
+cost calculations, notebook compilation, and raw-greedy export inclusion are tested.
+The full repository suite was not rerun because library code is unchanged.
+
+The actual setup/runtime/run/export cells of both notebook frontends were exercised
+locally using the real selected400 model, RTX 4060 Laptop GPU, FP32 and a fresh isolated
+copy of the pinned wheel. The final smoke generated 24 bank candidates, 24 repeat-probe
+completions and two greedy completions across all three temperatures. All repeated IDs
+and raw log-probabilities match exactly, including the matching merged-bank prefixes;
+all 24 replay decisions verify. The second frontend reuses committed shards without
+resampling and reproduces the report byte-for-byte. Both produce the 84-file results
+ZIP with raw greedy and reusable banks, without model weights or duplicate shards.
+
+An initial preflight caught a missing `greedy.jsonl` export allowlist entry. It was fixed,
+the kit/checksums were rebuilt, and the final fresh 50-completion verification above
+passed before handoff. The incomplete preflight and its old kit remain local for audit.
+The accepted final kit SHA-256 is
+`22daa139f3b1f06d110ac9d7e2864dab18685dc58b10183d4be8cafe7d2e7f8d`.
+
+No actual Colab/Kaggle acquisition, pip installation or browser download was executed;
+those cells were compiled and reviewed. The full 4,992-candidate matrix is still pending.
+Smoke results are interface checks, not evidence for a temperature/accuracy claim.
+The original bank, model, `main` and WP11 freeze are preserved; no threshold was fitted.
+
+Receipts: `experiments/context_temperature_pilot_frozen_20261207.json`,
+`experiments/context_temperature_pilot_handoff_20261207.json` and
+`experiments/context_temperature_pilot_validation_20261207.json`.
+The final raw local check is under
+`artifacts/context-temperature-pilot-v1/local-notebook-check-final/`.
+Use a new output directory for another local verification.
