@@ -1,5 +1,9 @@
 # Context selected400: expanded development temperature pilot
 
+**Completed and audited:** see [final results and stage 1 closure](grast_stage1_closure.md).
+The preparation/verification narrative below records the original handoff state;
+the full matrix is now complete and experiment collection is closed.
+
 Frozen on 2026-12-07, after the [24-question pilot](context_sample_bank_pilot.md).
 This phase prepares a reproducible GPU handoff and verifies the notebook interfaces
 locally. The full temperature experiment is pending the user's Colab/Kaggle run.

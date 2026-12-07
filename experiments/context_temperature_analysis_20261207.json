@@ -1,0 +1,1222 @@
+{
+  "all_greedy_failure_cases": [
+    {
+      "cohort": "retained_core",
+      "expected_answer": "4",
+      "greedy_answer": "-1",
+      "operands": [
+        46,
+        42
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "R1 is the difference of 46 and 42. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-b37bf6ad7af6a4cce614954504caa7f8",
+      "trials": [
+        {
+          "answer_counts": {
+            "-1": 13,
+            "9": 3
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 3803,
+          "verified_draws": 0,
+          "winner": "-1",
+          "winner_votes": 13
+        },
+        {
+          "answer_counts": {
+            "-1": 11,
+            "9": 5
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 3885,
+          "verified_draws": 0,
+          "winner": "-1",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "-1": 11,
+            "9": 5
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 3885,
+          "verified_draws": 0,
+          "winner": "-1",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "-1": 9,
+            "9": 7
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 3967,
+          "verified_draws": 0,
+          "winner": "-1",
+          "winner_votes": 9
+        },
+        {
+          "answer_counts": {
+            "-1": 10,
+            "9": 5,
+            "99": 1
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 3,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 3967,
+          "verified_draws": 0,
+          "winner": "-1",
+          "winner_votes": 10
+        },
+        {
+          "answer_counts": {
+            "-1": 6,
+            "4": 3,
+            "9": 7
+          },
+          "correct_draws": 3,
+          "coverage": true,
+          "distinct_valid_answers": 3,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4107,
+          "verified_draws": 0,
+          "winner": "9",
+          "winner_votes": 7
+        }
+      ]
+    },
+    {
+      "cohort": "added_core",
+      "expected_answer": "37",
+      "greedy_answer": "38",
+      "operands": [
+        42,
+        5
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "For subtraction, the left operand is 42 and the right operand is 5. Apply it to left then right.",
+      "question_id": "context-pilot-f063b783de8016b39394a5cd7ccd81dd",
+      "trials": [
+        {
+          "answer_counts": {
+            "37": 3,
+            "38": 13
+          },
+          "correct_draws": 3,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 13,
+            "none": 3
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 4224,
+          "verified_draws": 3,
+          "winner": "38",
+          "winner_votes": 13
+        },
+        {
+          "answer_counts": {
+            "38": 16
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 1,
+          "first_visible_difference": {
+            "U0": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 4224,
+          "verified_draws": 0,
+          "winner": "38",
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "37": 6,
+            "38": 10
+          },
+          "correct_draws": 6,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 10,
+            "none": 6
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 4224,
+          "verified_draws": 6,
+          "winner": "38",
+          "winner_votes": 10
+        },
+        {
+          "answer_counts": {
+            "37": 5,
+            "38": 11
+          },
+          "correct_draws": 5,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 4224,
+          "verified_draws": 5,
+          "winner": "38",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "37": 7,
+            "38": 9
+          },
+          "correct_draws": 7,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 9,
+            "none": 7
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 4224,
+          "verified_draws": 7,
+          "winner": "38",
+          "winner_votes": 9
+        },
+        {
+          "answer_counts": {
+            "37": 5,
+            "38": 11
+          },
+          "correct_draws": 5,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4224,
+          "verified_draws": 5,
+          "winner": "38",
+          "winner_votes": 11
+        }
+      ]
+    },
+    {
+      "cohort": "added_core",
+      "expected_answer": "-79",
+      "greedy_answer": "-89",
+      "operands": [
+        21,
+        100
+      ],
+      "operator": "-",
+      "panel": "metadata_core",
+      "question": "For subtraction, the right-hand value is 100 and the left-hand value is 21. Apply it to left then right.",
+      "question_id": "context-pilot-bcedf68fee0e4823313abe379581f007",
+      "trials": [
+        {
+          "answer_counts": {
+            "-79": 2,
+            "-89": 14
+          },
+          "correct_draws": 2,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "T0": 14,
+            "none": 2
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 4336,
+          "verified_draws": 2,
+          "winner": "-89",
+          "winner_votes": 14
+        },
+        {
+          "answer_counts": {
+            "-89": 16
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 1,
+          "first_visible_difference": {
+            "T0": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 4336,
+          "verified_draws": 0,
+          "winner": "-89",
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-79": 3,
+            "-89": 13
+          },
+          "correct_draws": 3,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "T0": 13,
+            "none": 3
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 4336,
+          "verified_draws": 3,
+          "winner": "-89",
+          "winner_votes": 13
+        },
+        {
+          "answer_counts": {
+            "-89": 16
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 1,
+          "first_visible_difference": {
+            "T0": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 4336,
+          "verified_draws": 0,
+          "winner": "-89",
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "-79": 4,
+            "-89": 12
+          },
+          "correct_draws": 4,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "T0": 12,
+            "none": 4
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 4336,
+          "verified_draws": 4,
+          "winner": "-89",
+          "winner_votes": 12
+        },
+        {
+          "answer_counts": {
+            "-79": 1,
+            "-89": 15
+          },
+          "correct_draws": 1,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "T0": 15,
+            "none": 1
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4336,
+          "verified_draws": 1,
+          "winner": "-89",
+          "winner_votes": 15
+        }
+      ]
+    },
+    {
+      "cohort": "regression",
+      "expected_answer": "-37",
+      "greedy_answer": "-38",
+      "operands": [
+        136,
+        173
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 136 and 173. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-cd4e95ab7cac80c14d4432d1870e42d5",
+      "trials": [
+        {
+          "answer_counts": {
+            "-37": 5,
+            "-38": 11
+          },
+          "correct_draws": 5,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 4400,
+          "verified_draws": 5,
+          "winner": "-38",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "-37": 5,
+            "-38": 11
+          },
+          "correct_draws": 5,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 4400,
+          "verified_draws": 5,
+          "winner": "-38",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "-37": 8,
+            "-38": 8
+          },
+          "correct_draws": 8,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 8,
+            "none": 8
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 4400,
+          "verified_draws": 8,
+          "winner": "-37",
+          "winner_votes": 8
+        },
+        {
+          "answer_counts": {
+            "-37": 8,
+            "-38": 8
+          },
+          "correct_draws": 8,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 8,
+            "none": 8
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 4400,
+          "verified_draws": 8,
+          "winner": "-37",
+          "winner_votes": 8
+        },
+        {
+          "answer_counts": {
+            "-37": 9,
+            "-38": 7
+          },
+          "correct_draws": 9,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 7,
+            "none": 9
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 4400,
+          "verified_draws": 9,
+          "winner": "-37",
+          "winner_votes": 9
+        },
+        {
+          "answer_counts": {
+            "-37": 10,
+            "-38": 6
+          },
+          "correct_draws": 10,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 6,
+            "none": 10
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4400,
+          "verified_draws": 10,
+          "winner": "-37",
+          "winner_votes": 10
+        }
+      ]
+    },
+    {
+      "cohort": "regression",
+      "expected_answer": "-108",
+      "greedy_answer": "-109",
+      "operands": [
+        35,
+        143
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 35 and 143. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-6e8167e03d3c9796ece3598e65ebf829",
+      "trials": [
+        {
+          "answer_counts": {
+            "-108": 4,
+            "-109": 12
+          },
+          "correct_draws": 4,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 12,
+            "none": 4
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 4352,
+          "verified_draws": 4,
+          "winner": "-109",
+          "winner_votes": 12
+        },
+        {
+          "answer_counts": {
+            "-108": 3,
+            "-109": 13
+          },
+          "correct_draws": 3,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 13,
+            "none": 3
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 4352,
+          "verified_draws": 3,
+          "winner": "-109",
+          "winner_votes": 13
+        },
+        {
+          "answer_counts": {
+            "-108": 4,
+            "-109": 12
+          },
+          "correct_draws": 4,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 12,
+            "none": 4
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 4352,
+          "verified_draws": 4,
+          "winner": "-109",
+          "winner_votes": 12
+        },
+        {
+          "answer_counts": {
+            "-108": 4,
+            "-109": 12
+          },
+          "correct_draws": 4,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 12,
+            "none": 4
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 4352,
+          "verified_draws": 4,
+          "winner": "-109",
+          "winner_votes": 12
+        },
+        {
+          "answer_counts": {
+            "-108": 7,
+            "-109": 9
+          },
+          "correct_draws": 7,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 9,
+            "none": 7
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 4352,
+          "verified_draws": 7,
+          "winner": "-109",
+          "winner_votes": 9
+        },
+        {
+          "answer_counts": {
+            "-108": 5,
+            "-109": 11
+          },
+          "correct_draws": 5,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "U0": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4352,
+          "verified_draws": 5,
+          "winner": "-109",
+          "winner_votes": 11
+        }
+      ]
+    },
+    {
+      "cohort": "regression",
+      "expected_answer": "4",
+      "greedy_answer": "96",
+      "operands": [
+        184,
+        180
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 184 and 180. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-356e2d2e2f9d64a535015c3954af0489",
+      "trials": [
+        {
+          "answer_counts": {
+            "96": 16
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 1,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 4400,
+          "verified_draws": 0,
+          "winner": "96",
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "96": 16
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 1,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 4400,
+          "verified_draws": 0,
+          "winner": "96",
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "96": 16
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 1,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 4398,
+          "verified_draws": 0,
+          "winner": "96",
+          "winner_votes": 16
+        },
+        {
+          "answer_counts": {
+            "9": 1,
+            "96": 15
+          },
+          "correct_draws": 0,
+          "coverage": false,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 4395,
+          "verified_draws": 0,
+          "winner": "96",
+          "winner_votes": 15
+        },
+        {
+          "answer_counts": {
+            "-7": 3,
+            "4": 2,
+            "94": 2,
+            "96": 9
+          },
+          "correct_draws": 2,
+          "coverage": true,
+          "distinct_valid_answers": 4,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 4384,
+          "verified_draws": 0,
+          "winner": "96",
+          "winner_votes": 9
+        },
+        {
+          "answer_counts": {
+            "4": 3,
+            "9": 1,
+            "96": 12
+          },
+          "correct_draws": 3,
+          "coverage": true,
+          "distinct_valid_answers": 3,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4373,
+          "verified_draws": 0,
+          "winner": "96",
+          "winner_votes": 12
+        }
+      ]
+    },
+    {
+      "cohort": "regression",
+      "expected_answer": "5",
+      "greedy_answer": "85",
+      "operands": [
+        178,
+        173
+      ],
+      "operator": "-",
+      "panel": "targeted_offset_regressions",
+      "question": "R1 is the difference of 178 and 173. What is R1? Give only the numeric answer.",
+      "question_id": "context-pilot-386722cff73103339c37f05368a7e987",
+      "trials": [
+        {
+          "answer_counts": {
+            "5": 5,
+            "85": 11
+          },
+          "correct_draws": 5,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 42,
+          "temperature": 0.4,
+          "tokens": 4365,
+          "verified_draws": 0,
+          "winner": "85",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "5": 2,
+            "85": 14
+          },
+          "correct_draws": 2,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 16
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": false,
+          "primary_correct": false,
+          "seed": 43,
+          "temperature": 0.4,
+          "tokens": 4386,
+          "verified_draws": 0,
+          "winner": "85",
+          "winner_votes": 14
+        },
+        {
+          "answer_counts": {
+            "5": 10,
+            "8": 1,
+            "85": 4,
+            "9": 1
+          },
+          "correct_draws": 10,
+          "coverage": true,
+          "distinct_valid_answers": 4,
+          "first_visible_difference": {
+            "Order": 13,
+            "none": 3
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 42,
+          "temperature": 0.8,
+          "tokens": 4326,
+          "verified_draws": 3,
+          "winner": "5",
+          "winner_votes": 10
+        },
+        {
+          "answer_counts": {
+            "5": 8,
+            "85": 7,
+            "9": 1
+          },
+          "correct_draws": 8,
+          "coverage": true,
+          "distinct_valid_answers": 3,
+          "first_visible_difference": {
+            "Order": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 43,
+          "temperature": 0.8,
+          "tokens": 4342,
+          "verified_draws": 5,
+          "winner": "5",
+          "winner_votes": 8
+        },
+        {
+          "answer_counts": {
+            "5": 11,
+            "8": 1,
+            "85": 2,
+            "9": 1,
+            "95": 1
+          },
+          "correct_draws": 11,
+          "coverage": true,
+          "distinct_valid_answers": 5,
+          "first_visible_difference": {
+            "Order": 11,
+            "none": 5
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 42,
+          "temperature": 1.2,
+          "tokens": 4319,
+          "verified_draws": 5,
+          "winner": "5",
+          "winner_votes": 11
+        },
+        {
+          "answer_counts": {
+            "5": 12,
+            "85": 4
+          },
+          "correct_draws": 12,
+          "coverage": true,
+          "distinct_valid_answers": 2,
+          "first_visible_difference": {
+            "Order": 7,
+            "none": 9
+          },
+          "format_valid": 16,
+          "interpretation_correct": 16,
+          "numeric_correct": true,
+          "primary_correct": true,
+          "seed": 43,
+          "temperature": 1.2,
+          "tokens": 4316,
+          "verified_draws": 9,
+          "winner": "5",
+          "winner_votes": 12
+        }
+      ]
+    }
+  ],
+  "by_panel_seed": [
+    {
+      "candidates": 768,
+      "correct_draws": 725,
+      "coverage_but_wrong_plurality": 2,
+      "format_valid": 768,
+      "interpretation_correct": 768,
+      "panel": "metadata_core",
+      "questions": 48,
+      "seed": 42,
+      "temperature": 0.4,
+      "verified_draws": 710,
+      "wrong_with_at_least_80pct_agreement": 3
+    },
+    {
+      "candidates": 768,
+      "correct_draws": 720,
+      "coverage_but_wrong_plurality": 0,
+      "format_valid": 768,
+      "interpretation_correct": 768,
+      "panel": "metadata_core",
+      "questions": 48,
+      "seed": 43,
+      "temperature": 0.4,
+      "verified_draws": 704,
+      "wrong_with_at_least_80pct_agreement": 2
+    },
+    {
+      "candidates": 64,
+      "correct_draws": 14,
+      "coverage_but_wrong_plurality": 3,
+      "format_valid": 64,
+      "interpretation_correct": 64,
+      "panel": "targeted_offset_regressions",
+      "questions": 4,
+      "seed": 42,
+      "temperature": 0.4,
+      "verified_draws": 9,
+      "wrong_with_at_least_80pct_agreement": 1
+    },
+    {
+      "candidates": 64,
+      "correct_draws": 10,
+      "coverage_but_wrong_plurality": 3,
+      "format_valid": 64,
+      "interpretation_correct": 64,
+      "panel": "targeted_offset_regressions",
+      "questions": 4,
+      "seed": 43,
+      "temperature": 0.4,
+      "verified_draws": 8,
+      "wrong_with_at_least_80pct_agreement": 3
+    },
+    {
+      "candidates": 768,
+      "correct_draws": 727,
+      "coverage_but_wrong_plurality": 2,
+      "format_valid": 768,
+      "interpretation_correct": 768,
+      "panel": "metadata_core",
+      "questions": 48,
+      "seed": 42,
+      "temperature": 0.8,
+      "verified_draws": 717,
+      "wrong_with_at_least_80pct_agreement": 1
+    },
+    {
+      "candidates": 768,
+      "correct_draws": 722,
+      "coverage_but_wrong_plurality": 1,
+      "format_valid": 768,
+      "interpretation_correct": 768,
+      "panel": "metadata_core",
+      "questions": 48,
+      "seed": 43,
+      "temperature": 0.8,
+      "verified_draws": 710,
+      "wrong_with_at_least_80pct_agreement": 1
+    },
+    {
+      "candidates": 64,
+      "correct_draws": 22,
+      "coverage_but_wrong_plurality": 1,
+      "format_valid": 64,
+      "interpretation_correct": 64,
+      "panel": "targeted_offset_regressions",
+      "questions": 4,
+      "seed": 42,
+      "temperature": 0.8,
+      "verified_draws": 15,
+      "wrong_with_at_least_80pct_agreement": 1
+    },
+    {
+      "candidates": 64,
+      "correct_draws": 20,
+      "coverage_but_wrong_plurality": 1,
+      "format_valid": 64,
+      "interpretation_correct": 64,
+      "panel": "targeted_offset_regressions",
+      "questions": 4,
+      "seed": 43,
+      "temperature": 0.8,
+      "verified_draws": 17,
+      "wrong_with_at_least_80pct_agreement": 1
+    },
+    {
+      "candidates": 768,
+      "correct_draws": 718,
+      "coverage_but_wrong_plurality": 2,
+      "format_valid": 768,
+      "interpretation_correct": 766,
+      "panel": "metadata_core",
+      "questions": 48,
+      "seed": 42,
+      "temperature": 1.2,
+      "verified_draws": 708,
+      "wrong_with_at_least_80pct_agreement": 0
+    },
+    {
+      "candidates": 768,
+      "correct_draws": 720,
+      "coverage_but_wrong_plurality": 3,
+      "format_valid": 768,
+      "interpretation_correct": 767,
+      "panel": "metadata_core",
+      "questions": 48,
+      "seed": 43,
+      "temperature": 1.2,
+      "verified_draws": 705,
+      "wrong_with_at_least_80pct_agreement": 1
+    },
+    {
+      "candidates": 64,
+      "correct_draws": 29,
+      "coverage_but_wrong_plurality": 2,
+      "format_valid": 64,
+      "interpretation_correct": 64,
+      "panel": "targeted_offset_regressions",
+      "questions": 4,
+      "seed": 42,
+      "temperature": 1.2,
+      "verified_draws": 21,
+      "wrong_with_at_least_80pct_agreement": 0
+    },
+    {
+      "candidates": 64,
+      "correct_draws": 30,
+      "coverage_but_wrong_plurality": 2,
+      "format_valid": 64,
+      "interpretation_correct": 64,
+      "panel": "targeted_offset_regressions",
+      "questions": 4,
+      "seed": 43,
+      "temperature": 1.2,
+      "verified_draws": 24,
+      "wrong_with_at_least_80pct_agreement": 0
+    }
+  ],
+  "scope": "postdecision_descriptive_development_only"
+}

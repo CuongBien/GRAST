@@ -1,5 +1,12 @@
 # WP11 writing workspace
 
+The [final eight-page report](../../output/pdf/grast_paper_final.pdf) preserves the original
+seven-page IEEE report and appends the dated final development audit. Its separate
+[appendix](../../output/pdf/grast_final_addendum.pdf) and
+[closure notes](../defense/closure_notes.md) distinguish historical and follow-up cohorts.
+Rebuild the final plot/appendix with `python scripts/build_stage1_closure_materials.py`
+after installing the document requirements. No model inference is performed.
+
 WP11.1 contains the updated two-page proposal and planning/evidence package.
 WP11.2 adds the **7-page English IEEE two-column report**, including references.
 

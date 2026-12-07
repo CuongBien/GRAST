@@ -1,5 +1,13 @@
 # GRAST
 
+**Stage 1 research collection closed on 7 December 2026.**
+See the [final result and stopping checklist](docs/grast_stage1_closure.md),
+[eight-page report with dated final appendix](output/pdf/grast_paper_final.pdf),
+and [current defense notes](reports/defense/closure_notes.md).
+The final audit covers 4,992 candidates and 1,560 replay decisions. Greedy is 45/48
+on the reused development core; K=4 reaches 46/48 at T=0.8/1.2 in both seeds,
+while K=16 returns to 45/48. Calibrated/held-out efficacy remains unestablished.
+
 **When Does Confidence-Gated Test-Time Scaling Fail? A Study of Reliability and
 Compute Efficiency in Small Language Models.**
 
@@ -160,9 +168,9 @@ core stays at 23/24 for greedy and every K; four separately reported regression 
 show correct candidates that plurality can miss, including a wrong answer with 15/16
 agreement. This is development feasibility evidence; no confidence threshold is fitted.
 
-The [expanded temperature pilot handoff](docs/context_temperature_pilot.md) freezes
-48 core prompts plus four regressions at temperatures 0.4/0.8/1.2. Its Colab/Kaggle
-notebooks stream logs and resume complete shards; the full experiment is pending.
+The [expanded temperature pilot](docs/context_temperature_pilot.md) has completed
+48 core prompts plus four regressions at temperatures 0.4/0.8/1.2. Its audited final
+results and explicit stop decision are in the [closure report](docs/grast_stage1_closure.md).
 
 For the original bounded RNG/environment acceptance:
 
