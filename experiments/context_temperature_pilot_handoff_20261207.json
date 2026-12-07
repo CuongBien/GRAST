@@ -8,10 +8,10 @@
     "full_repeat_probes": 96,
     "smoke_completions": 50
   },
-  "kit_bytes": 187393534,
+  "kit_bytes": 187393539,
   "kit_filename": "grast-context-temperature-pilot-v1.zip",
-  "kit_fingerprint": "7c9dccfbfaec0df76406d335786e002ff6cb86f2c6b385d78d7ccd558a1e3be8",
-  "kit_sha256": "463819b205c6db64a5604fd84771e18ea521b1ff2ed16ad6c981633cfd61c6b0",
-  "manifest_sha256": "b0fba0974fc998c7a705d29b1a8e39f1116f0621898394db5f255d68e9e5ae58",
+  "kit_fingerprint": "4065506160523f63ceaf6100e61f3db28eee0aa825ceca5a5cd33862097b391e",
+  "kit_sha256": "22daa139f3b1f06d110ac9d7e2864dab18685dc58b10183d4be8cafe7d2e7f8d",
+  "manifest_sha256": "2f308294c1185526f876811773e7a442a8c02f34b2e3c66fc228744ba3bdd696",
   "source_model_sha256": "0bbddc083d908581b1dde6034000d518c133f4a4933d4f80f008b71d877b3e29"
 }

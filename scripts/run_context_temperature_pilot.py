@@ -662,6 +662,7 @@ def export(root, destination):
         "run.log.jsonl",
         "generation_receipt.json",
         "report.json",
+        "greedy.jsonl",
         "scored_decisions.jsonl",
         "scored_greedy.jsonl",
         "tradeoff.csv",

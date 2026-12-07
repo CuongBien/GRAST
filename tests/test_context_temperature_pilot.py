@@ -206,12 +206,14 @@ def test_export_rejects_unexpected_weights_and_stays_outside_result_root(tmp_pat
     root = tmp_path / "result"
     root.mkdir()
     worker.write_json(root / "report.json", {"arms": [{"temperature": 0.4}]})
+    (root / "greedy.jsonl").write_text('{"generated_ids":[2]}\n')
+    (root / "tradeoff.csv").write_text("temperature,k\n0.4,1\n")
     with pytest.raises(ValueError, match="external"):
         worker.export(root, root / "bad.zip")
     archive = tmp_path / "result.zip"
     worker.export(root, archive)
     with zipfile.ZipFile(archive) as z:
-        assert z.namelist() == ["report.json"]
+        assert set(z.namelist()) == {"report.json", "greedy.jsonl", "tradeoff.csv"}
     (root / "source_model.pt").write_bytes(b"private weights")
     with pytest.raises(ValueError, match="Unexpected"):
         worker.export(root, archive)
