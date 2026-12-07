@@ -1,0 +1,11 @@
+{
+  "all_cloud_recomputed_files_byte_identical": true,
+  "model_forward_calls": 0,
+  "original_checkout_data_not_required": true,
+  "regenerated_compact_results_and_analysis_byte_identical": true,
+  "replay_decisions_verified": 1560,
+  "sampled_candidates_verified": 4992,
+  "scope": "final_handoff_extracted_outside_checkout_with_isolated_wheel",
+  "source_commit": "8ef4e6c44512167a22b98212e6def65571b53930",
+  "status": "passed"
+}
