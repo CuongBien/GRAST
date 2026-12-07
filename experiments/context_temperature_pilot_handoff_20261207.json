@@ -1,0 +1,17 @@
+{
+  "actual_full_run": false,
+  "budget": {
+    "full_candidates": 4992,
+    "full_completions": 5140,
+    "full_greedy": 52,
+    "full_max_generated_tokens": 1973760,
+    "full_repeat_probes": 96,
+    "smoke_completions": 50
+  },
+  "kit_bytes": 187393534,
+  "kit_filename": "grast-context-temperature-pilot-v1.zip",
+  "kit_fingerprint": "7c9dccfbfaec0df76406d335786e002ff6cb86f2c6b385d78d7ccd558a1e3be8",
+  "kit_sha256": "463819b205c6db64a5604fd84771e18ea521b1ff2ed16ad6c981633cfd61c6b0",
+  "manifest_sha256": "b0fba0974fc998c7a705d29b1a8e39f1116f0621898394db5f255d68e9e5ae58",
+  "source_model_sha256": "0bbddc083d908581b1dde6034000d518c133f4a4933d4f80f008b71d877b3e29"
+}

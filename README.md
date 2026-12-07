@@ -160,6 +160,10 @@ core stays at 23/24 for greedy and every K; four separately reported regression 
 show correct candidates that plurality can miss, including a wrong answer with 15/16
 agreement. This is development feasibility evidence; no confidence threshold is fitted.
 
+The [expanded temperature pilot handoff](docs/context_temperature_pilot.md) freezes
+48 core prompts plus four regressions at temperatures 0.4/0.8/1.2. Its Colab/Kaggle
+notebooks stream logs and resume complete shards; the full experiment is pending.
+
 For the original bounded RNG/environment acceptance:
 
 ```text
