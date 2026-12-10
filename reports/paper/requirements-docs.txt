@@ -1,0 +1,4 @@
+# Separate from the training runtime. Python >=3.11.
+reportlab==4.4.9
+pypdf==6.21.4
+matplotlib==3.11.2

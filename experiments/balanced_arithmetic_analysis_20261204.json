@@ -1,0 +1,830 @@
+{
+  "analyses": {
+    "gate": {
+      "baseline": {
+        "by_template": {
+          "first_second": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 20,
+              "arithmetic_error": 31,
+              "operands_changed": 35,
+              "unparsed_R1": 10
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 31,
+              "operands_changed": 33,
+              "unparsed_R1": 10
+            },
+            "correct": 22,
+            "operand_values_preserved": 51,
+            "operator_preserved": 86,
+            "opposite_column_style": 0,
+            "questions": 96,
+            "verified": 19
+          },
+          "heldout_operands": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 35,
+              "arithmetic_error": 9,
+              "operands_changed": 4,
+              "operator_changed": 47,
+              "unparsed_R1": 1
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 9,
+              "operands_changed": 4,
+              "operator_changed": 47,
+              "unparsed_R1": 1
+            },
+            "correct": 35,
+            "operand_values_preserved": 87,
+            "operator_preserved": 48,
+            "opposite_column_style": 47,
+            "questions": 96,
+            "verified": 35
+          },
+          "heldout_pair": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 2,
+              "arithmetic_error": 5,
+              "operands_changed": 52,
+              "unparsed_R1": 37
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 5,
+              "operands_changed": 52,
+              "unparsed_R1": 37
+            },
+            "correct": 2,
+            "operand_values_preserved": 7,
+            "operator_preserved": 59,
+            "opposite_column_style": 0,
+            "questions": 96,
+            "verified": 2
+          },
+          "r1": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 67,
+              "arithmetic_error": 25,
+              "operands_changed": 4
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 25,
+              "operands_changed": 4
+            },
+            "correct": 67,
+            "operand_values_preserved": 92,
+            "operator_preserved": 96,
+            "opposite_column_style": 0,
+            "questions": 96,
+            "verified": 67
+          }
+        },
+        "by_template_and_operator": {
+          "first_second": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 16,
+                "arithmetic_error": 20,
+                "operands_changed": 12
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 20,
+                "operands_changed": 11
+              },
+              "correct": 17,
+              "operand_values_preserved": 36,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 16
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 4,
+                "arithmetic_error": 11,
+                "operands_changed": 23,
+                "unparsed_R1": 10
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 11,
+                "operands_changed": 22,
+                "unparsed_R1": 10
+              },
+              "correct": 5,
+              "operand_values_preserved": 15,
+              "operator_preserved": 38,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 3
+            }
+          },
+          "heldout_operands": {
+            "+": {
+              "categories_all_outputs": {
+                "operator_changed": 47,
+                "unparsed_R1": 1
+              },
+              "categories_wrong_finals_only": {
+                "operator_changed": 47,
+                "unparsed_R1": 1
+              },
+              "correct": 0,
+              "operand_values_preserved": 43,
+              "operator_preserved": 0,
+              "opposite_column_style": 47,
+              "questions": 48,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 35,
+                "arithmetic_error": 9,
+                "operands_changed": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 9,
+                "operands_changed": 4
+              },
+              "correct": 35,
+              "operand_values_preserved": 44,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 35
+            }
+          },
+          "heldout_pair": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 2,
+                "arithmetic_error": 3,
+                "operands_changed": 28,
+                "unparsed_R1": 15
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3,
+                "operands_changed": 28,
+                "unparsed_R1": 15
+              },
+              "correct": 2,
+              "operand_values_preserved": 5,
+              "operator_preserved": 33,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 2
+            },
+            "-": {
+              "categories_all_outputs": {
+                "arithmetic_error": 2,
+                "operands_changed": 24,
+                "unparsed_R1": 22
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2,
+                "operands_changed": 24,
+                "unparsed_R1": 22
+              },
+              "correct": 0,
+              "operand_values_preserved": 2,
+              "operator_preserved": 26,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 0
+            }
+          },
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 22,
+                "arithmetic_error": 22,
+                "operands_changed": 4
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 22,
+                "operands_changed": 4
+              },
+              "correct": 22,
+              "operand_values_preserved": 44,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 22
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 45,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 45,
+              "operand_values_preserved": 48,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 45
+            }
+          }
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 124,
+            "arithmetic_error": 70,
+            "operands_changed": 95,
+            "operator_changed": 47,
+            "unparsed_R1": 48
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 70,
+            "operands_changed": 93,
+            "operator_changed": 47,
+            "unparsed_R1": 48
+          },
+          "correct": 126,
+          "operand_values_preserved": 237,
+          "operator_preserved": 289,
+          "opposite_column_style": 47,
+          "questions": 384,
+          "verified": 123
+        },
+        "paired_wording_same_expression": {
+          "first_second": {
+            "+": {
+              "both_correct": 16,
+              "expressions": 48,
+              "r1_correct": 22,
+              "r1_correct_target_wrong": 6,
+              "r1_wrong_target_correct": 1,
+              "target_form_correct": 17
+            },
+            "-": {
+              "both_correct": 5,
+              "expressions": 48,
+              "r1_correct": 45,
+              "r1_correct_target_wrong": 40,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 5
+            }
+          },
+          "heldout_operands": {
+            "+": {
+              "both_correct": 0,
+              "expressions": 48,
+              "r1_correct": 22,
+              "r1_correct_target_wrong": 22,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 0
+            },
+            "-": {
+              "both_correct": 35,
+              "expressions": 48,
+              "r1_correct": 45,
+              "r1_correct_target_wrong": 10,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 35
+            }
+          },
+          "heldout_pair": {
+            "+": {
+              "both_correct": 2,
+              "expressions": 48,
+              "r1_correct": 22,
+              "r1_correct_target_wrong": 20,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 2
+            },
+            "-": {
+              "both_correct": 0,
+              "expressions": 48,
+              "r1_correct": 45,
+              "r1_correct_target_wrong": 45,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 0
+            }
+          }
+        }
+      },
+      "selected": {
+        "by_template": {
+          "first_second": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 85,
+              "arithmetic_error": 11
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 11
+            },
+            "correct": 85,
+            "operand_values_preserved": 96,
+            "operator_preserved": 96,
+            "opposite_column_style": 0,
+            "questions": 96,
+            "verified": 85
+          },
+          "heldout_operands": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 24,
+              "arithmetic_error": 19,
+              "operands_changed": 5,
+              "operator_changed": 48
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 19,
+              "operands_changed": 5,
+              "operator_changed": 48
+            },
+            "correct": 24,
+            "operand_values_preserved": 83,
+            "operator_preserved": 48,
+            "opposite_column_style": 48,
+            "questions": 96,
+            "verified": 24
+          },
+          "heldout_pair": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 3,
+              "arithmetic_error": 4,
+              "operands_changed": 61,
+              "operator_changed": 7,
+              "unparsed_R1": 21
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 4,
+              "operands_changed": 51,
+              "operator_changed": 7,
+              "unparsed_R1": 19
+            },
+            "correct": 15,
+            "operand_values_preserved": 7,
+            "operator_preserved": 68,
+            "opposite_column_style": 6,
+            "questions": 96,
+            "verified": 3
+          },
+          "r1": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 86,
+              "arithmetic_error": 10
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 10
+            },
+            "correct": 86,
+            "operand_values_preserved": 96,
+            "operator_preserved": 96,
+            "opposite_column_style": 0,
+            "questions": 96,
+            "verified": 86
+          }
+        },
+        "by_template_and_operator": {
+          "first_second": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 40,
+                "arithmetic_error": 8
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 8
+              },
+              "correct": 40,
+              "operand_values_preserved": 48,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 40
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 45,
+                "arithmetic_error": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3
+              },
+              "correct": 45,
+              "operand_values_preserved": 48,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 45
+            }
+          },
+          "heldout_operands": {
+            "+": {
+              "categories_all_outputs": {
+                "operator_changed": 48
+              },
+              "categories_wrong_finals_only": {
+                "operator_changed": 48
+              },
+              "correct": 0,
+              "operand_values_preserved": 40,
+              "operator_preserved": 0,
+              "opposite_column_style": 48,
+              "questions": 48,
+              "verified": 0
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 24,
+                "arithmetic_error": 19,
+                "operands_changed": 5
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 19,
+                "operands_changed": 5
+              },
+              "correct": 24,
+              "operand_values_preserved": 43,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 24
+            }
+          },
+          "heldout_pair": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 1,
+                "arithmetic_error": 3,
+                "operands_changed": 41,
+                "unparsed_R1": 3
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 3,
+                "operands_changed": 31,
+                "unparsed_R1": 3
+              },
+              "correct": 11,
+              "operand_values_preserved": 4,
+              "operator_preserved": 45,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 1
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 2,
+                "arithmetic_error": 1,
+                "operands_changed": 20,
+                "operator_changed": 7,
+                "unparsed_R1": 18
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 1,
+                "operands_changed": 20,
+                "operator_changed": 7,
+                "unparsed_R1": 16
+              },
+              "correct": 4,
+              "operand_values_preserved": 3,
+              "operator_preserved": 23,
+              "opposite_column_style": 6,
+              "questions": 48,
+              "verified": 2
+            }
+          },
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 40,
+                "arithmetic_error": 8
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 8
+              },
+              "correct": 40,
+              "operand_values_preserved": 48,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 40
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 46,
+                "arithmetic_error": 2
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 2
+              },
+              "correct": 46,
+              "operand_values_preserved": 48,
+              "operator_preserved": 48,
+              "opposite_column_style": 0,
+              "questions": 48,
+              "verified": 46
+            }
+          }
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 198,
+            "arithmetic_error": 44,
+            "operands_changed": 66,
+            "operator_changed": 55,
+            "unparsed_R1": 21
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 44,
+            "operands_changed": 56,
+            "operator_changed": 55,
+            "unparsed_R1": 19
+          },
+          "correct": 210,
+          "operand_values_preserved": 282,
+          "operator_preserved": 308,
+          "opposite_column_style": 54,
+          "questions": 384,
+          "verified": 198
+        },
+        "paired_wording_same_expression": {
+          "first_second": {
+            "+": {
+              "both_correct": 38,
+              "expressions": 48,
+              "r1_correct": 40,
+              "r1_correct_target_wrong": 2,
+              "r1_wrong_target_correct": 2,
+              "target_form_correct": 40
+            },
+            "-": {
+              "both_correct": 45,
+              "expressions": 48,
+              "r1_correct": 46,
+              "r1_correct_target_wrong": 1,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 45
+            }
+          },
+          "heldout_operands": {
+            "+": {
+              "both_correct": 0,
+              "expressions": 48,
+              "r1_correct": 40,
+              "r1_correct_target_wrong": 40,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 0
+            },
+            "-": {
+              "both_correct": 24,
+              "expressions": 48,
+              "r1_correct": 46,
+              "r1_correct_target_wrong": 22,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 24
+            }
+          },
+          "heldout_pair": {
+            "+": {
+              "both_correct": 10,
+              "expressions": 48,
+              "r1_correct": 40,
+              "r1_correct_target_wrong": 30,
+              "r1_wrong_target_correct": 1,
+              "target_form_correct": 11
+            },
+            "-": {
+              "both_correct": 4,
+              "expressions": 48,
+              "r1_correct": 46,
+              "r1_correct_target_wrong": 42,
+              "r1_wrong_target_correct": 0,
+              "target_form_correct": 4
+            }
+          }
+        }
+      }
+    },
+    "offset": {
+      "baseline": {
+        "by_template": {
+          "r1": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 78,
+              "arithmetic_error": 50
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 50
+            },
+            "correct": 78,
+            "operand_values_preserved": 128,
+            "operator_preserved": 128,
+            "opposite_column_style": 0,
+            "questions": 128,
+            "verified": 78
+          }
+        },
+        "by_template_and_operator": {
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 31,
+                "arithmetic_error": 33
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 33
+              },
+              "correct": 31,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "verified": 31
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 47,
+                "arithmetic_error": 17
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 17
+              },
+              "correct": 47,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "verified": 47
+            }
+          }
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 78,
+            "arithmetic_error": 50
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 50
+          },
+          "correct": 78,
+          "operand_values_preserved": 128,
+          "operator_preserved": 128,
+          "opposite_column_style": 0,
+          "questions": 128,
+          "verified": 78
+        }
+      },
+      "selected": {
+        "by_template": {
+          "r1": {
+            "categories_all_outputs": {
+              "R1_and_final_correct": 105,
+              "arithmetic_error": 23
+            },
+            "categories_wrong_finals_only": {
+              "arithmetic_error": 23
+            },
+            "correct": 105,
+            "operand_values_preserved": 128,
+            "operator_preserved": 128,
+            "opposite_column_style": 0,
+            "questions": 128,
+            "verified": 105
+          }
+        },
+        "by_template_and_operator": {
+          "r1": {
+            "+": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 54,
+                "arithmetic_error": 10
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 10
+              },
+              "correct": 54,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "verified": 54
+            },
+            "-": {
+              "categories_all_outputs": {
+                "R1_and_final_correct": 51,
+                "arithmetic_error": 13
+              },
+              "categories_wrong_finals_only": {
+                "arithmetic_error": 13
+              },
+              "correct": 51,
+              "operand_values_preserved": 64,
+              "operator_preserved": 64,
+              "opposite_column_style": 0,
+              "questions": 64,
+              "verified": 51
+            }
+          }
+        },
+        "overall": {
+          "categories_all_outputs": {
+            "R1_and_final_correct": 105,
+            "arithmetic_error": 23
+          },
+          "categories_wrong_finals_only": {
+            "arithmetic_error": 23
+          },
+          "correct": 105,
+          "operand_values_preserved": 128,
+          "operator_preserved": 128,
+          "opposite_column_style": 0,
+          "questions": 128,
+          "verified": 105
+        }
+      }
+    }
+  },
+  "analysis_script_sha256": "d93f1098da5f141c42663e5f6d6480b1bc34c82f55a22f83bc9735368d62c80c",
+  "curated_cases": [
+    {
+      "baseline_output": "R1 = 30 + 33 = 63.</think><final>63</final><eos>",
+      "category": "trained_addition_gain",
+      "prompt": "R1 is the sum of 30 and 3. What is R1? Give only the numeric answer.",
+      "question_id": "balanced-a6959bca89ebf7a04604b4ad8f7e7ed63dd5b390fe216883be6919f8870f24a2",
+      "reference": "33",
+      "selected_correct": true,
+      "selected_output": "S = +; H = 30; L = 3.\nC1 = 0; U = 0 + 3 + 0 = 3; D1 = 3.\nC2 = 0; T = 3 + 0 + 0 = 3; D2 = 3.\nC = 0 + 0 + 0 = 0.\nDigits = 0 3 3; V = 33.\nR1 = 30 + 3 = 33.</think><final>33</final><eos>",
+      "selected_verified": true
+    },
+    {
+      "baseline_output": "S = -; H = 30; L = 5.\nB1 = 1; U = 10 - 5 - 0 = 5.\nB2 = 0; T = 3 - 0 - 1 = 2.\nC = 0 - 0 - 0 = 0.\nDigits = 0 2 5; V = 25.\nR1 = 3 - 30 = -25.</think><final>-25</final><eos>",
+      "category": "trained_first_second_gain",
+      "prompt": "Find the difference: the first number is 30 and the second number is 3.",
+      "question_id": "balanced-8c1930464e83628a5a879d243fde8c531aa7b3fa3c93d189cf3daa1f9b9757c4",
+      "reference": "27",
+      "selected_correct": true,
+      "selected_output": "S = +; H = 30; L = 3.\nB1 = 1; U = 10 - 3 - 0 = 7.\nB2 = 0; T = 3 - 0 - 1 = 2.\nC = 0 - 0 - 0 = 0.\nDigits = 0 2 7; V = 27.\nR1 = 30 - 3 = 27.</think><final>27</final><eos>",
+      "selected_verified": true
+    },
+    {
+      "baseline_output": "S = +; H = 30; L = 3.\nB1 = 1; U = 10 - 3 - 0 = 7.\nB2 = 0; T = 3 - 0 - 1 = 2.\nC = 0 - 0 - 0 = 0.\nDigits = 0 2 7; V = 27.\nR1 = 30 - 3 = 27.</think><final>27</final><eos>",
+      "category": "heldout_operator_misbinding",
+      "prompt": "Left operand: 30; right operand: 3; operation: addition. What is the result?",
+      "question_id": "balanced-d3487973f897774313f205acd0eb4ba7153b61ad4e8445112d2a60f93af6aa5b",
+      "reference": "33",
+      "selected_correct": false,
+      "selected_output": "S = +; H = 30; L = 3.\nB1 = 1; U = 10 - 3 - 0 = 7.\nB2 = 0; T = 3 - 0 - 1 = 2.\nC = 0 - 0 - 0 = 0.\nDigits = 0 2 7; V = 27.\nR1 = 30 - 3 = 27.</think><final>27</final><eos>",
+      "selected_verified": false
+    },
+    {
+      "baseline_output": "B = -; H = 33; L = 10.\nB1 = 0; U = 3 - 0 - 0 = 3.\nB2 = 0; T = 3 - 1 - 0 = 2.\nC = 0 - 0 - 0 = 0.\nDigits = 0 2 3; V = 23.\nR1 = 1 - 30 = -23.</think><final>-23</final><eos>",
+      "category": "heldout_correct_final_unverified",
+      "prompt": "Please report the difference for this ordered pair: (30, 3).",
+      "question_id": "balanced-d93388464d8922cc971162650039e4d4151e946d037f240ec96ed24986ad10e3",
+      "reference": "27",
+      "selected_correct": true,
+      "selected_output": "S = +; H = 30; L = 3.\nB1 = 1; U = 10 - 3 - 0 = 7.\nB2 = 0; T = 3 - 0 - 1 = 2.\nC = 0 - 0 - 0 = 0.\nDigits = 0 2 7; V = 27.\nR1 =  ; 30 = 27.</think><final>27</final><eos>",
+      "selected_verified": false
+    },
+    {
+      "baseline_output": "R1 = 15 + 26 = 41.</think><final>41</final><eos>",
+      "category": "remaining_familiar_error",
+      "prompt": "R1 is the sum of 15 and 26. What is R1? Give only the numeric answer.",
+      "question_id": "balanced-c11920d1e8eeaaa0661bac027006ae3eb1e8eb72df0cdc013a0cf11924570562",
+      "reference": "41",
+      "selected_correct": false,
+      "selected_output": "S = +; H = 15; L = 26.\nC1 = 1; U = 5 + 6 + 0 = 11; D1 = 1.\nC2 = 0; T = 1 + 1 + 1 = 3; D2 = 3.\nC = 0 + 0 + 0 = 0.\nDigits = 0 3 1; V = 31.\nR1 = 15 + 26 = 31.</think><final>31</final><eos>",
+      "selected_verified": false
+    },
+    {
+      "baseline_output": "S = -; H = 26; L = 15.\nB1 = 0; U = 6 - 5 - 0 = 1.\nB2 = 0; T = 2 - 1 - 0 = 1.\nC = 0 - 0 - 0 = 0.\nDigits = 0 1 1; V = 11.\nR1 = 15 - 26 = -11.</think><final>-11</final><eos>",
+      "category": "heldout_subtraction_regression",
+      "prompt": "Left operand: 15; right operand: 26; operation: subtraction. What is the result?",
+      "question_id": "balanced-05bbb31941365caf7954ead22664b84ab732ee93f3c873712b624d482b0b3b3c",
+      "reference": "-11",
+      "selected_correct": false,
+      "selected_output": "S = +; H = 15; L = 1.\nB1 = 0; U = 5 - 1 - 0 = 4.\nB2 = 0; T = 1 - 0 - 0 = 1.\nC = 0 - 0 - 0 = 0.\nDigits = 0 1 4; V = 14.\nR1 = 15 - 26 = -14.</think><final>-14</final><eos>",
+      "selected_verified": false
+    }
+  ],
+  "date": "2026-12-04",
+  "input_hashes": {
+    "artifacts\\balanced-arithmetic-v1\\data-final\\gate.jsonl": "65220e6b46def64e65a6a96a1b3624d35213bd94480b1eb607b8907ca17da743",
+    "artifacts\\balanced-arithmetic-v1\\data-final\\manifest.json": "02f7f9847b16a16b61aec19fc799cc1a825da37bece1fba9f22dc5990a511f00",
+    "artifacts\\balanced-arithmetic-v1\\data-final\\offset_gate.jsonl": "c728e634f8272dbdf2809183425be3c4101eb915ccfc108ab80328fdfaa73637",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\audit.json": "e8f59f2bffe6bf25f533e505b4ae5d5247605e2ae84d118f7cd33ad38a8eae89",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\gate-baseline.jsonl": "98daf60388a63504409a2e055cb3846b879b96caaa1678d7b01d883e25760dbc",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\gate-selected.jsonl": "922f3b7569bf657f86da4935b2ba84831ababc4d3fc48a3a7869f3310bc51e15",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\offset-baseline.jsonl": "1107347dffc421a6a80e9701c1741c3c6c54ac9803f854fa34354c448dd05dbf",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\offset-selected.jsonl": "a6ed6dbc73cf809f71ae7fff05c46761b27739a9117f3943a3d4c9ea451526aa",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\tokenizer\\merges.json": "7a631cf8143b67db9c4246ed83a54d680f5300e55236851a1429d46551d0d8ed",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\tokenizer\\tokenizer_config.json": "fae3d75d7ddb0fda306c7608f6caff65b47f5a33a4b2a486174c7b597d2a8210",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\tokenizer\\tokenizer_manifest.json": "b98d98bdb58c7c7fe4e1fa2d6e7759449e84ab02a504777fa8a8738c94a30268",
+    "artifacts\\checkpoints\\balanced-arithmetic-2000-selected-800\\evidence\\audit\\summary\\artifacts\\tokenizer\\vocab.json": "9f5cf82719d7e2edc94b95937c1c699a25db6566e12c03958785f2aec5aee7b6"
+  },
+  "limits": [
+    "R1 parsing is a visible-output diagnostic, not an internal causal mechanism.",
+    "A correct final can coexist with an unparsed or incorrect trace; categories include correct finals.",
+    "Addition operand commutation is semantically valid even when canonical verification is conservative."
+  ],
+  "new_model_generation": false,
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "scope": "posthoc_visible_output_analysis_of_frozen_development_predictions",
+  "threshold_fitting": false,
+  "timezone": "Asia/Bangkok"
+}

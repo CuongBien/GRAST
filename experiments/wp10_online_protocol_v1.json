@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "wp10-3-synchronized-online-profiling-v1",
+  "mode": "online_measured_no_gold",
+  "device": "cuda",
+  "precision": "float32",
+  "seed": 42,
+  "deterministic": true,
+  "num_threads": 1,
+  "system_matrix": {
+    "prompt_lengths": [
+      128,
+      512,
+      1024,
+      2048
+    ],
+    "new_tokens": 16,
+    "batch_size": 1,
+    "warmup": 2,
+    "repeats": 5,
+    "context_length": 2064
+  },
+  "policy_workload": {
+    "question_ids": [
+      "wp09-f5db41ae49866a70878ac0a9289f20709203879bedb699b7c081f687a0a6794e",
+      "wp09-a8f21fa4e3e8ad074cedd9ff90ed7d47cce40966e7526da544ff478f4d7cd831",
+      "wp09-87ce3a8527b6a1f6a007d15d388e7ea105188ed31ef7a5c31373311d56845e52",
+      "wp09-90af6f09afbf7ddc7f7c10f3e665795f7b6e95ff8f76b9f519af9962914b7a24"
+    ],
+    "questions_fingerprint": "8b8c5541538250d7d3081d093d98bc0a14b9635f6045983d5d4209fb86d8022d",
+    "selection_rule": "Two per source difficulty; SHA256 canonical [42,wp10.3-latency-subset-v1,question_id], no outcomes/references.",
+    "trial_seeds": [
+      42,
+      43
+    ],
+    "batch_size": 8,
+    "max_draws": 16,
+    "warmup": 1,
+    "repeats": 3,
+    "policies": [
+      {
+        "id": "fixed-k1",
+        "kind": "fixed",
+        "min_draws": 1,
+        "max_draws": 1,
+        "threshold_numerator": 1,
+        "threshold_denominator": 1
+      },
+      {
+        "id": "fixed-k4",
+        "kind": "fixed",
+        "min_draws": 4,
+        "max_draws": 4,
+        "threshold_numerator": 1,
+        "threshold_denominator": 1
+      },
+      {
+        "id": "fixed-k16",
+        "kind": "fixed",
+        "min_draws": 16,
+        "max_draws": 16,
+        "threshold_numerator": 1,
+        "threshold_denominator": 1
+      },
+      {
+        "id": "unanimous-min2",
+        "kind": "agreement",
+        "min_draws": 2,
+        "max_draws": 16,
+        "threshold_numerator": 1,
+        "threshold_denominator": 1
+      }
+    ],
+    "dedicated_greedy": true
+  },
+  "definitions": {
+    "systems": "Exact WP06 synchronized streaming-generate timer; greedy EOS-disabled fixed16; real selected900 weights, all-valid synthetic IDs. Context-only copy2064, no long-context quality claim.",
+    "policy_scheduler": "One question per launched batch of8, generated to EOS or128; batch layout/seeds match source bank. Decision consumes prefix sequentially after each completed batch; charge all launched rows, even unused suffix. Greedy is separate batch1.",
+    "policy_timing": "Warm request wall clock includes generate, logprobs, per-token CUDA sync/count observer, D2H, answer extraction/voting. Excludes checkpoint load, tokenization/H2D, report/log I/O and bank comparison.",
+    "ttft": "First generated-token readiness in first launched batch, not first final answer or policy decision.",
+    "policy_latency": "Time to final stopping decision; no offline replay time is used as inference latency.",
+    "throughput": "Actual valid generated tokens incl EOS across all launched rows / measured policy request wall time; not consumed prefix tokens.",
+    "memory": "PyTorch CUDA allocator baseline/end/peak allocated/reserved per request, reset after warmup; empty unused allocator cache outside condition timing. Whole-device telemetry separate.",
+    "order": "Cyclic policy order per question-seed condition, no simultaneous GPU tests. Keep every repeat; no best-run selection.",
+    "equivalence": "Repeated identical online requests must match token IDs/decisions. Sampled common prefixes must match across policies with shared physical batch layout. Compare stored bank after timing; record mismatch explicitly without inventing equivalence.",
+    "uncertainty": "Fixed4-question convenience subset; no accuracy or calibrated-policy efficacy, confidence interval or hardware-generalization claim. Timing is not bitwise reproducible.",
+    "deferred": "Calibrated confidence/CGES online skipped because no eligible real calibrator or locked real threshold. No new factor collection/training or held-out scoring."
+  },
+  "fingerprint": "f6c7467d08c1be55ef09d4c1c7ea1886f63ecec4d6b017755204739832702898"
+}

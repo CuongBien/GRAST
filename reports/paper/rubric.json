@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "source": "Official rubric supplied by user in chat, 2026-11-30",
+  "language": "English",
+  "report_format": "IEEE two-column",
+  "awarded_score": null,
+  "criteria": [
+    {
+      "id": "R01",
+      "name_vi": "Tokenizer",
+      "name_en": "Tokenizer",
+      "weight_percent": 10,
+      "readiness": "Implementation evidence available",
+      "claim_ids": [
+        "C02"
+      ],
+      "evidence_summary": "Byte-BPE implementation, Unicode/round-trip/unknown/special-token coverage, codec reuse and real-document acceptance receipt.",
+      "remaining": "Write compact method and demonstration; preserve tokenizer hash with checkpoint.",
+      "next_phase": "WP11.2 / WP11.3",
+      "evidence_paths": [
+        "docs/wp04_tokenizer.md",
+        "experiments/wp04_validation_20261105.json",
+        "tests/test_tokenizer.py"
+      ]
+    },
+    {
+      "id": "R02",
+      "name_vi": "Tính Chuẩn xác của Kiến trúc Transformer",
+      "name_en": "Transformer architecture correctness",
+      "weight_percent": 10,
+      "readiness": "Implementation evidence available",
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C09"
+      ],
+      "evidence_summary": "Architecture, shapes/gradients/overfit, causality and padding checks; actual training evidence.",
+      "remaining": "Present equations/masking and architecture table with actual 46.15M count, not legacy filename.",
+      "next_phase": "WP11.2",
+      "evidence_paths": [
+        "docs/wp05_architecture.md",
+        "docs/wp05_5_validation.md",
+        "tests/test_attention.py"
+      ]
+    },
+    {
+      "id": "R03",
+      "name_vi": "KV Cache (From Scratch)",
+      "name_en": "KV cache from scratch",
+      "weight_percent": 10,
+      "readiness": "Implementation and measured evidence available",
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "evidence_summary": "Static per-layer caches, prefill/decode, position bounds and cached equivalence; actual local latency/VRAM profiling.",
+      "remaining": "Describe numerical tolerances and hardware scope; show short-prompt overhead as well as L2048 improvement.",
+      "next_phase": "WP11.2 / WP11.3",
+      "evidence_paths": [
+        "docs/wp06_inference.md",
+        "docs/wp10_online_profiling.md",
+        "experiments/wp10_3_validation_20261130.json"
+      ]
+    },
+    {
+      "id": "R04",
+      "name_vi": "Đo lường Đánh giá Khách quan & Phân tích Lỗi (Evaluation & Error)",
+      "name_en": "Objective evaluation and error analysis",
+      "weight_percent": 10,
+      "readiness": "Diagnostic evidence available; efficacy partial",
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C10",
+        "C12",
+        "C16"
+      ],
+      "evidence_summary": "Frozen bank, raw reliability, accuracy-cost tables, K ablation, undefined phi, five failures and separate online costs.",
+      "remaining": "Explain single-outcome limitation, uncollected CP/T study and missing calibrated/held-out efficacy; do not infer full scientific acceptance.",
+      "next_phase": "WP11.2 / WP11.4",
+      "evidence_paths": [
+        "experiments/wp10_4_validation_20261130.json",
+        "experiments/wp10_1_validation_20261129.json",
+        "experiments/wp10_2_validation_20261129.json",
+        "experiments/wp10_3_validation_20261130.json",
+        "experiments/wp10_4_error_cases_20261130.json"
+      ]
+    },
+    {
+      "id": "R05",
+      "name_vi": "Báo cáo Kỹ thuật Chuẩn Format Khoa học",
+      "name_en": "Scientific-format technical report",
+      "weight_percent": 10,
+      "readiness": "Proposal and outline prepared; full paper pending",
+      "claim_ids": [
+        "C15",
+        "C16"
+      ],
+      "evidence_summary": "English two-page proposal, IEEE two-column report outline, claim ledger and verified initial bibliography.",
+      "remaining": "Write/render 6-8-page full report; verify citations, figure captions and supplied identity/template. Proposal is not the final paper.",
+      "next_phase": "WP11.2",
+      "evidence_paths": [
+        "reports/paper/proposal.json",
+        "reports/paper/outline.md",
+        "reports/paper/references.bib"
+      ]
+    },
+    {
+      "id": "R06",
+      "name_vi": "Trình bày",
+      "name_en": "Presentation",
+      "weight_percent": 10,
+      "readiness": "Pending",
+      "claim_ids": [],
+      "evidence_summary": "Slide narrative can use existing audited evidence; no finished deck or rehearsal acceptance yet.",
+      "remaining": "Build slides and timing plan; explain model, failure result, cost distinction and limitations; rehearse live demo.",
+      "next_phase": "WP11.4",
+      "evidence_paths": [
+        "reports/paper/outline.md"
+      ]
+    },
+    {
+      "id": "R07",
+      "name_vi": "Phản biện",
+      "name_en": "Defense",
+      "weight_percent": 10,
+      "readiness": "Pending",
+      "claim_ids": [],
+      "evidence_summary": "Claim guardrails identify likely questions; no completed Q&A set or dry run yet.",
+      "remaining": "Prepare answers on all-wrong pilot, development/test separation, calibration, same-bank fairness, batch overshoot, novelty and alternative explanations.",
+      "next_phase": "WP11.4",
+      "evidence_paths": [
+        "reports/paper/claims.md"
+      ]
+    },
+    {
+      "id": "R08",
+      "name_vi": "Phát triển được hướng chuyên sâu",
+      "name_en": "Specialized research direction",
+      "weight_percent": 20,
+      "readiness": "Bounded research evidence; efficacy partial",
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C10",
+        "C12",
+        "C16"
+      ],
+      "evidence_summary": "Confidence reliability, finite-bank repeated errors and physical-versus-logical cost constitute the specialized diagnostic study.",
+      "remaining": "Connect hypotheses to observations and threats; distinguish descriptive research from unestablished calibrated efficacy and future memory-constrained RL.",
+      "next_phase": "WP11.2 / WP11.4",
+      "evidence_paths": [
+        "experiments/wp10_4_validation_20261130.json",
+        "experiments/wp10_2_validation_20261129.json",
+        "experiments/wp10_3_validation_20261130.json",
+        "reports/paper/outline.md"
+      ]
+    },
+    {
+      "id": "R09",
+      "name_vi": "Có cải tiến",
+      "name_en": "Improvements",
+      "weight_percent": 10,
+      "readiness": "Scoped measured comparisons; instructor judgment pending",
+      "claim_ids": [
+        "C08",
+        "C10",
+        "C11"
+      ],
+      "evidence_summary": "Cached/uncached L2048 decode ratio2.6485; consensus physical/latency savings; development recovery6/48 to45/48. These are separately scoped comparisons.",
+      "remaining": "State baselines and conditions; cache is also core rubric work, recovery is development-only, and consensus does not establish accuracy-preserving efficacy. Do not count these as a new algorithm or guaranteed marks; grader decides improvement credit.",
+      "next_phase": "WP11.2 / WP11.4",
+      "evidence_paths": [
+        "experiments/wp10_3_validation_20261130.json",
+        "experiments/easy_recovery_completed_20261128.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "work_package": "WP11.3",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "status": "cli_demo_and_clean_install_reproduction_verified",
+  "branch": "feat/wp11-3-demo-reproducibility",
+  "baseline_commit": "041efd5",
+  "source_git_clean_at_verification": false,
+  "implementation_package_fingerprint": "3b8cf574766d18125938cab9904f1273643c1cc48c7aed8c173f026223cdb47d",
+  "checks": {
+    "full_tests_passed": 1048,
+    "full_tests_seconds": 347.0,
+    "new_targeted_tests_passed": 14,
+    "ruff_check": true,
+    "ruff_format": true,
+    "formatted_python_files": 220,
+    "wheel_sdist_build": true,
+    "sdist_excludes_weights_cache_raw_bank": true,
+    "sdist_documentation_matches_current_sources": true,
+    "final_wheel_identical_to_tested_kit_wheel": true,
+    "readme_links_resolve": true,
+    "paper_claim_audit_55_assertions_passed": true
+  },
+  "clean_install": {
+    "host": "Windows",
+    "python": "3.11.16",
+    "torch": "2.9.1+cpu",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0",
+    "new_virtualenv": true,
+    "editable_install": false,
+    "isolated_python_flag": "-I",
+    "cwd_outside_source_tree": true,
+    "import_path": "artifacts/wp11-3/clean-venv/Lib/site-packages/llm_scratch/__init__.py",
+    "public_dependencies_downloaded": true,
+    "new_host_colab_linux_macos_checks": false
+  },
+  "primary_reproduction": {
+    "run": "artifacts/wp11-3/installed-runs/20261130T160525311979Z-wp11-3-reproduction-seed42-7eff05bb",
+    "result_sha256": "889c02163c6bafc6a44aba8ae87b7200159a709f0dc7886c445d08ef0abd3df8",
+    "archive_sha256": "736fc0a0e72d29c367f53a408b6ff2b3a05bc8fbf13e0100666c9064dfa36814",
+    "report_fingerprint": "d8a79bbf8d75fc49aabd468954aa7cee70085c44b728a0170b25b6bc0cdde624",
+    "data_files_equal": 10,
+    "figure_png_byte_matches": {
+      "figures/analysis/figures/selected900-t080-pilot20/easy-recovery-selected-900/modal_errors.png": true,
+      "figures/benchmark/figures/selected900-t080-pilot20/easy-recovery-selected-900/benchmark_curves.png": true,
+      "figures/online/policy_profile.png": true,
+      "figures/online/system_profile.png": true,
+      "figures/raw_reliability.png": true
+    },
+    "demo": {
+      "same_seed_token_ids_exact": true,
+      "token_count": 22,
+      "generated_ids_sha256": "eb5eec9de2e72c2b9b81d9239de33c2f536316242323c45acefe3fb535c5805c",
+      "checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+      "correctness": null,
+      "new_benchmark_result": false
+    }
+  },
+  "model_free_guard": {
+    "run": "artifacts/wp11-3/model-free-runs/20261130T160631965178Z-wp11-3-reproduction-seed42-7fc655cc",
+    "result_sha256": "401170fc4715621b20ee9f61b299e0fb748d5618d98985bee4f749d3b62e1906",
+    "passed_with_model_constructor_load_forward_demo_fit_selection_new_bank_replay_forbidden": true,
+    "status": "results_only",
+    "data_files_equal": 10,
+    "all_five_pngs_byte_identical": true
+  },
+  "sampled_text_demo": {
+    "run": "artifacts/wp11-3/installed-text/20261130T160642568198Z-wp11-3-demo-seed42-c5b9e235",
+    "seed": 42,
+    "token_count": 32,
+    "finish_reason": "max_new_tokens",
+    "generated_ids_sha256": "313ec311b60e6867ca8db21e664938a408b0b5bd7f30177b411a6c679749323d",
+    "correctness": null
+  },
+  "kit": {
+    "path": "dist/grast-wp11-3-demo-repro.zip",
+    "bytes": 188972214,
+    "sha256": "736fc0a0e72d29c367f53a408b6ff2b3a05bc8fbf13e0100666c9064dfa36814",
+    "payload_files": 55,
+    "wheel_sha256": "5950ba9db5290de108bcabb5c6dd3c854e652f391d393bde3817cfe41ff65adb",
+    "checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+    "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+    "contains_weights_and_raw_bank": true,
+    "publication": "local_only"
+  },
+  "scope": {
+    "new_training": false,
+    "new_bank_collection": false,
+    "new_online_profile": false,
+    "calibration_fit_or_threshold_selection": false,
+    "heldout_scoring": false,
+    "historical_timings_reaudited": true,
+    "scientific_acceptance": "partial_not_heldout_efficacy",
+    "remote_push": false,
+    "notion_writes": false,
+    "submitted": false
+  },
+  "next": "WP11.4: slides, defense Q&A, dry run, final rubric review, refresh paper reproducibility statement and release freeze.",
+  "files_sha256": {
+    ".gitignore": "111fa8de655910302c4b2d5945add488ce2c2214c08571fc8f0d588ab9042934",
+    "README.md": "89c6726cccbc9a25eb476916d8147f983191b3cd86d0a74f6f162ce3b51b52d6",
+    "scripts/README.md": "5c2b9e2a189e0062594bd1a07d7ea2ebf399ae13358c2a006a1f0b81b4cc84a6",
+    "reports/paper/README.md": "b3fbbc650b6fd4814bbcc0857b0ab84621e206f4b04f9b58ee6953439791d15f",
+    "configs/demo/selected900.json": "8d6bb31da99fc1dbfa0ff448bed55ef8c3f2e462e87305d12d520c91288a40ac",
+    "docs/wp11_demo.md": "128eb67c44f1ddc5e1f8674302d8acf8d624ee6e3457359436437a371f96d5e7",
+    "docs/wp11_3_demo.md": "c65005b1df2c6dff97a1a99934b28f68f129a2b8a11da021c4d55e2312656891",
+    "scripts/demo.py": "83e91f12106f2edd092039c34cdc4a3d37ea66ca07d918af3043c76b15dae965",
+    "scripts/build_demo_kit.py": "02d7695b25af54558958dc0fc309ace730dbf527744108dc0e443ae3c75dd86e",
+    "src/llm_scratch/cli.py": "4ddf55fab35e72fa9aa771840f02c64ecc840ba8327e8c05f3574f01e1006602",
+    "src/llm_scratch/demo.py": "1d081f966b2e68d7c8a5f86a331661ed6e6e0851166f576dfea8d754b614b723",
+    "src/llm_scratch/reproduction.py": "7086a6a53ba37cd94142c4dfb0263363985111019bae744a16efd34855ba7b5e",
+    "tests/test_demo_reproduction.py": "01af6b3523c50c2cb745959d0e0667786905eb1ce6c77e8e8493f22c38891241"
+  },
+  "wheel_sdist": {
+    "dist/wp11-3/grast-0.1.0-py3-none-any.whl": "5950ba9db5290de108bcabb5c6dd3c854e652f391d393bde3817cfe41ff65adb",
+    "dist/wp11-3/grast-0.1.0.tar.gz": "68d84b3f0b1d0b9ebfb2472ebbf37782d8aa0b665104105dac9d26627527c766"
+  },
+  "test_log_sha256": "f4cea2a3d0d12d952f5fce309c6b7abaeef3237d6fa9a71b30eb54051d4a4ddb"
+}

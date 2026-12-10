@@ -1,4 +1,8 @@
-"""Reserved demo entry point; intentionally unavailable in step 1."""
+"""Run the installed grast demo command, retaining its live logs and arguments."""
+
+import sys
+
+from llm_scratch.cli import main
 
 if __name__ == "__main__":
-    raise SystemExit("demo: skeleton only; implementation is deferred.")
+    raise SystemExit(main(["demo", *sys.argv[1:]]))

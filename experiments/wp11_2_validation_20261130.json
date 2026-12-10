@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "work_package": "WP11.2",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "status": "ieee_report_complete_for_review_not_submitted",
+  "branch": "feat/wp11-2-ieee-paper",
+  "baseline_commit": "a19bebb",
+  "author": "Bien Cao Cuong",
+  "department": "Faculty of Information Technology",
+  "institution": "Da Nang University of Science and Technology",
+  "toolchain": {
+    "python": "3.11.16",
+    "tectonic": "0.17.0+20260731",
+    "document_class": "IEEEtran 1.8b",
+    "mode": "conference",
+    "text_size_pt": 10,
+    "matplotlib": "3.11.2",
+    "validation_pypdf": "6.21.4",
+    "source_date_epoch": 1795996800,
+    "resource_download_required": false
+  },
+  "pdf_review": {
+    "pages": 7,
+    "paper_size": "US Letter",
+    "author": "Bien Cao Cuong",
+    "fonts_embedded": {
+      "/IHAIZV+NimbusRomNo9L-Regu": true,
+      "/BZIVMZ+NimbusRomNo9L-MediItal": true,
+      "/IXFAWU+NimbusRomNo9L-Medi": true,
+      "/TQTHRL+NimbusRomNo9L-ReguItal": true,
+      "/YEUUOC+NimbusMonL-Regu": true,
+      "/AKHCZK+CMMI10": true,
+      "/VDVGTR+CMR10": true,
+      "/CAFSZL+CMSY10": true,
+      "/DDIEWW+CMEX10": true,
+      "/FKPJSN+CMSY7": true,
+      "/PVTTLK+CMR7": true,
+      "/JAGKKY+CMMI7": true,
+      "/NOMARO+CMMI5": true,
+      "/KPXLOM+MSBM10": true,
+      "/UTACNV+CMR8": true,
+      "/FZDNHS+CMSY8": true,
+      "/DZGKAF+CMSY6": true,
+      "/GJMHKB+CMR6": true,
+      "/NITCSQ+CMMI8": true,
+      "/CXBUWX+DejaVuSerif": true,
+      "/GGGFFG+DejaVuSerif": true,
+      "/CZJZYR+DejaVuSerif": true,
+      "/GHYSTS+DejaVuSerif": true
+    },
+    "references": 11,
+    "tables": 6,
+    "figures": 3,
+    "no_overfull_boxes": true,
+    "no_undefined_references": true,
+    "no_font_substitution_warnings": true,
+    "visual_review_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "archive_entries": 13
+  },
+  "evidence_audit": {
+    "claim_audit": {
+      "status": "passed",
+      "claims": 16,
+      "source_files": 25,
+      "exact_assertions": 55,
+      "rubric_criteria": 9,
+      "rubric_weight": 100,
+      "model_loaded": false,
+      "experiments_rerun": false
+    },
+    "paper_source_hashes": 29,
+    "negative_source_drift_rejected": "Paper evidence hash drift: experiments/wp03_dataset_manifest.json"
+  },
+  "reproduction": {
+    "rebuilt_pdf_byte_identical": true,
+    "independent_source_compile_byte_identical": true,
+    "archive_files": 18,
+    "archive_sha256": "7528b5ede52a942350eff173296e514e33fb39679f76fc6b7c57b0673cbf92b6",
+    "pdf_sha256": "167944a34b2d046f32d22f571e594d15300cfa79b4e4e8489bee1ef8124e54ef"
+  },
+  "archive": {
+    "path": "dist/grast-wp11-2-paper-source.zip",
+    "bytes": 61179,
+    "entries": 13,
+    "sha256": "7528b5ede52a942350eff173296e514e33fb39679f76fc6b7c57b0673cbf92b6",
+    "includes_weights_raw_bank_dataset": false
+  },
+  "checks": {
+    "repository_ruff_check": true,
+    "repository_ruff_format": true,
+    "formatted_python_files": 216,
+    "all_source_hashes_match": true,
+    "raw_ece_recomputed_from_ten_bins": true,
+    "three_online_savings_recomputed_from_independent_means": true,
+    "standalone_source_compilation": true,
+    "new_ml_regression_run": false,
+    "new_model_inference": false,
+    "new_training_or_collection": false,
+    "notion_writes": false,
+    "remote_push": false
+  },
+  "scientific_scope": {
+    "cohort_pooling": false,
+    "real_calibrator": "not_fitted",
+    "learned_real_threshold": "not_selected",
+    "confidence_heldout_efficacy": "not_established",
+    "controlled_checkpoint_temperature_contrasts": "not_collected",
+    "synthetic_results_claimed_as_model_results": false,
+    "earlier_capability_test_usage_disclosed": true,
+    "diagnostic_only_stratum_fallback_disclosed": true
+  },
+  "pending": [
+    "Instructor-specific IEEE template/reference-page convention if different from default",
+    "WP11.3 checkpoint-backed demo and clean-install README/reproduction acceptance",
+    "WP11.4 slides, defense, dry run and final freeze"
+  ],
+  "next": "WP11.3: CLI/demo, README and one-command reproduction; keep the report evidence scope unchanged unless new evidence is actually collected.",
+  "files_sha256": {
+    "README.md": "ba28cad00115ff116e4fac19d28c4fcf5b82de6f4b930d1449770649f1e1f735",
+    "reports/README.md": "7da525e0e918a4e51cffab7c811cf7fc7bcba7065a7461bc1ee6e2d15b0721b7",
+    "reports/paper/README.md": "33a393f24040cf84cd1e31173b928473c1c49ca3c2967836ee6cfba0c91c7ad9",
+    "reports/paper/references.bib": "bc6efb9ad57be0ddc1572e926cf4ba81868a1ebc59565414f719fe356233346f",
+    "reports/paper/requirements-docs.txt": "0ec64b4cd8d8a3844f5464427d4d0c61671c8c25f6dcef615fc357f809e73da6",
+    "reports/paper/requirements_sources.md": "285378b0530c06f6c04018f11e02955e94b0ffa228a0475be5bc6f9b20323820",
+    "docs/wp11_2_paper.md": "647f0aca077eb2444934a2e38f518c700c0fd506de0ee364afbed90950386758",
+    "reports/paper/build_ieee_paper.py": "2ffb8936b77d1052b266aaa0aaa253000ca7ba92be4ad32332a58213100d8f9f",
+    "reports/paper/manuscript.tex": "f36d0463021b5bd6a2b08d177e2f4787df0b938c43ab3d26643b92fb560a88f2",
+    "reports/paper/paper_metadata.json": "faaf1e24d6a334221c81afb3296710928c69dfe00c7f0842751d3975f42d2608",
+    "reports/paper/paper_review.md": "a0532dae5958407fb92539779150f65512884c9dfe4711a4755bdaea70a6d6cd",
+    "reports/paper/paper_sources.json": "fa63cdf9116834a52e24df81766f86f7409c01dd09d8a788e73cadf224627522",
+    "reports/paper/raw_reliability_bins.json": "8dd24aaf1a00fdc4185da7f964d50541d7b746de47e36c9e9b6943045b5b8f4c",
+    "output/pdf/grast_paper.pdf": "167944a34b2d046f32d22f571e594d15300cfa79b4e4e8489bee1ef8124e54ef"
+  },
+  "preview_png_sha256": {
+    "artifacts/wp11-2/page-1.png": "558c16c9d4441ddaf8b6a3e6cf2008161b6627412f7192df945c2ed6efff2dd2",
+    "artifacts/wp11-2/page-2.png": "4e7e31fdafc2a1db61cc77d86ff9ee9b0e893ba12c14e731ef9b86cbc3f45f33",
+    "artifacts/wp11-2/page-3.png": "535718ca4478f85463e8b860c949af4c3bea0b40257a235a60c4957268f52ff5",
+    "artifacts/wp11-2/page-4.png": "b72ccf8e2b42f91438650466279ebbf7f57d56b5b388d3e35d32eb1cfbcb75f3",
+    "artifacts/wp11-2/page-5.png": "3ec2c4e47d7ddfc47b0af7d0580ace25148f289ec3c35aebedb4e0fb4b55834f",
+    "artifacts/wp11-2/page-6.png": "5662fc05eaa9eabe11e59d5859d5856173043daa64db8741cffb2648ad060a5f",
+    "artifacts/wp11-2/page-7.png": "d74010978ecaa6e5733100b265c7602d08885d6e06d3adb6c0bcf43c5cd97826"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "checkpoint": {
+    "path": "../../artifacts/checkpoints/arithmetic-repair-2000-selected-2000/selected_model.pt",
+    "sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657"
+  },
+  "tokenizer": {
+    "path": "../../artifacts/checkpoints/arithmetic-repair-2000-selected-2000/tokenizer",
+    "fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3"
+  }
+}

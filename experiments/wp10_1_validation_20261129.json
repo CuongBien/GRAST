@@ -1,0 +1,263 @@
+{
+  "activities": {
+    "calibration_fit": false,
+    "new_model_inference": false,
+    "policy_replay": false,
+    "threshold_selection": false,
+    "training": false
+  },
+  "archive": {
+    "benchmark_report_fingerprint": "7150510808167ac59b5b44c1078dd22ec9849f8ac7b4aff0f018c8a5710b6be8",
+    "bytes": 292457,
+    "path": "dist/grast-wp10-1-benchmark-715051080816.zip",
+    "sha256": "b87893f1f10cf2d1bba5b7d81f537355c4a50eca012b4a5830bbc890b0150c2d"
+  },
+  "availability": {
+    "ablation": "deferred_wp10_2",
+    "calibrated_model_metrics": "not_available_no_model_artifact",
+    "correlated_errors": "deferred_wp10_2",
+    "modal_saturation": "deferred_wp10_2",
+    "online_latency_vram": "not_measured_deferred_wp10_3"
+  },
+  "benchmark_report_fingerprint": "7150510808167ac59b5b44c1078dd22ec9849f8ac7b4aff0f018c8a5710b6be8",
+  "checks": {
+    "checkpoint_separation_invalid_abstention_and_complete_grid_contracts_tested": true,
+    "cli_repeat_outputs_byte_identical": true,
+    "cohort_partition_guard_precedes_reference_read_tested": true,
+    "duplicate_bank_tampered_policy_evidence_and_input_output_guards_tested": true,
+    "fixed_k_imported_policy_metrics_crosschecked_against_fresh_bank_metrics": true,
+    "full_tests_commit": "86953166fbaee67a54db768f5d403617024d6795",
+    "full_tests_passed": 1012,
+    "full_tests_seconds": 224.55,
+    "hand_computed_coverage_majority_candidate_accuracy_ece_brier_oracles_passed": true,
+    "inference_fit_selection_policy_replay_forbidden_in_wheel_and_portable_benchmarks": true,
+    "new_benchmark_tests_passed": 7,
+    "plot_visually_inspected": true,
+    "portable_zip_extracted_benchmark_identical_files": [
+      "benchmark_results.json",
+      "input_manifest.json",
+      "bank_metrics.csv",
+      "policy_metrics.csv",
+      "raw_reliability_bins.csv",
+      "trials.scored.jsonl"
+    ],
+    "post_input_directory_guard_registry_tests_passed": 3,
+    "ruff_lint_format_passed": true,
+    "sdist_excludes_local_artifacts_except_scaffold": true,
+    "source_run_git_clean": true,
+    "wheel_byte_identical_files": [
+      "benchmark_results.json",
+      "input_manifest.json",
+      "bank_metrics.csv",
+      "policy_metrics.csv",
+      "raw_reliability_bins.csv",
+      "trials.scored.jsonl"
+    ]
+  },
+  "collections": [
+    {
+      "available_k": 16,
+      "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+      "bank_runtime": {
+        "cuda": "12.8",
+        "cudnn_tf32": false,
+        "deterministic": true,
+        "device": "cuda",
+        "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "matmul_tf32": false,
+        "num_threads": 1,
+        "torch": "2.9.1+cu128"
+      },
+      "batch_size": 8,
+      "checkpoints": [
+        {
+          "id": "easy-recovery-selected-900",
+          "kind": "curriculum_selected",
+          "model_config": {
+            "context_length": 1024,
+            "dropout": 0.0,
+            "ffn_hidden_size": 2048,
+            "hidden_size": 512,
+            "num_heads": 8,
+            "num_layers": 10,
+            "rms_norm_eps": 1e-06,
+            "rope_theta": 10000.0,
+            "tie_embeddings": true,
+            "vocab_size": 8192
+          },
+          "parameter_count": 46148096,
+          "sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+          "stage": "curriculum_sft",
+          "step": 900
+        }
+      ],
+      "cohort_fingerprint": "3253ef7aa6151023fdba7386e27247411d9b9048bcc3997fe0e1dbf7da409850",
+      "cohort_id": "wp09-calibration-fit-pilot20-v1",
+      "collection_id": "selected900-t080-pilot20",
+      "domain": "model_validation",
+      "generation": {
+        "do_sample": true,
+        "eos_token_id": 2,
+        "max_new_tokens": 128,
+        "pad_token_id": 0,
+        "temperature": 0.8,
+        "top_k": 0,
+        "top_p": 0.95
+      },
+      "imported_policy_count": 29,
+      "logprob_protocol": "fp32-raw-model-log-softmax-natural-log-eos-included-padding-excluded-v1",
+      "max_new_tokens": 128,
+      "partition": "calibration_fit",
+      "partition_provenance": "verified_wp09_calibration_fit_plan",
+      "precision": "float32",
+      "question_count": 20,
+      "questions_fingerprint": "b316ae14510938f8cd657227f25990907506fb5640c186fa194db8bbaa8dc9d7",
+      "temperature": 0.8,
+      "top_k": 0,
+      "top_p": 0.95,
+      "trial_seeds": [
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "date": "2026-11-29",
+  "factor_availability": {
+    "checkpoint_comparison": "not_collected_single_checkpoint",
+    "checkpoint_shas": [
+      "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97"
+    ],
+    "cohort_fingerprints": [
+      "3253ef7aa6151023fdba7386e27247411d9b9048bcc3997fe0e1dbf7da409850"
+    ],
+    "cross_collection_pooling_performed": false,
+    "ks": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "temperature_comparison": "not_collected_single_temperature",
+    "temperatures": [
+      0.8
+    ]
+  },
+  "files": {
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/bank_metrics.csv": "6ab42dcb84710d44c146a376b94076c92582608650aa6a9817f78d2ccb8e29f9",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/benchmark_results.json": "c04a9bbe350cef327b6185fd49932e1f9c01b15b5db673eb46bb5cdc75b1b47e",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/figures/selected900-t080-pilot20/easy-recovery-selected-900/benchmark_curves.png": "aedd3a0713fecd97841706e71e93e7808ac385965ab5b42a93c39b79a457147b",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/figures/selected900-t080-pilot20/easy-recovery-selected-900/benchmark_curves.svg": "89c37e5725a21bf830a05916ad2cfb5d6d50d6c3abbd73641cb677a48fd8768c",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/input_manifest.json": "b9ca9366ae34aeab10ca672a131029817e57301bf7fa780c5d3062402beb4a46",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/policy_metrics.csv": "4443e1ab199da3e002ed31c0fec9d89b87b6e840c5e67cfcca6c90816a9196b9",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/raw_reliability_bins.csv": "90a2ab8935af5b836d1610a7aff19b3a2345f8d7e7f219c70fa436f90a98d29e",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/artifacts/benchmark/trials.scored.jsonl": "658b01e5393f9dc7d5503556dfa100daf2df73d33e444b492bbf7f9c48ec4f4f",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/logs/events.jsonl": "ac32c58c8d419756e82344e9949d93a5c4c20b1d32773d4d5de099f3000283ce",
+    "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10/metadata.json": "a934dc30a2b75e250e19a7529e9ba76ccf7cdc75992c098b2f1668bf977b9089",
+    "configs/evaluation/wp10_benchmark.json": "7c70079544f60c14db420c300492f820a698d07a531ac8d10059b42d8d668c5c",
+    "experiments/wp10_pilot_cohort_v1.json": "4f4e26e96dc42073798017601a4eaa5e67561d43c33b9cd1f206d63325501290",
+    "experiments/wp10_protocol_v1.json": "de44da1a052740441519c6827c88b51c8bee32dba842176f236eadc72f59b689"
+  },
+  "implementation_commit": "e53da158601d1aea1396f64513adcc58fc343dd0",
+  "imported_historical_policy_rows": 29,
+  "input_manifest_fingerprint": "61693558637f722fcf95fef85468329bbf55ff43dfb42b91b00588ac08d7e4db",
+  "interpretation": "Ordered-bank metrics only. Coverage@K is empirical prefix coverage, not an unbiased pass@K estimator. Seeds reuse questions. Raw ECE/Brier are descriptive; no calibrated or held-out efficacy claim. Imported policies remain historical diagnostic evidence.",
+  "metric_cells": 60,
+  "next": "WP10.2 offline modal saturation/correlated errors and a prospective controlled-ablation/data-budget protocol; online profiling remains separate WP10.3.",
+  "online_latency_ms": null,
+  "online_vram_bytes": null,
+  "overall_metrics": [
+    {
+      "calibrated_brier": null,
+      "calibrated_ece": null,
+      "calibration_status": "uncalibrated_descriptive_single_outcome",
+      "candidate_accuracy_at_k": 0,
+      "coverage_at_k": 0,
+      "k": 1,
+      "majority_accuracy_at_k": 0,
+      "mean_agreement": 1.0,
+      "mean_consumed_prefix_tokens": 24.316666666666666,
+      "question_seed_trials": 60,
+      "raw_agreement_brier": 1.0,
+      "raw_agreement_ece": 1.0,
+      "sampled_at_1_accuracy": 0,
+      "unique_questions": 20
+    },
+    {
+      "calibrated_brier": null,
+      "calibrated_ece": null,
+      "calibration_status": "uncalibrated_descriptive_single_outcome",
+      "candidate_accuracy_at_k": 0,
+      "coverage_at_k": 0,
+      "k": 2,
+      "majority_accuracy_at_k": 0,
+      "mean_agreement": 0.9249999999999999,
+      "mean_consumed_prefix_tokens": 48.666666666666664,
+      "question_seed_trials": 60,
+      "raw_agreement_brier": 0.8875,
+      "raw_agreement_ece": 0.9249999999999999,
+      "sampled_at_1_accuracy": 0,
+      "unique_questions": 20
+    },
+    {
+      "calibrated_brier": null,
+      "calibrated_ece": null,
+      "calibration_status": "uncalibrated_descriptive_single_outcome",
+      "candidate_accuracy_at_k": 0,
+      "coverage_at_k": 0,
+      "k": 4,
+      "majority_accuracy_at_k": 0,
+      "mean_agreement": 0.9291666666666667,
+      "mean_consumed_prefix_tokens": 97.4,
+      "question_seed_trials": 60,
+      "raw_agreement_brier": 0.8822916666666667,
+      "raw_agreement_ece": 0.9291666666666666,
+      "sampled_at_1_accuracy": 0,
+      "unique_questions": 20
+    },
+    {
+      "calibrated_brier": null,
+      "calibrated_ece": null,
+      "calibration_status": "uncalibrated_descriptive_single_outcome",
+      "candidate_accuracy_at_k": 0,
+      "coverage_at_k": 0,
+      "k": 8,
+      "majority_accuracy_at_k": 0,
+      "mean_agreement": 0.93125,
+      "mean_consumed_prefix_tokens": 194.73333333333335,
+      "question_seed_trials": 60,
+      "raw_agreement_brier": 0.8841145833333334,
+      "raw_agreement_ece": 0.93125,
+      "sampled_at_1_accuracy": 0,
+      "unique_questions": 20
+    },
+    {
+      "calibrated_brier": null,
+      "calibrated_ece": null,
+      "calibration_status": "uncalibrated_descriptive_single_outcome",
+      "candidate_accuracy_at_k": 0,
+      "coverage_at_k": 0,
+      "k": 16,
+      "majority_accuracy_at_k": 0,
+      "mean_agreement": 0.9166666666666666,
+      "mean_consumed_prefix_tokens": 389.26666666666665,
+      "question_seed_trials": 60,
+      "raw_agreement_brier": 0.8624999999999999,
+      "raw_agreement_ece": 0.9166666666666667,
+      "sampled_at_1_accuracy": 0,
+      "unique_questions": 20
+    }
+  ],
+  "portable_run": "D:\\GRAST\\artifacts\\wp10-1\\portable-extracted-v1\\reruns\\20261129T154635654332Z-wp10-1-offline-benchmark-seed42-0061b44e",
+  "protocol_fingerprint": "34b151aa5b88f3082c17b020f6e65a6da8ca6123a25d7696ef6a5e593a0fb590",
+  "raw_reliability_bin_rows": 600,
+  "schema_version": 1,
+  "scored_trial_prefix_rows": 300,
+  "source_package_fingerprint": "c2230cb164de67c5579e00a116930548dde5a515afe82cd93ee43213b8ceb4c4",
+  "source_run": "artifacts/wp10-1/runs/20261129T154447318010Z-wp10-1-offline-benchmark-seed42-63151f10",
+  "status": "offline_benchmark_harness_verified",
+  "timezone": "Asia/Bangkok",
+  "wheel_run": "D:\\GRAST\\artifacts\\wp10-1\\wheel-runs\\20261129T154623861784Z-wp10-1-offline-benchmark-seed42-676f98c6",
+  "work_package": "WP10.1"
+}

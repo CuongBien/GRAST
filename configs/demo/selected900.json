@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "checkpoint": {
+    "path": "../../artifacts/checkpoints/easy-recovery-1000-selected-900/selected_model.pt",
+    "sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97"
+  },
+  "tokenizer": {
+    "path": "../../artifacts/wp09-2/runs/20261128T120857964590Z-wp09-2-stochastic-pilot-seed42-b7375a52/artifacts/bank/tokenizer",
+    "fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3"
+  }
+}

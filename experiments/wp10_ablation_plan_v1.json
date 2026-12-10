@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "wp10-controlled-factor-collection-v1",
+  "status": "planned_not_collected",
+  "cohort_id": "wp09-calibration-fit-pilot20-v1",
+  "cohort_fingerprint": "3253ef7aa6151023fdba7386e27247411d9b9048bcc3997fe0e1dbf7da409850",
+  "partition": "calibration_fit",
+  "question_count": 20,
+  "checkpoints": [
+    {
+      "id": "curriculum-selected-2200",
+      "sha256": "d2ea45abc8f81b516552c184d75c595b95fa2bd1abdc260538e497da4b627dc8"
+    },
+    {
+      "id": "easy-recovery-selected-900",
+      "sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97"
+    }
+  ],
+  "temperatures": [
+    0.5,
+    0.8,
+    1.0
+  ],
+  "trial_seeds": [
+    42,
+    43,
+    44
+  ],
+  "candidates_per_question": 16,
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "controls": {
+    "generation": {
+      "do_sample": true,
+      "eos_token_id": 2,
+      "max_new_tokens": 128,
+      "pad_token_id": 0,
+      "top_k": 0,
+      "top_p": 0.95
+    },
+    "precision": "float32",
+    "batch_size": 8,
+    "architecture": "identical model_config, including context length",
+    "runtime": "same device, GPU, PyTorch/CUDA, deterministic/TF32 settings and bank implementation; otherwise reject controlled comparison"
+  },
+  "reuse": [
+    {
+      "bank_fingerprint": "8752dbb5c275be1eeaed2b4d5cc431c4a9967cb34b03072f4506a5cf633e28b7",
+      "checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+      "temperature": 0.8
+    }
+  ],
+  "budget": {
+    "total_collections": 6,
+    "total_candidates": 5760,
+    "reused_candidates": 960,
+    "new_candidates": 4800,
+    "total_max_generated_tokens": 737280,
+    "new_max_generated_tokens": 614400
+  },
+  "rules": [
+    "Diagnostic factor comparisons only; this is not a power calculation or an efficacy gate.",
+    "Reuse is conditional on exact cohort, seeds, batch, tokenizer, architecture, generation, source runtime and bank implementation match. Otherwise reuse=0 and collect 5760 candidates, bounded at 737280 generated tokens.",
+    "Do not substitute WP08 pilot: questions, top_k and max_new_tokens differ.",
+    "Do not execute this plan automatically. No new training is proposed.",
+    "Never use threshold/evaluation/test questions to choose confidence thresholds. All ablations here stay on already-open calibration_fit pilot20.",
+    "No checkpoint or temperature is promoted by this diagnostic report; future held-out efficacy needs a separately locked protocol."
+  ],
+  "fingerprint": "ee236c04b0be04639ab20f2444e363252f93df0f3ef52437efbf4e46f08d55b3"
+}

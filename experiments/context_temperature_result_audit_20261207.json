@@ -1,0 +1,48 @@
+{
+  "all_three_repeat_proofs_verified": true,
+  "archive_bytes": 1995372,
+  "archive_sha256": "43638b121a4d0d9d4ed0694597e761f5d2b7660e0961d1d157864b69bcd1a983",
+  "cloud_inputs_match_frozen_kit": true,
+  "cloud_python": [
+    3,
+    13
+  ],
+  "collection_status": "closed_no_further_training_or_benchmark_collection",
+  "greedy_completions": 52,
+  "independent_numeric_references_verified": 52,
+  "independent_primary_numeric_coverage_token_oracle": true,
+  "kit_fingerprint": "4065506160523f63ceaf6100e61f3db28eee0aa825ceca5a5cd33862097b391e",
+  "local_model_forward_calls": 0,
+  "members": 84,
+  "mode": "full",
+  "nominal_accepted_completions": 5140,
+  "package_fingerprint": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+  "protected_group_overlaps": {
+    "evaluation_forbidden_groups": 0,
+    "legacy_confidence_groups": 0,
+    "train_allowed_groups": 0
+  },
+  "recomputed_files_byte_identical": {
+    "report.json": true,
+    "scored_decisions.jsonl": true,
+    "scored_greedy.jsonl": true,
+    "tradeoff.csv": true
+  },
+  "repeat_probe_completions": 96,
+  "replay_decisions": 1560,
+  "reserved_confidence_payloads_opened": false,
+  "runtime": {
+    "cuda": "13.0",
+    "cudnn_tf32": false,
+    "deterministic": true,
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "matmul_tf32": false,
+    "num_threads": 1,
+    "torch": "2.11.0+cu130"
+  },
+  "sampled_candidates": 4992,
+  "source_commit_from_kit_registry": "6d47330ee3b356466ff1c0c72dd1ed69bb6501f2",
+  "threshold_fitted": false,
+  "worker_sha256": "6d9a20bfac16bb07554bf38255e44ef43a24c276227e202ec8cdbd63d5004067"
+}

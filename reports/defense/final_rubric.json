@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "source": "Official rubric supplied by user in chat, 2026-11-30",
+  "language": "English",
+  "report_format": "IEEE two-column",
+  "awarded_score": null,
+  "criteria": [
+    {
+      "id": "R01",
+      "name_vi": "Tokenizer",
+      "name_en": "Tokenizer",
+      "weight_percent": 10,
+      "readiness": "implementation_and_materials_ready",
+      "claim_ids": [
+        "C02"
+      ],
+      "evidence_summary": "Compact tokenizer method, real-data verification and reusable pinned codec are documented and demonstrated.",
+      "remaining": "None for material preparation; instructor assessment remains pending.",
+      "evidence_paths": [
+        "docs/wp04_tokenizer.md",
+        "experiments/wp04_validation_20261105.json",
+        "tests/test_tokenizer.py"
+      ],
+      "final_location": "Paper III-A/IV-A; slides 3; tokenizer tests"
+    },
+    {
+      "id": "R02",
+      "name_vi": "Tính Chuẩn xác của Kiến trúc Transformer",
+      "name_en": "Transformer architecture correctness",
+      "weight_percent": 10,
+      "readiness": "implementation_and_materials_ready",
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C09"
+      ],
+      "evidence_summary": "Architecture equations, 46,148,096 parameter count, causality/gradient/overfit checks and actual training evidence are documented.",
+      "remaining": "None for material preparation; present masking and architecture choices during defense.",
+      "evidence_paths": [
+        "docs/wp05_architecture.md",
+        "docs/wp05_5_validation.md",
+        "tests/test_attention.py"
+      ],
+      "final_location": "Paper III-B/III-C; slides 3-4; architecture checks"
+    },
+    {
+      "id": "R03",
+      "name_vi": "KV Cache (From Scratch)",
+      "name_en": "KV cache from scratch",
+      "weight_percent": 10,
+      "readiness": "verified_bounded_runtime_scope",
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "evidence_summary": "Cache equivalence and position bounds are verified; slides/report show short-prompt overhead, L2048 improvement and bounded hardware scope.",
+      "remaining": "Broader hardware and concurrent-memory workloads remain outside the measured scope.",
+      "evidence_paths": [
+        "docs/wp06_inference.md",
+        "docs/wp10_online_profiling.md",
+        "experiments/wp10_3_validation_20261130.json"
+      ],
+      "final_location": "Paper III-C/V-C; slides 4/9; cached equivalence"
+    },
+    {
+      "id": "R04",
+      "name_vi": "Đo lường Đánh giá Khách quan & Phân tích Lỗi (Evaluation & Error)",
+      "name_en": "Objective evaluation and error analysis",
+      "weight_percent": 10,
+      "readiness": "diagnostic_complete_scientific_partial",
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C10",
+        "C12",
+        "C16"
+      ],
+      "evidence_summary": "Frozen bank, raw reliability, K ablation, undefined phi and five failures are audited; online cost and full-bank accuracy remain separate.",
+      "remaining": "Real calibration/held-out efficacy and controlled checkpoint/temperature contrasts remain unestablished.",
+      "evidence_paths": [
+        "experiments/wp10_4_validation_20261130.json",
+        "experiments/wp10_1_validation_20261129.json",
+        "experiments/wp10_2_validation_20261129.json",
+        "experiments/wp10_3_validation_20261130.json",
+        "experiments/wp10_4_error_cases_20261130.json"
+      ],
+      "final_location": "Paper V/VII; slides 5-10/13-15; five failures"
+    },
+    {
+      "id": "R05",
+      "name_vi": "Báo cáo Kỹ thuật Chuẩn Format Khoa học",
+      "name_en": "Scientific-format technical report",
+      "weight_percent": 10,
+      "readiness": "ieee_material_ready_default_template",
+      "claim_ids": [
+        "C15",
+        "C16"
+      ],
+      "evidence_summary": "English two-page proposal and seven-page IEEE two-column report are built, rendered and evidence-bound.",
+      "remaining": "Confirm any lecturer-specific template or submission conventions; actual submission is pending.",
+      "evidence_paths": [
+        "reports/paper/proposal.json",
+        "reports/paper/outline.md",
+        "reports/paper/references.bib",
+        "reports/paper/manuscript.tex",
+        "reports/paper/paper_sources.json"
+      ],
+      "final_location": "Seven-page IEEE report; source and reproducible build"
+    },
+    {
+      "id": "R06",
+      "name_vi": "Trình bày",
+      "name_en": "Presentation",
+      "weight_percent": 10,
+      "readiness": "slides_ready_human_delivery_pending",
+      "claim_ids": [],
+      "evidence_summary": "Editable 12-main/4-backup-slide deck with speaker notes, citations and a planned 600-second budget is prepared and rendered.",
+      "remaining": "Presenter must open the intended presentation application and complete a human timed rehearsal and actual delivery.",
+      "evidence_paths": [
+        "reports/paper/outline.md",
+        "reports/defense/presentation.json",
+        "reports/defense/speaker_notes.md"
+      ],
+      "final_location": "12 main + 4 backup slides; notes budget 600 seconds"
+    },
+    {
+      "id": "R07",
+      "name_vi": "Phản biện",
+      "name_en": "Defense",
+      "weight_percent": 10,
+      "readiness": "qa_ready_actual_defense_pending",
+      "claim_ids": [],
+      "evidence_summary": "Thirty evidence-backed English Q&A answers and four backup slides are prepared; a real checkpoint technical dry run passed.",
+      "remaining": "Human oral rehearsal and actual defense remain pending.",
+      "evidence_paths": [
+        "reports/paper/claims.md",
+        "reports/defense/defense_qa.md"
+      ],
+      "final_location": "30 evidence-backed Q&A items; backup slides"
+    },
+    {
+      "id": "R08",
+      "name_vi": "Phát triển được hướng chuyên sâu",
+      "name_en": "Specialized research direction",
+      "weight_percent": 20,
+      "readiness": "bounded_diagnostic_study_efficacy_partial",
+      "claim_ids": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C10",
+        "C12",
+        "C16"
+      ],
+      "evidence_summary": "The report/deck connect confidence failure and logical-versus-physical cost to hypotheses, observations and explicit threats.",
+      "remaining": "Real calibrated efficacy and future memory-constrained RL are not established by this diagnostic study.",
+      "evidence_paths": [
+        "experiments/wp10_4_validation_20261130.json",
+        "experiments/wp10_2_validation_20261129.json",
+        "experiments/wp10_3_validation_20261130.json",
+        "reports/paper/outline.md"
+      ],
+      "final_location": "Confidence-failure and physical-cost study; explicit scientific gaps"
+    },
+    {
+      "id": "R09",
+      "name_vi": "Có cải tiến",
+      "name_en": "Improvements",
+      "weight_percent": 10,
+      "readiness": "scoped_comparisons_instructor_judgment",
+      "claim_ids": [
+        "C08",
+        "C10",
+        "C11"
+      ],
+      "evidence_summary": "Separately scoped cache, consensus-cost and development-recovery comparisons include baselines, conditions and limitations.",
+      "remaining": "Improvement credit is instructor judgment; no new algorithm or accuracy-preserving held-out efficacy is claimed.",
+      "evidence_paths": [
+        "experiments/wp10_3_validation_20261130.json",
+        "experiments/easy_recovery_completed_20261128.json"
+      ],
+      "final_location": "2.65x L2048 cache rate; separately scoped cost and development comparisons"
+    }
+  ],
+  "date": "2026-12-01",
+  "work_package": "WP11.4",
+  "human_rehearsal": "not_observed",
+  "actual_defense": "not_performed",
+  "submitted": false
+}

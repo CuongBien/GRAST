@@ -1,0 +1,15 @@
+{
+  "all_payload_hashes_rechecked": true,
+  "archive": "dist/grast-stage1-final-20261207.zip",
+  "archive_bytes": 192145904,
+  "archive_sha256": "915b084a0ee8d99f24df2d73a2ca79af62dcfc764760fb43e8e91afd7dbc6391",
+  "contains_private_weights": true,
+  "external_publication_performed": false,
+  "model_forward_calls": 0,
+  "payload_files": 30,
+  "portable_reproduction_receipt": "experiments/grast_stage1_portable_check_20261207.json",
+  "portable_reproduction_verified": true,
+  "source_commit": "8ef4e6c44512167a22b98212e6def65571b53930",
+  "source_tag": "grast-stage1-final-20261207",
+  "status": "local_final_handoff_verified_not_submitted"
+}

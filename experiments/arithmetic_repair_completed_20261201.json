@@ -1,0 +1,924 @@
+{
+  "schema_version": 1,
+  "status": "repair_training_verified_development_improved_per_regime_screen_not_met",
+  "date": "2026-12-01",
+  "archive_sha256": "b0d14625d26fb402ebd4a2e7ff91a342a4b0eac199ace2f5aaa2c9c221778930",
+  "selected_model_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+  "implementation_package_fingerprint": "16b8abe55baca928e66789349ad353cd0fd5702061a8ed6d2619ae4ca86ca99c",
+  "dataset_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+  "selected_step": 2000,
+  "model_parameters": 46148096,
+  "updates": 2000,
+  "attempts": 2000,
+  "amp_skips": 0,
+  "target_tokens_optimized": 1629327,
+  "precision": "bfloat16",
+  "cloud_environment": {
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "cudnn_version": 92700,
+    "gpus": [
+      {
+        "compute_capability": [
+          7,
+          5
+        ],
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      },
+      {
+        "compute_capability": [
+          7,
+          5
+        ],
+        "index": 1,
+        "name": "Tesla T4",
+        "total_memory_bytes": 15636037632
+      }
+    ],
+    "numpy_version": "2.1.3",
+    "nvidia_smi": "Tesla T4, 580.178.04, 15360 MiB\nTesla T4, 580.178.04, 15360 MiB",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "process_environment": {
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "MKL_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "PYTHONHASHSEED": "42"
+    },
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "pytorch_version": "2.11.0+cu130",
+    "requested_device": "cuda",
+    "selected_device": "cuda:0",
+    "validation": {
+      "errors": [],
+      "ok": true
+    }
+  },
+  "run_elapsed_seconds": 1347.449995,
+  "resume_source": null,
+  "validation_loss_initial": 2.6098590243058126,
+  "validation_loss_final": 0.08910407930856845,
+  "mean_last100_train_loss": 0.00014607125644814316,
+  "numeric_result_nll_initial": 6.936416958340923,
+  "numeric_result_nll_final": 0.9050161894407994,
+  "selection_initial": {
+    "accuracy": 0.0625,
+    "by_regime": {
+      "medium-medium-add": {
+        "correct": 0.25,
+        "format_valid": 0.9375,
+        "questions": 16,
+        "verified": 0.25
+      },
+      "medium-medium-sub": {
+        "correct": 0.25,
+        "format_valid": 0.9375,
+        "questions": 16,
+        "verified": 0.25
+      },
+      "medium-three-add": {
+        "correct": 0.0,
+        "format_valid": 0.9375,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "medium-three-sub": {
+        "correct": 0.0,
+        "format_valid": 0.9375,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "small-medium-add": {
+        "correct": 0.0,
+        "format_valid": 0.8125,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "small-medium-sub": {
+        "correct": 0.0,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "small-small-add": {
+        "correct": 0.0625,
+        "format_valid": 0.9375,
+        "questions": 16,
+        "verified": 0.0625
+      },
+      "small-small-sub": {
+        "correct": 0.1875,
+        "format_valid": 0.9375,
+        "questions": 16,
+        "verified": 0.1875
+      },
+      "small-three-add": {
+        "correct": 0.0,
+        "format_valid": 0.875,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "small-three-sub": {
+        "correct": 0.0,
+        "format_valid": 0.875,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "three-three-add": {
+        "correct": 0.0,
+        "format_valid": 0.875,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "three-three-sub": {
+        "correct": 0.0,
+        "format_valid": 0.875,
+        "questions": 16,
+        "verified": 0.0
+      }
+    },
+    "by_template": {
+      "compute": {
+        "correct": 0.0,
+        "format_valid": 0.9791666666666666,
+        "questions": 48,
+        "verified": 0.0
+      },
+      "instruction": {
+        "correct": 0.0,
+        "format_valid": 0.9166666666666666,
+        "questions": 48,
+        "verified": 0.0
+      },
+      "r1": {
+        "correct": 0.25,
+        "format_valid": 1.0,
+        "questions": 48,
+        "verified": 0.25
+      },
+      "symbolic": {
+        "correct": 0.0,
+        "format_valid": 0.75,
+        "questions": 48,
+        "verified": 0.0
+      }
+    },
+    "correct": 12,
+    "fact_groups": 48,
+    "macro_final": 0.0625,
+    "macro_verified": 0.0625,
+    "questions": 192,
+    "verified": 12,
+    "worst_regime_verified": 0.0
+  },
+  "selection_selected": {
+    "accuracy": 0.5729166666666666,
+    "by_regime": {
+      "medium-medium-add": {
+        "correct": 1.0,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 1.0
+      },
+      "medium-medium-sub": {
+        "correct": 0.3125,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.3125
+      },
+      "medium-three-add": {
+        "correct": 0.8125,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.8125
+      },
+      "medium-three-sub": {
+        "correct": 0.0,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.0
+      },
+      "small-medium-add": {
+        "correct": 0.6875,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.6875
+      },
+      "small-medium-sub": {
+        "correct": 0.5,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.5
+      },
+      "small-small-add": {
+        "correct": 0.75,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.75
+      },
+      "small-small-sub": {
+        "correct": 0.4375,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.4375
+      },
+      "small-three-add": {
+        "correct": 0.875,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.875
+      },
+      "small-three-sub": {
+        "correct": 0.5,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.5
+      },
+      "three-three-add": {
+        "correct": 0.75,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.75
+      },
+      "three-three-sub": {
+        "correct": 0.25,
+        "format_valid": 1.0,
+        "questions": 16,
+        "verified": 0.25
+      }
+    },
+    "by_template": {
+      "compute": {
+        "correct": 0.5416666666666666,
+        "format_valid": 1.0,
+        "questions": 48,
+        "verified": 0.5416666666666666
+      },
+      "instruction": {
+        "correct": 0.6041666666666666,
+        "format_valid": 1.0,
+        "questions": 48,
+        "verified": 0.6041666666666666
+      },
+      "r1": {
+        "correct": 0.625,
+        "format_valid": 1.0,
+        "questions": 48,
+        "verified": 0.625
+      },
+      "symbolic": {
+        "correct": 0.5208333333333334,
+        "format_valid": 1.0,
+        "questions": 48,
+        "verified": 0.5208333333333334
+      }
+    },
+    "correct": 110,
+    "fact_groups": 48,
+    "macro_final": 0.5729166666666666,
+    "macro_verified": 0.5729166666666666,
+    "questions": 192,
+    "verified": 110,
+    "worst_regime_verified": 0.0
+  },
+  "gate": {
+    "limit": "Gate does not select weights or establish calibrated/held-out efficacy.",
+    "next": "Review the full result; no automatic training extension or confidence evaluation.",
+    "per_regime_screen_passed": false,
+    "results": {
+      "baseline": {
+        "accuracy": 0.052083333333333336,
+        "by_regime": {
+          "medium-medium-add": {
+            "correct": 0.2,
+            "format_valid": 0.925,
+            "questions": 40,
+            "verified": 0.2
+          },
+          "medium-medium-sub": {
+            "correct": 0.175,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.175
+          },
+          "medium-three-add": {
+            "correct": 0.0,
+            "format_valid": 0.925,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "medium-three-sub": {
+            "correct": 0.0,
+            "format_valid": 0.975,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "small-medium-add": {
+            "correct": 0.0,
+            "format_valid": 0.825,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "small-medium-sub": {
+            "correct": 0.0,
+            "format_valid": 0.9,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "small-small-add": {
+            "correct": 0.1,
+            "format_valid": 0.95,
+            "questions": 40,
+            "verified": 0.1
+          },
+          "small-small-sub": {
+            "correct": 0.15,
+            "format_valid": 0.95,
+            "questions": 40,
+            "verified": 0.125
+          },
+          "small-three-add": {
+            "correct": 0.0,
+            "format_valid": 0.85,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "small-three-sub": {
+            "correct": 0.0,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "three-three-add": {
+            "correct": 0.0,
+            "format_valid": 0.85,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "three-three-sub": {
+            "correct": 0.0,
+            "format_valid": 0.95,
+            "questions": 40,
+            "verified": 0.0
+          }
+        },
+        "by_template": {
+          "compute": {
+            "correct": 0.0,
+            "format_valid": 0.96875,
+            "questions": 96,
+            "verified": 0.0
+          },
+          "instruction": {
+            "correct": 0.010416666666666666,
+            "format_valid": 0.8125,
+            "questions": 96,
+            "verified": 0.0
+          },
+          "r1": {
+            "correct": 0.25,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.25
+          },
+          "symbolic": {
+            "correct": 0.0,
+            "format_valid": 0.84375,
+            "questions": 96,
+            "verified": 0.0
+          },
+          "unseen_wording": {
+            "correct": 0.0,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.0
+          }
+        },
+        "checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+        "correct": 25,
+        "fact_groups": 92,
+        "macro_final": 0.052083333333333336,
+        "macro_verified": 0.049999999999999996,
+        "questions": 480,
+        "verified": 24,
+        "worst_regime_verified": 0.0
+      },
+      "selected": {
+        "accuracy": 0.5791666666666667,
+        "by_regime": {
+          "medium-medium-add": {
+            "correct": 0.975,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.975
+          },
+          "medium-medium-sub": {
+            "correct": 0.8,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.8
+          },
+          "medium-three-add": {
+            "correct": 0.65,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.65
+          },
+          "medium-three-sub": {
+            "correct": 0.0,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.0
+          },
+          "small-medium-add": {
+            "correct": 0.8,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.8
+          },
+          "small-medium-sub": {
+            "correct": 0.475,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.45
+          },
+          "small-small-add": {
+            "correct": 0.65,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.65
+          },
+          "small-small-sub": {
+            "correct": 0.55,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.55
+          },
+          "small-three-add": {
+            "correct": 0.675,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.675
+          },
+          "small-three-sub": {
+            "correct": 0.6,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.6
+          },
+          "three-three-add": {
+            "correct": 0.75,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.75
+          },
+          "three-three-sub": {
+            "correct": 0.025,
+            "format_valid": 1.0,
+            "questions": 40,
+            "verified": 0.025
+          }
+        },
+        "by_template": {
+          "compute": {
+            "correct": 0.6041666666666666,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.6041666666666666
+          },
+          "instruction": {
+            "correct": 0.6041666666666666,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.6041666666666666
+          },
+          "r1": {
+            "correct": 0.6354166666666666,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.6354166666666666
+          },
+          "symbolic": {
+            "correct": 0.6458333333333334,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.6458333333333334
+          },
+          "unseen_wording": {
+            "correct": 0.40625,
+            "format_valid": 1.0,
+            "questions": 96,
+            "verified": 0.3958333333333333
+          }
+        },
+        "checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+        "correct": 278,
+        "fact_groups": 92,
+        "macro_final": 0.5791666666666667,
+        "macro_verified": 0.5770833333333333,
+        "questions": 480,
+        "verified": 277,
+        "worst_regime_verified": 0.0
+      }
+    },
+    "scope": "development_only_not_heldout_confidence",
+    "thresholds": {
+      "minimum_correct_and_wrong": 15,
+      "minimum_final_accuracy": 0.5,
+      "minimum_verified_accuracy": 0.4
+    },
+    "unseen_wording_accuracy": 0.40625
+  },
+  "gate_error_analysis": {
+    "first_failure": {
+      "correct": 277,
+      "arithmetic_error": 182,
+      "operand_or_operator_changed": 21
+    },
+    "operands_preserved": 459,
+    "features": [
+      {
+        "factor": "decimal_feature",
+        "value": "carry",
+        "questions": 145,
+        "correct": 117,
+        "unique_fact_groups": 29
+      },
+      {
+        "factor": "decimal_feature",
+        "value": "magnitude_borrow",
+        "questions": 130,
+        "correct": 42,
+        "unique_fact_groups": 26
+      },
+      {
+        "factor": "decimal_feature",
+        "value": "no_carry",
+        "questions": 95,
+        "correct": 63,
+        "unique_fact_groups": 19
+      },
+      {
+        "factor": "decimal_feature",
+        "value": "no_magnitude_borrow",
+        "questions": 110,
+        "correct": 56,
+        "unique_fact_groups": 22
+      },
+      {
+        "factor": "operator",
+        "value": "+",
+        "questions": 240,
+        "correct": 180,
+        "unique_fact_groups": 48
+      },
+      {
+        "factor": "operator",
+        "value": "-",
+        "questions": 240,
+        "correct": 98,
+        "unique_fact_groups": 48
+      },
+      {
+        "factor": "sign",
+        "value": "negative",
+        "questions": 120,
+        "correct": 52,
+        "unique_fact_groups": 24
+      },
+      {
+        "factor": "sign",
+        "value": "nonnegative",
+        "questions": 360,
+        "correct": 226,
+        "unique_fact_groups": 71
+      }
+    ],
+    "limit": "Repeated templates share facts; difficulty association is not causal evidence."
+  },
+  "predictions_independently_rescored": 3072,
+  "float_aggregation_roundoff": [
+    {
+      "path": "gate/baseline/macro_verified",
+      "local": 0.05000000000000001,
+      "archived": 0.049999999999999996
+    },
+    {
+      "path": "gate/selected/macro_verified",
+      "local": 0.5770833333333334,
+      "archived": 0.5770833333333333
+    }
+  ],
+  "earliest_best_selection_verified": true,
+  "source_recipe_data_and_implementation_verified": true,
+  "local_regeneration": {
+    "selection": {
+      "questions": 192,
+      "exact_generated_ids": 192,
+      "summary": {
+        "questions": 192,
+        "fact_groups": 48,
+        "correct": 110,
+        "verified": 110,
+        "accuracy": 0.5729166666666666,
+        "macro_final": 0.5729166666666666,
+        "macro_verified": 0.5729166666666666,
+        "worst_regime_verified": 0.0,
+        "by_regime": {
+          "small-small-add": {
+            "questions": 16,
+            "correct": 0.75,
+            "verified": 0.75,
+            "format_valid": 1.0
+          },
+          "small-small-sub": {
+            "questions": 16,
+            "correct": 0.4375,
+            "verified": 0.4375,
+            "format_valid": 1.0
+          },
+          "small-medium-add": {
+            "questions": 16,
+            "correct": 0.6875,
+            "verified": 0.6875,
+            "format_valid": 1.0
+          },
+          "small-medium-sub": {
+            "questions": 16,
+            "correct": 0.5,
+            "verified": 0.5,
+            "format_valid": 1.0
+          },
+          "small-three-add": {
+            "questions": 16,
+            "correct": 0.875,
+            "verified": 0.875,
+            "format_valid": 1.0
+          },
+          "small-three-sub": {
+            "questions": 16,
+            "correct": 0.5,
+            "verified": 0.5,
+            "format_valid": 1.0
+          },
+          "medium-medium-add": {
+            "questions": 16,
+            "correct": 1.0,
+            "verified": 1.0,
+            "format_valid": 1.0
+          },
+          "medium-medium-sub": {
+            "questions": 16,
+            "correct": 0.3125,
+            "verified": 0.3125,
+            "format_valid": 1.0
+          },
+          "medium-three-add": {
+            "questions": 16,
+            "correct": 0.8125,
+            "verified": 0.8125,
+            "format_valid": 1.0
+          },
+          "medium-three-sub": {
+            "questions": 16,
+            "correct": 0.0,
+            "verified": 0.0,
+            "format_valid": 1.0
+          },
+          "three-three-add": {
+            "questions": 16,
+            "correct": 0.75,
+            "verified": 0.75,
+            "format_valid": 1.0
+          },
+          "three-three-sub": {
+            "questions": 16,
+            "correct": 0.25,
+            "verified": 0.25,
+            "format_valid": 1.0
+          }
+        },
+        "by_template": {
+          "compute": {
+            "questions": 48,
+            "correct": 0.5416666666666666,
+            "verified": 0.5416666666666666,
+            "format_valid": 1.0
+          },
+          "instruction": {
+            "questions": 48,
+            "correct": 0.6041666666666666,
+            "verified": 0.6041666666666666,
+            "format_valid": 1.0
+          },
+          "r1": {
+            "questions": 48,
+            "correct": 0.625,
+            "verified": 0.625,
+            "format_valid": 1.0
+          },
+          "symbolic": {
+            "questions": 48,
+            "correct": 0.5208333333333334,
+            "verified": 0.5208333333333334,
+            "format_valid": 1.0
+          }
+        }
+      }
+    },
+    "gate": {
+      "questions": 480,
+      "exact_generated_ids": 480,
+      "summary": {
+        "questions": 480,
+        "fact_groups": 92,
+        "correct": 278,
+        "verified": 277,
+        "accuracy": 0.5791666666666667,
+        "macro_final": 0.5791666666666667,
+        "macro_verified": 0.5770833333333334,
+        "worst_regime_verified": 0.0,
+        "by_regime": {
+          "small-small-add": {
+            "questions": 40,
+            "correct": 0.65,
+            "verified": 0.65,
+            "format_valid": 1.0
+          },
+          "small-small-sub": {
+            "questions": 40,
+            "correct": 0.55,
+            "verified": 0.55,
+            "format_valid": 1.0
+          },
+          "small-medium-add": {
+            "questions": 40,
+            "correct": 0.8,
+            "verified": 0.8,
+            "format_valid": 1.0
+          },
+          "small-medium-sub": {
+            "questions": 40,
+            "correct": 0.475,
+            "verified": 0.45,
+            "format_valid": 1.0
+          },
+          "small-three-add": {
+            "questions": 40,
+            "correct": 0.675,
+            "verified": 0.675,
+            "format_valid": 1.0
+          },
+          "small-three-sub": {
+            "questions": 40,
+            "correct": 0.6,
+            "verified": 0.6,
+            "format_valid": 1.0
+          },
+          "medium-medium-add": {
+            "questions": 40,
+            "correct": 0.975,
+            "verified": 0.975,
+            "format_valid": 1.0
+          },
+          "medium-medium-sub": {
+            "questions": 40,
+            "correct": 0.8,
+            "verified": 0.8,
+            "format_valid": 1.0
+          },
+          "medium-three-add": {
+            "questions": 40,
+            "correct": 0.65,
+            "verified": 0.65,
+            "format_valid": 1.0
+          },
+          "medium-three-sub": {
+            "questions": 40,
+            "correct": 0.0,
+            "verified": 0.0,
+            "format_valid": 1.0
+          },
+          "three-three-add": {
+            "questions": 40,
+            "correct": 0.75,
+            "verified": 0.75,
+            "format_valid": 1.0
+          },
+          "three-three-sub": {
+            "questions": 40,
+            "correct": 0.025,
+            "verified": 0.025,
+            "format_valid": 1.0
+          }
+        },
+        "by_template": {
+          "compute": {
+            "questions": 96,
+            "correct": 0.6041666666666666,
+            "verified": 0.6041666666666666,
+            "format_valid": 1.0
+          },
+          "instruction": {
+            "questions": 96,
+            "correct": 0.6041666666666666,
+            "verified": 0.6041666666666666,
+            "format_valid": 1.0
+          },
+          "r1": {
+            "questions": 96,
+            "correct": 0.6354166666666666,
+            "verified": 0.6354166666666666,
+            "format_valid": 1.0
+          },
+          "symbolic": {
+            "questions": 96,
+            "correct": 0.6458333333333334,
+            "verified": 0.6458333333333334,
+            "format_valid": 1.0
+          },
+          "unseen_wording": {
+            "questions": 96,
+            "correct": 0.40625,
+            "verified": 0.3958333333333333,
+            "format_valid": 1.0
+          }
+        }
+      }
+    },
+    "environment": {
+      "python": "3.11.16 (main, Sep 24 2026, 17:55:08) [MSC v.1944 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.22631-SP0",
+      "requested_device": "cuda",
+      "selected_device": "cuda:0",
+      "numpy_version": "2.4.6",
+      "pytorch_version": "2.9.1+cu128",
+      "cuda_version": "12.8",
+      "cudnn_version": 91002,
+      "cuda_available": true,
+      "gpus": [
+        {
+          "index": 0,
+          "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+          "total_memory_bytes": 8585216000,
+          "compute_capability": [
+            8,
+            9
+          ]
+        }
+      ],
+      "nvidia_smi": "NVIDIA GeForce RTX 4060 Laptop GPU, 610.47, 8188 MiB",
+      "process_environment": {
+        "PYTHONHASHSEED": null,
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "OMP_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null
+      },
+      "validation": {
+        "ok": true,
+        "errors": []
+      }
+    },
+    "numeric_diagnostics": {
+      "all": {
+        "tokens": 4880,
+        "mean_nll": 0.08909238380330042,
+        "top1_accuracy": 0.982172131147541
+      },
+      "result": {
+        "tokens": 480,
+        "mean_nll": 0.905016065695299,
+        "top1_accuracy": 0.81875
+      }
+    }
+  },
+  "full_optimizer_checkpoint_supplied": false,
+  "exact_training_resume_verified_here": false,
+  "new_training": false,
+  "old_reserved_confidence_payloads_opened": false,
+  "calibration_or_threshold_selection": false,
+  "scope": "development_only_not_heldout_confidence_efficacy",
+  "control_arm_available": false,
+  "branch": "feat/arithmetic-repair-results",
+  "archive": "artifacts/checkpoints/arithmetic-repair-2000-selected-2000/evidence/arithmetic-repair-summary.zip",
+  "checkpoint": "artifacts/checkpoints/arithmetic-repair-2000-selected-2000/selected_model.pt",
+  "audit_report": "artifacts/arithmetic-repair-audit/20261201-verified/audit.json",
+  "audit_report_sha256": "794ab1eac69a1b1e83fe21c2fcd348ac0f08db608c4d16649295e1e286dd42eb",
+  "checks": {
+    "focused_auditor_tests_passed": 9,
+    "ruff_check": true,
+    "ruff_format": true,
+    "model_package_source_unchanged_since_training_kit": true,
+    "full_ml_suite_rerun_this_review": false,
+    "previous_training_kit_suite_tests_passed": 1066,
+    "loss_curve_visually_inspected": true,
+    "frozen_wp11_archive_and_tag_unchanged": true,
+    "no_raw_weights_or_predictions_in_git": true
+  },
+  "asset_config": "configs/demo/arithmetic_repair_2000.json",
+  "source_protocol": "experiments/arithmetic_repair_protocol_20261201.json",
+  "control_arm_received": false,
+  "remote_push": false,
+  "scientific_acceptance": "development_improvement_not_heldout_confidence_efficacy"
+}

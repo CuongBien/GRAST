@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "seed": 20261204,
+  "block_size": 256,
+  "parent_fingerprint": "b25275c7c03410e5470ae8eb65e9dcba43ef6a5342ba07c5a5ea5620027f7f97",
+  "source_checkpoint_sha256": "821e454769d90653106ada723c2fee8ef28bfd414216421a105e6f20c1d7c657",
+  "diagnostic_plan_sha256": "cb39614f1621b209efe05d113be5c69b894ded2913843e6d7eedb8afd56318f1",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "offset_per_cell": 8
+}

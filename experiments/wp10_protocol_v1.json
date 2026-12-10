@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "wp10-offline-bank-benchmark-v1",
+  "metric_protocol": "ordered-prefix-question-weighted-bank-metrics-v1",
+  "ks": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "reliability_bin_edges": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "allowed_partitions": [
+    "calibration_fit"
+  ],
+  "mode": "offline_bank",
+  "definitions": {
+    "unit": "Equal question weight; seeds averaged within question, no independent-seed population claim",
+    "coverage_at_k": "Observed any-correct in first K ordered candidates; not unbiased pass@K",
+    "majority_accuracy": "Canonical numeric plurality, earliest-class tie; invalid abstains but remains in vote denominator",
+    "candidate_accuracy": "Mean correct fraction among K observed candidates; invalid counts wrong",
+    "calibration": "Raw agreement for current plurality winner; fixed bins, empty null; log loss clips log arguments at 1e-15; no calibration fit",
+    "prefix_tokens": "Sum of valid generated tokens incl EOS in consumed prefix; no online latency inference",
+    "policy_evidence": "Optional historical audited report, pinned fingerprint and bank; not a new policy replay"
+  },
+  "deferred": {
+    "modal_saturation": "WP10.2",
+    "correlated_errors": "WP10.2",
+    "controlled_factor_ablation": "WP10.2",
+    "online_latency_vram": "WP10.3",
+    "real_calibrated_metrics": "No model-validation calibrator available"
+  },
+  "fingerprint": "34b151aa5b88f3082c17b020f6e65a6da8ca6123a25d7696ef6a5e593a0fb590"
+}

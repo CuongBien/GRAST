@@ -1,0 +1,108 @@
+{
+  "actual_cloud_run": false,
+  "baseline_commit": "446854a",
+  "branch": "feat/balanced-arithmetic-curriculum",
+  "budget": {
+    "batch_size": 8,
+    "block_cap": 256,
+    "checkpoint_every_attempts": 200,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 3e-05,
+    "max_frame_tokens": 212,
+    "milestones": [
+      1000,
+      2000
+    ],
+    "no_automatic_extension": true,
+    "precision": "float16",
+    "seed": 42,
+    "successful_updates": 2000,
+    "validate_every_updates": 400,
+    "warmup_updates": 100
+  },
+  "calibration_or_threshold_fitting": false,
+  "dataset_fingerprint": "35600531794d4b34b9cb9fb8573e7bbd73f9dfc33f6821f031c0360592e134c8",
+  "date": "2026-12-04",
+  "fresh_development": {
+    "earlier_pretraining_or_unindexed_intermediate_exposure_not_certified_absent": true,
+    "exclude_known_history_train_eval_and_atomic_whole_fact_groups": true,
+    "first_second_previously_observed_now_trained": true,
+    "fresh_pool_available_groups": {
+      "medium-medium": 344,
+      "medium-three": 6440,
+      "small-medium": 1668,
+      "small-small": 19,
+      "small-three": 2689,
+      "three-three": 4618
+    },
+    "gate_groups": 48,
+    "gate_questions": 384,
+    "gate_seen_forms": [
+      "r1",
+      "first_second"
+    ],
+    "gate_unseen_forms": [
+      "heldout_pair",
+      "heldout_operands"
+    ],
+    "offset_base_pairs": 16,
+    "offset_groups": 64,
+    "offset_operators": [
+      "+",
+      "-"
+    ],
+    "offset_questions": 128,
+    "selection_groups": 24,
+    "selection_questions": 96
+  },
+  "gates": {
+    "generate_only_after_budget_and_selection_frozen": true,
+    "generation": "greedy FP32",
+    "joint_screen": "each regime AND each heldout wording form: final>=0.50 and verified>=0.40",
+    "max_new_tokens": 256,
+    "select_weights": false
+  },
+  "implementation_package_fingerprint": "1f8aa4040ab4ebc87819abcccebb2b21ebc19a6d831ee0b8acd6e891aad31b02",
+  "inputs": {
+    "configs/data/balanced_arithmetic.json": "8641c4ffcd9d8183dc993583743803743cd1b9b7165beb551eeadab91798d2ec",
+    "configs/training/balanced_arithmetic.toml": "f0d0e5718f075aef19d575d265a3c50e822a8b765a2fc81ba7be57d895703994"
+  },
+  "logs": "Always streamed; actual target token exposure per operator stored in checkpoint-owned history",
+  "model_parameters": 46148096,
+  "old_gate_results_used_as_new_heldout_claim": false,
+  "reserved_confidence_payloads_opened": false,
+  "schema_version": 1,
+  "scope": "combined capability repair, not a single-factor or equal-compute ablation",
+  "selection_rank": [
+    "minimum final accuracy across regimes and selection templates",
+    "macro_final",
+    "macro_verified",
+    "earliest tie"
+  ],
+  "source": "digit-selected-2000 weights; fresh optimizer/scheduler/scaler/RNG/cursor",
+  "source_checkpoint_sha256": "cce2f17510b7712c24f69d75769c5849d91bd0c75fcb15b0eecc9dfe451d9e47",
+  "status": "frozen_before_production_model_smoke_and_full_training",
+  "timezone": "Asia/Bangkok",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "train": {
+    "atomic_slot_fraction": 0.25,
+    "operator_supervised_token_share": {
+      "+": 0.5324102596716046,
+      "-": 0.46758974032839534
+    },
+    "opposite_operand_orders_alternate_across_training_forms": true,
+    "question_forms": [
+      "r1",
+      "symbolic",
+      "compute",
+      "instruction",
+      "first_second",
+      "calculation"
+    ],
+    "unique_atomic_cells": 800,
+    "unique_examples": 10016,
+    "virtual_rows": 12288,
+    "whole_examples": 9216,
+    "whole_fact_source": "replay original parent train only; no observed gate facts trained"
+  }
+}

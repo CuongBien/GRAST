@@ -1,0 +1,164 @@
+{
+  "artifact_sha256": {
+    "artifacts/context-temperature-pilot-v1/cloud-result-audit-20261207/incoming/grast-context-temperature-full-results.zip": "43638b121a4d0d9d4ed0694597e761f5d2b7660e0961d1d157864b69bcd1a983",
+    "artifacts/stage1-closure-20261207/final_accuracy_cost.pdf": "761c56ff1a1af4482025342beddaa761206d05e500be0ce57bea3e5aba1a9720",
+    "artifacts/stage1-closure-20261207/final_accuracy_cost.png": "3f401b56ebabf8e101ae7e187466decaf3bff5c050c27c03a95ce19879cf0f80",
+    "dist/context-temperature-pilot-v1/kit/bundle_manifest.json": "2f308294c1185526f876811773e7a442a8c02f34b2e3c66fc228744ba3bdd696",
+    "docs/grast_stage1_closure.md": "23d1ead6834258871609a746b4672f89d55b3fd9f5dcb0e66194f3cdc7769300",
+    "experiments/context_temperature_analysis_20261207.json": "9dcc5ee176aa5b6b47ed0e8706b03b29524191caf4d53fc291a5740df2de6ab9",
+    "experiments/context_temperature_completed_20261207.json": "4fe3bc66d0f23997b472620ea359cd168ee76f6cba0129cc880a0598e10254e0",
+    "experiments/context_temperature_result_audit_20261207.json": "9bbedd8074dffd3a061b8997b368926d48d8aee8f0750d9194535a318fc2038d",
+    "output/pdf/grast_final_addendum.pdf": "78e78553fb73e2182cb2d00e95e4c43df3e1846ae9482349487ab96d1f92c25e",
+    "output/pdf/grast_paper.pdf": "d28fd76c61c58e70f1e90ed8ef2851abb50f42a70c3ce7385e7b7905d96b4988",
+    "output/pdf/grast_paper_final.pdf": "8888f9bbf11654cffc84902c7025eec0b11a990bac897a0b8322a0fc1287a3e1",
+    "output/pdf/grast_proposal.pdf": "1d966eab878876d64f251589605f180f4c65bd60264317424a110f132e144e7e",
+    "output/presentations/grast_defense.pptx": "6e5186b121d470597330c875a826ed84d8256adf131927cd9da6623b2f6a5f13",
+    "reports/defense/closure_notes.md": "e29032fc212955a9fbe4b1ec0cda1497298d6f97f59f8d1423d6e12eb3bf1d12",
+    "reports/defense/defense_qa.md": "3fc3fdfb400b014cf03710455c9e4daa53b05a3878bced04c177b81f46b04dbc"
+  },
+  "audited_replay_decisions": 1560,
+  "awarded_score": null,
+  "checkpoint_sha256": "0bbddc083d908581b1dde6034000d518c133f4a4933d4f80f008b71d877b3e29",
+  "date": "2026-12-07",
+  "declared_final_candidates": 4992,
+  "document_build": {
+    "experiment_collection_closed": true,
+    "matplotlib_version": "3.11.2",
+    "model_forward_calls": 0,
+    "pdf": {
+      "appendix_pages": 1,
+      "base_paper_sha256": "d28fd76c61c58e70f1e90ed8ef2851abb50f42a70c3ce7385e7b7905d96b4988",
+      "final_paper_sha256": "8888f9bbf11654cffc84902c7025eec0b11a990bac897a0b8322a0fc1287a3e1",
+      "paper_pages": 8,
+      "pypdf_version": "6.21.4",
+      "reportlab_version": "4.4.9"
+    },
+    "plot_pdf_sha256": "761c56ff1a1af4482025342beddaa761206d05e500be0ce57bea3e5aba1a9720",
+    "plot_png_sha256": "3f401b56ebabf8e101ae7e187466decaf3bff5c050c27c03a95ce19879cf0f80",
+    "source_audit_sha256": "9bbedd8074dffd3a061b8997b368926d48d8aee8f0750d9194535a318fc2038d",
+    "source_report_sha256": "4fe3bc66d0f23997b472620ea359cd168ee76f6cba0129cc880a0598e10254e0",
+    "status": "built_pending_visual_review"
+  },
+  "experiment_collection_closed": true,
+  "focused_tests": {
+    "failed": 0,
+    "full_suite_rerun": false,
+    "passed": 65,
+    "scope": "Recorded 2026-12-07 focused run; this checker does not rerun tests.",
+    "seconds": 17.96
+  },
+  "historical_paper_audit": {
+    "claims": 16,
+    "exact_assertions": 55,
+    "experiments_rerun": false,
+    "model_loaded": false,
+    "rubric_criteria": 9,
+    "rubric_weight": 100,
+    "source_files": 25,
+    "status": "passed"
+  },
+  "human_actions_remaining": [
+    "Review final documents.",
+    "Rehearse the ten-minute talk.",
+    "Confirm lecturer-specific format and portal rules.",
+    "Submit and defend."
+  ],
+  "human_rehearsal_observed": false,
+  "library_fingerprint": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+  "main_unchanged": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "new_model_forward_calls_during_close": 0,
+  "planned_talk_seconds": 600,
+  "rubric": [
+    {
+      "awarded_score": null,
+      "id": "R01",
+      "name_en": "Tokenizer",
+      "name_vi": "Tokenizer",
+      "readiness": "implementation_and_materials_ready",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R02",
+      "name_en": "Transformer architecture correctness",
+      "name_vi": "Tính Chuẩn xác của Kiến trúc Transformer",
+      "readiness": "implementation_and_materials_ready",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R03",
+      "name_en": "KV cache from scratch",
+      "name_vi": "KV Cache (From Scratch)",
+      "readiness": "verified_bounded_runtime_scope",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R04",
+      "name_en": "Objective evaluation and error analysis",
+      "name_vi": "Đo lường Đánh giá Khách quan & Phân tích Lỗi (Evaluation & Error)",
+      "readiness": "audited_bounded_study_complete_heldout_efficacy_unestablished",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R05",
+      "name_en": "Scientific-format technical report",
+      "name_vi": "Báo cáo Kỹ thuật Chuẩn Format Khoa học",
+      "readiness": "eight_page_material_ready_default_ieee_style",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R06",
+      "name_en": "Presentation",
+      "name_vi": "Trình bày",
+      "readiness": "historical_deck_and_current_insert_ready_human_rehearsal_pending",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R07",
+      "name_en": "Defense",
+      "name_vi": "Phản biện",
+      "readiness": "qa_material_ready_actual_defense_pending",
+      "weight_percent": 10
+    },
+    {
+      "awarded_score": null,
+      "id": "R08",
+      "name_en": "Specialized research direction",
+      "name_vi": "Phát triển được hướng chuyên sâu",
+      "readiness": "bounded_research_closed_real_calibration_and_heldout_efficacy_unestablished",
+      "weight_percent": 20
+    },
+    {
+      "awarded_score": null,
+      "id": "R09",
+      "name_en": "Improvements",
+      "name_vi": "Có cải tiến",
+      "readiness": "scoped_improvements_documented_instructor_judgment_pending",
+      "weight_percent": 10
+    }
+  ],
+  "rubric_weight_percent": 100,
+  "scientific_gaps": [
+    "Real confidence calibration and learned threshold unestablished.",
+    "No protected heldout confidence-stopping efficacy measurement.",
+    "Small reused development facts/forms and correlated trials; no significance claim.",
+    "Historical online measurements do not measure latency/VRAM for this matrix."
+  ],
+  "status": "research_closed_human_delivery_pending",
+  "stopping_rule": "Final declared 4992-candidate matrix complete; mixed results accepted; no automatic extension.",
+  "submission_performed": false,
+  "temperature_kit_fingerprint": "4065506160523f63ceaf6100e61f3db28eee0aa825ceca5a5cd33862097b391e",
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "visual_review": {
+    "original_seven_page_content_streams_unchanged": true,
+    "paper_pages": 8,
+    "passed": true,
+    "reviewed": "All-eight contact sheet and final full-size appendix after column adjustment"
+  },
+  "wp11_tag_unchanged": "06f06404734af09411f45d4d6f69ae7cb49ac92a"
+}

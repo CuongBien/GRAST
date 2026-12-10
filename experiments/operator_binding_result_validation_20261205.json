@@ -1,0 +1,45 @@
+{
+  "all_raw_question_prefixes_verified": true,
+  "analysis_sha256": "7165d02a2e320109d7fed21abc72e5e7f96ce7c5466150508e5100715bca5ccd",
+  "archive_sha256": "01a6c5b4e4e29e594cd79da47579c81d8b6220b7782100b75a9f87a6a58d196f",
+  "branch": "feat/operator-binding-result-review",
+  "cloud_full_state_resume_verified_here": false,
+  "correct_finals_not_canonical_verified": {
+    "by_R1_category": {
+      "R1_and_final_correct": 21,
+      "operands_changed": 2
+    },
+    "count": 23,
+    "limit": "A correct R1 and final can still fail canonical verification due to malformed interpretation or column syntax."
+  },
+  "curated_cases": 6,
+  "date": "2026-12-05",
+  "demo_manifest": "configs/demo/operator_binding_1600.json",
+  "exact_generated_ids": 208,
+  "full_optimizer_checkpoint_supplied": false,
+  "github_push_or_merge": false,
+  "implementation_package_fingerprint": "8cf0a44fef5c9e0f667febfef92f3923f3133a5282dce856e1f6c045604d707d",
+  "independently_rescored": 2848,
+  "local_replay_scope": "Frozen subset of original batches; not full regeneration",
+  "locally_regenerated": 208,
+  "main_commit": "aa8c36ca9349107862281bb0f43611fdc8976b08",
+  "new_training": false,
+  "operator_windows_reconstructed": 2000,
+  "replay_protocol_commit": "970de24b23f755f6839e158951cf10126687c4e5",
+  "replay_protocol_sha256": "de26f32183969fd8614b9b62e67df1f03e0c41de3f084605731c742968377ec6",
+  "reserved_confidence_payloads_opened": false,
+  "result_receipt_sha256": "1e356fbadfe2107a339f8af2446fbd4adb0b786cd429c00c7801afb356fdd241",
+  "schema_version": 1,
+  "selected_model_sha256": "e04a593ff4091bff2e5f4e5bc135916c99936179d848d7449e784166ecdc1a7b",
+  "source_package_changed": false,
+  "status": "completed_result_review_verified",
+  "tests": {
+    "focused_passed": 33,
+    "full_training_suite_rerun": false,
+    "log_sha256": "92a18fdc904498cb40619a68632ff8a06b50845b166f3521540be8be652224d0",
+    "seconds": 3.27
+  },
+  "threshold_or_calibration_fitting": false,
+  "timezone": "Asia/Bangkok",
+  "wp11_freeze_commit": "06f06404734af09411f45d4d6f69ae7cb49ac92a"
+}

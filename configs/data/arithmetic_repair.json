@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "seed": 20261202,
+  "facts_per_regime": {
+    "train": 128,
+    "selection": 4,
+    "gate": 8
+  },
+  "block_size": 128,
+  "tokenizer_fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+  "source_checkpoint_sha256": "6b24c29a7be8b4700bbd92b6e1d87e88e64e670fe2378437b18dc97abd8d4a97",
+  "protected_index_sha256": "0068b5b6b0dba54a4adf9f8a8dd8a9fa5daf6bc8eed2cd1bdb2897cf2ada7bcc",
+  "prior_train_sha256": "79243d551776831eb84c6eba699fe44f27192a2d2fb690ea0c67a7d92a37eb15",
+  "diagnostic_plan_sha256": "da7879eb687c4c2e775729410db3cda5db4ce569ffa905bda49df7bb736acfd1"
+}

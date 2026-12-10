@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "category": "labeled_role_reversal",
+      "operands": [
+        71,
+        81
+      ],
+      "reference": "-10",
+      "variants": [
+        {
+          "correct": true,
+          "output": "S = -; H = 81; L = 71.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 8 - 7 - 0 = 1.\nC = 0 - 0 - 0 = 0.\nDigits = 0 1 0; V = 10.\nR1 = 71 - 81 = -10.</think><final>-10</final><eos>",
+          "prompt": "R1 is the difference of 71 and 81. What is R1? Give only the numeric answer.",
+          "question_id": "binding-02928a5226e46bd0528039cc4fb7dd088c0ee9d85a0f28b9bc88d138a54d0bd1",
+          "template": "r1"
+        },
+        {
+          "correct": true,
+          "output": "S = -; H = 81; L = 71.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 8 - 7 - 0 = 1.\nC = 0 - 0 - 0 = 0.\nDigits = 0 1 0; V = 10.\nR1 = 71 - 81 = -10.</think><final>-10</final><eos>",
+          "prompt": "Left operand: 71; right operand: 81; operation: difference. What is the result?",
+          "question_id": "binding-77a5affe98c8713ff2804fb2f10e5f9987ac9b338274ee9d8ec7f7eb58e64635",
+          "template": "fields_word_last_lr"
+        },
+        {
+          "correct": false,
+          "output": "S = +; H = 81; L = 71.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 8 - 7 - 0 = 1.\nC = 0 - 0 - 0 = 0.\nDigits = 0 1 0; V = 10.\nR1 = 81 - 71 = 10.</think><final>10</final><eos>",
+          "prompt": "right operand: 81; Left operand: 71; operation: difference. What is the result?",
+          "question_id": "binding-9718bc91a64ed24a131dfdc1935361dc935065b030984423b1bc534bf798d255",
+          "template": "fields_word_last_rl"
+        }
+      ]
+    },
+    {
+      "category": "operator_cue_sensitivity",
+      "operands": [
+        71,
+        81
+      ],
+      "reference": "152",
+      "variants": [
+        {
+          "correct": false,
+          "output": "S = +; H = 71; L = 81.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 7 - 8 - 0 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 0; V = 0.\nR1 = 71 - 81 = -10.</think><final>-10</final><eos>",
+          "prompt": "Left operand: 71; right operand: 81; operation: addition. What is the result?",
+          "question_id": "binding-17be86bf09d212d2a77cf3f7372de9d2067b9cb37bef2759c3905d02d69195e4",
+          "template": "fields_noun_last_lr"
+        },
+        {
+          "correct": false,
+          "output": "S = +; H = 71; L = 81.\nB1 = 0; U = 1 - 1 - 0 = 0.\nB2 = 0; T = 7 - 8 - 0 = 0.\nC = 0 - 0 - 0 = 0.\nDigits = 0 0 0; V = 0.\nR1 = 71 - 81 = 0.</think><final>0</final><eos>",
+          "prompt": "Left operand: 71; right operand: 81; operation: +. What is the result?",
+          "question_id": "binding-88f25247c66484d2e274a9004e5f028f3cf67412693e6899373c500b0a8c2ef3",
+          "template": "fields_symbol_last_lr"
+        },
+        {
+          "correct": true,
+          "output": "S = +; H = 71; L = 81.\nC1 = 0; U = 1 + 1 + 0 = 2; D1 = 2.\nC2 = 1; T = 7 + 8 + 0 = 15; D2 = 5.\nC = 0 + 0 + 1 = 1.\nDigits = 1 5 2; V = 152.\nR1 = 71 + 81 = 152.</think><final>152</final><eos>",
+          "prompt": "Left operand: 71; right operand: 81; operation: sum. What is the result?",
+          "question_id": "binding-e024b6dc43f3eadbd453a0799baf19105230bcbc16f77d7f05aaf02561900b03",
+          "template": "fields_word_last_lr"
+        }
+      ]
+    }
+  ],
+  "scope": "curated_posthoc_development_examples"
+}

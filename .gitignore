@@ -32,9 +32,33 @@ Thumbs.db
 !/artifacts/**/
 !/artifacts/**/.gitkeep
 !/artifacts/README.md
+# Prune deeply nested local reproduction runs before Git traverses them on Windows.
+/artifacts/wp11-3/
+/artifacts/wp11-4/
+/artifacts/arithmetic-repair-v1/
+/artifacts/digit-subtraction-v1/
+/artifacts/balanced-arithmetic-v1/
+/artifacts/prompt-binding-diagnosis/
+/artifacts/operator-binding-v1/
+/artifacts/binding-mechanism-diagnosis/
+/artifacts/context-arithmetic-v1/
+/artifacts/context-sample-bank-pilot/
+/artifacts/context-temperature-pilot-v1/
+/artifacts/stage1-closure-20261207/
+/artifacts/test-context-pilot-*/
+/artifacts/arithmetic-repair-audit/
+/artifacts/subtraction-diagnosis/
+/artifacts/t-ds-*/
+/artifacts/t-ar-*/
+/artifacts/reproduction/
+/artifacts/demo/
 /reports/figures/**
 !/reports/figures/.gitkeep
 *.pt
 *.pth
 *.ckpt
 *.safetensors
+*.u32
+
+# Temporary editable chart export snapshots
+/.chart-data-*/

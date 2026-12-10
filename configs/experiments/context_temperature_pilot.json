@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "context-selected400-temperature-pilot-v1",
+  "assets": "configs/demo/context_arithmetic_400.json",
+  "prepared": "artifacts/context-arithmetic-v1/data-frozen",
+  "previous_freeze": "experiments/context_sample_bank_pilot_frozen_20261207.json",
+  "dataset_fingerprint": "e3f937698a1424ee36ea136aa0a104d4b3ec0a4a974c668b72a3430364e3d74d",
+  "package_fingerprint": "ce676e0c5b9bd7a05db55fe3083561b0a1f74e557cb9b75377e80f745ddc61a5",
+  "selection_seed": 42,
+  "temperatures": [0.4, 0.8, 1.2],
+  "trial_seeds": [42, 43],
+  "precision": "float32",
+  "generation": {"max_new_tokens": 384, "do_sample": true, "top_k": 40, "top_p": 0.95},
+  "full": {"candidates": 16, "batch_size": 8, "shard_questions": 4, "fixed_k": [1, 2, 4, 8, 16]},
+  "smoke": {"candidates": 2, "batch_size": 2, "shard_questions": 1, "fixed_k": [1, 2]},
+  "questions": {"core": 48, "regressions": 4, "smoke": 2},
+  "budget": {"full_candidates": 4992, "full_greedy": 52, "full_repeat_probes": 96, "full_completions": 5140, "full_max_generated_tokens": 1973760, "smoke_completions": 50}
+}

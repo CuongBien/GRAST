@@ -1,0 +1,11 @@
+{
+  "checkpoint": {
+    "path": "../../artifacts/checkpoints/digit-subtraction-control-2000-selected-2000/selected_model.pt",
+    "sha256": "c3a8036ad4601bb65cea48ef1850214dbdb53ed4e5be116b3b7d3200c09151eb"
+  },
+  "schema_version": 1,
+  "tokenizer": {
+    "fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+    "path": "../../artifacts/checkpoints/digit-subtraction-control-2000-selected-2000/tokenizer"
+  }
+}

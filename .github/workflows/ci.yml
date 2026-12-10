@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, "codex/**", "feat/**", "fix/**", "chore/**", "docs/**", "research/**"]
+    branches: [main, "feat/**"]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -36,15 +36,59 @@ jobs:
       - name: Install pinned Python
         run: uv python install
       - name: Install locked development environment
-        run: uv sync --locked --extra cpu
+        run: uv sync --locked --extra cpu --extra data --extra training
       - name: Lint
         run: uv run --no-sync ruff check .
       - name: Check formatting
         run: uv run --no-sync ruff format --check .
-      - name: Package and reproducibility tests
+      - name: Package, reproducibility, data, tokenizer and model tests
         run: uv run --no-sync pytest
       - name: WP02 acceptance smoke
         run: uv run --no-sync grast smoke --config configs/experiments/local_smoke.toml
+      - name: WP03 arithmetic smoke (external source pipeline tested with offline fixtures)
+        run: uv run --no-sync grast prepare-data --config configs/data/wp03.toml --math-only --offline
+      - name: WP05.1 model primitives smoke
+        run: uv run --no-sync python scripts/check_model_primitives.py --device cpu
+      - name: WP05.2 causal attention smoke
+        run: uv run --no-sync python scripts/check_attention.py --device cpu
+      - name: WP05.3 decoder block smoke
+        run: uv run --no-sync python scripts/check_decoder_block.py --device cpu
+      - name: WP05.4 full causal LM smoke
+        run: uv run --no-sync python scripts/check_causal_lm.py --device cpu
+      - name: WP05.5 fixed-batch overfit and architecture acceptance
+        run: uv run --no-sync python scripts/check_architecture.py --device cpu
+      - name: WP06.1 KV cache storage smoke
+        run: uv run --no-sync python scripts/check_kv_cache.py --device cpu
+      - name: WP06.2 cached prefill/decode smoke
+        run: uv run --no-sync python scripts/check_cached_forward.py --device cpu
+      - name: WP06.3 greedy and sampled generation smoke
+        run: uv run --no-sync python scripts/check_generation.py --device cpu
+      - name: WP06.4 cached/uncached generation equivalence
+        run: uv run --no-sync python scripts/check_generation_equivalence.py --device cpu
+      - name: WP06.5 timing protocol smoke (CPU; no VRAM claim)
+        run: uv run --no-sync python scripts/profile.py --config configs/experiments/wp06_profiling_smoke.toml
+      - name: WP07.1 training engine and exact checkpoint resume smoke
+        run: uv run --no-sync python -u scripts/check_training_loop.py --device cpu
+      - name: WP07.2 data order and full checkpoint resume smoke
+        run: uv run --no-sync python -u scripts/check_training_data.py --device cpu
+      - name: WP07.3 corpus runner, loss curves and checkpoint restart smoke
+        run: uv run --no-sync python -u scripts/check_pretraining_runner.py --device cpu
+      - name: WP07.4 pretrained warm-start and CoT SFT restart smoke
+        run: uv run --no-sync python -u scripts/check_sft.py --device cpu
+      - name: WP07.5 checkpoint/text/frozen pilot smoke (authored offline inputs)
+        run: uv run --no-sync python -u scripts/check_capability.py
+      - name: WP07.6.1 bounded copy/arithmetic and validation coverage smoke
+        run: uv run --no-sync python -u -m llm_scratch.research.feasibility_acceptance
+      - name: WP07.6.2 all-stage curriculum, generated selection and exact resume smoke
+        run: uv run --no-sync python -u -m llm_scratch.curriculum.acceptance
+      - name: WP08.1 ordered gold-free sample bank and deterministic repeat smoke
+        run: uv run --no-sync python -u scripts/check_sample_bank.py
+      - name: WP08.2 frozen validation pilot and multi-checkpoint coverage smoke
+        run: uv run --no-sync python -u -m llm_scratch.research.pilot_acceptance
+      - name: WP08.3 gold-free prefix policies and deterministic offline replay smoke
+        run: uv run --no-sync python -u -m llm_scratch.research.replay_acceptance
+      - name: WP08.4 evidence audit and bounded GSM8K validation probe smoke
+        run: uv run --no-sync python -u -m llm_scratch.research.review_acceptance
       - name: Build wheel and source distribution
         run: uv build
       - name: Verify installed wheel outside source tree

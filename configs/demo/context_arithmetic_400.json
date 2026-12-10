@@ -1,0 +1,11 @@
+{
+  "checkpoint": {
+    "path": "../../artifacts/checkpoints/context-arithmetic-2000-selected-400/selected_model.pt",
+    "sha256": "0bbddc083d908581b1dde6034000d518c133f4a4933d4f80f008b71d877b3e29"
+  },
+  "schema_version": 1,
+  "tokenizer": {
+    "fingerprint": "49187f5c5a806801ae6fc86cce7a9e6ca26d54d81cc989b361bbc76724abada3",
+    "path": "../../artifacts/checkpoints/context-arithmetic-2000-selected-400/tokenizer"
+  }
+}
