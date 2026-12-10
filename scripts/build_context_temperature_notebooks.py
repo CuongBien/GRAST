@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,6 +84,8 @@ if not KIT_PATH:
 OUTPUT_BASE = Path('/kaggle/working/context-temperature-pilot-v1')
 """
     install = """
+import importlib.util
+
 source = Path(KIT_PATH)
 if source.is_file():
     if sha(source) != KIT_SHA256:
@@ -114,7 +118,6 @@ for name, expected in manifest['files'].items():
     path = KIT / name
     if path.is_symlink() or sha(path) != expected:
         raise ValueError('Kit payload checksum mismatch: ' + name)
-import importlib.util
 if importlib.util.find_spec('torch') is None:
     raise RuntimeError('Use a GPU notebook runtime with PyTorch installed')
 if importlib.util.find_spec('numpy') is None:
@@ -208,4 +211,10 @@ if __name__ == "__main__":
     for platform in ("colab", "kaggle"):
         path = ROOT / f"notebooks/context_temperature_{platform}.ipynb"
         path.write_text(json.dumps(build(platform, receipt), indent=1) + "\n", encoding="utf-8")
+        subprocess.run(
+            [sys.executable, "-m", "ruff", "check", "--fix", "--no-cache", str(path)], check=True
+        )
+        subprocess.run(
+            [sys.executable, "-m", "ruff", "format", "--no-cache", str(path)], check=True
+        )
         print(path, flush=True)

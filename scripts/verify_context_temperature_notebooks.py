@@ -13,6 +13,11 @@ from llm_scratch.utils.io import write_json
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def cell_source(cell):
+    """Notebook JSON permits both a string and a list of source lines."""
+    return "".join(cell["source"])
+
+
 def verify(kit, output):
     kit, output = Path(kit).resolve(), Path(output).resolve()
     output.mkdir(parents=True, exist_ok=False)
@@ -31,19 +36,19 @@ def verify(kit, output):
         code = {c["metadata"]["tags"][0]: c for c in nb["cells"] if c["cell_type"] == "code"}
         for tag, c in code.items():
             assert c["execution_count"] is None and not c["outputs"]
-            compile(c["source"], f"{platform}-{tag}", "exec")
+            compile(cell_source(c), f"{platform}-{tag}", "exec")
         ns = {"__name__": "__main__"}
-        exec(compile(code["setup"]["source"], f"{platform}-setup", "exec"), ns)
+        exec(compile(cell_source(code["setup"]), f"{platform}-setup", "exec"), ns)
         ns.update(KIT=kit, OUTPUT_BASE=output / "actual-notebook-run", RUN_FULL=False)
-        exec(compile(code["runtime"]["source"], f"{platform}-runtime", "exec"), ns)
+        exec(compile(cell_source(code["runtime"]), f"{platform}-runtime", "exec"), ns)
         ns["ENV"]["PYTHONPATH"] = str(installed)
-        exec(compile(code["run"]["source"], f"{platform}-run", "exec"), ns)
+        exec(compile(cell_source(code["run"]), f"{platform}-run", "exec"), ns)
         report_path = ns["OUTPUT_BASE"] / "smoke/report.json"
         current = file_sha256(report_path)
         if before is not None:
             assert current == before, "Resume/reuse changed the smoke report"
         before = current
-        exec(compile(code["export"]["source"], f"{platform}-export", "exec"), ns)
+        exec(compile(cell_source(code["export"]), f"{platform}-export", "exec"), ns)
         assert ns["RESULT_ZIP"].is_file()
         with zipfile.ZipFile(ns["RESULT_ZIP"]) as z:
             assert not any(n.endswith((".pt", ".pth")) for n in z.namelist())
